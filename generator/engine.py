@@ -186,7 +186,7 @@ def cross(d, cx, cy, s):
 
 # ---------- audio ----------
 SR = 44100
-def make_audio(dur, beats, bpm, path, seed=0, key=0):
+def make_audio(dur, beats, bpm, path, seed=0, key=0, voice=None):
     n = int(dur * SR); out = np.zeros(n)
     rng = np.random.default_rng(seed)
     spb = 60 / bpm
@@ -229,13 +229,52 @@ def make_audio(dur, beats, bpm, path, seed=0, key=0):
     # fade in/out lightly, normalize
     out[: int(0.05 * SR)] *= np.linspace(0, 1, int(0.05 * SR))
     out = out / (np.max(np.abs(out)) + 1e-9) * 0.85
+    if voice is not None:
+        v = np.zeros(n); m = min(n, len(voice)); v[:m] = voice[:m]
+        v = v / (np.max(np.abs(v)) + 1e-9)
+        env = np.convolve(np.abs(v), np.ones(4410) / 4410, "same")
+        duck = 1 - 0.55 * np.clip(env * 6, 0, 1)
+        out = out * 0.32 * duck + v * 0.9
+        out = out / (np.max(np.abs(out)) + 1e-9) * 0.92
     pcm = (out * 32767).astype(np.int16)
     st = np.stack([pcm, pcm], 1)
     with wave.open(path, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
 
+# ---------- voice ----------
+TTS_DIR = os.environ.get("TTS_DIR", "/home/claude/tts")
+_kok = None
+def tts(text, voice="am_michael", speed=1.12):
+    global _kok
+    if _kok is None:
+        from kokoro_onnx import Kokoro
+        _kok = Kokoro(f"{TTS_DIR}/kokoro-v1.0.onnx", f"{TTS_DIR}/voices-v1.0.bin")
+    samples, sr = _kok.create(text, voice=voice, speed=speed, lang="en-us")
+    if sr != SR:
+        idx = np.linspace(0, len(samples) - 1, int(len(samples) * SR / sr))
+        samples = np.interp(idx, np.arange(len(samples)), samples)
+    # trim silence
+    nz = np.where(np.abs(samples) > 0.01)[0]
+    if len(nz): samples = samples[max(0, nz[0] - 800): nz[-1] + 1600]
+    return samples.astype(np.float64)
+
+def prepare_voice(short, gap=0.18, lead=0.15):
+    """Retimes beats from their 'say' lines; returns the voice track."""
+    clips = [tts(b["say"], short.get("voice", "am_michael"), short.get("speed", 1.12)) for b in short["beats"]]
+    t = 0.0; track = []
+    for b, c in zip(short["beats"], clips):
+        d = lead + len(c) / SR + gap
+        b["t0"], b["t1"] = t, t + d; b["speech"] = len(c) / SR
+        track.append((t + lead, c)); t += d
+    short["beats"][-1]["t1"] += 0.6
+    n = int(short["beats"][-1]["t1"] * SR); v = np.zeros(n)
+    for st, c in track:
+        i = int(st * SR); m = min(len(c), n - i); v[i:i + m] += c[:m]
+    return v
+
 # ---------- render ----------
 def render(short, outpath, only_frames=None):
+    voice = prepare_voice(short) if any("say" in b for b in short["beats"]) else None
     bg = make_bg(short["c1"], short["c2"], seed=short.get("seed", 1))
     dur = short["beats"][-1]["t1"]
     blocks = []
@@ -260,7 +299,9 @@ def render(short, outpath, only_frames=None):
             if bt["t0"] <= t < bt["t1"]:
                 lt = t - bt["t0"]
                 if "art" in bt: bt["art"](frame, d, lt, t)
-                draw_block(frame, pl, lt, out_t=bt["t1"] - t)
+                nw = max(1, len(pl))
+                step = min(0.16, max(0.05, bt.get("speech", 1.2) * 0.75 / nw))
+                draw_block(frame, pl, lt, step=step, out_t=bt["t1"] - t)
         # tag + progress bar
         frame.alpha_composite(tag.img, ((W - tag.w) // 2, 150))
         d.rounded_rectangle([60, 1700, W - 60, 1714], radius=7, fill=(255, 255, 255, 70))
@@ -272,7 +313,7 @@ def render(short, outpath, only_frames=None):
         proc.stdin.close(); proc.wait()
         if proc.returncode != 0: raise SystemExit("video encode failed")
         wav = outpath + ".wav"
-        make_audio(dur, [b["t0"] for b in short["beats"]], short.get("bpm", 112), wav, seed=short.get("seed", 1), key=short.get("key", 0))
+        make_audio(dur, [b["t0"] for b in short["beats"]], short.get("bpm", 112), wav, seed=short.get("seed", 1), key=short.get("key", 0), voice=voice)
         tmp2 = outpath + ".tmp2.mp4"
         r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-map", "0:v", "-map", "1:a",
                             "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", tmp2])
