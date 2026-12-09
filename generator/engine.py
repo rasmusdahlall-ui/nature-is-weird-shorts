@@ -278,6 +278,28 @@ def prepare_voice(short, gap=0.18, lead=0.15):
         i = int(st * SR); m = min(len(c), n - i); v[i:i + m] += c[:m]
     return v
 
+# ---------- ambient background particles (per-video variety) ----------
+def draw_particles(d, kind, t, seed=1):
+    """kind: None | 'bubbles' (rising rings) | 'sparks' (twinkling 4-point stars) | 'motes' (drifting specks)."""
+    if not kind: return
+    rnd = random.Random(seed * 77)
+    for k in range(22):
+        x0 = rnd.uniform(40, W - 40); sp = rnd.uniform(40, 110); ph = rnd.uniform(0, H); r = rnd.uniform(6, 22)
+        if kind == "bubbles":
+            y = H - ((ph + t * sp) % (H + 100))
+            x = x0 + 14 * math.sin(t * 1.3 + k)
+            d.ellipse([x - r, y - r, x + r, y + r], outline=(255, 255, 255, 70), width=3)
+        elif kind == "sparks":
+            y = (ph + t * sp * 0.3) % H
+            a = 0.5 + 0.5 * math.sin(t * 3 + k * 1.7)
+            col = (255, 240, 180, int(40 + 120 * a)); rr = r * (0.6 + 0.6 * a)
+            d.polygon([(x0, y - rr), (x0 + rr * 0.25, y), (x0, y + rr), (x0 - rr * 0.25, y)], fill=col)
+            d.polygon([(x0 - rr, y), (x0, y + rr * 0.25), (x0 + rr, y), (x0, y - rr * 0.25)], fill=col)
+        elif kind == "motes":
+            y = (ph + t * sp * 0.4) % H
+            x = x0 + 30 * math.sin(t * 0.7 + k)
+            d.ellipse([x - r * 0.3, y - r * 0.3, x + r * 0.3, y + r * 0.3], fill=(230, 230, 180, 60))
+
 # ---------- render ----------
 def render(short, outpath, only_frames=None):
     voice = prepare_voice(short) if any("say" in b for b in short["beats"]) else None
@@ -301,6 +323,10 @@ def render(short, outpath, only_frames=None):
         oy = int(300 + 280 * math.sin(t * 0.35))
         frame = bg.crop((0, oy, W, oy + H)).convert("RGBA")
         d = ImageDraw.Draw(frame)
+        if short.get("particles"):
+            pl_ = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            draw_particles(ImageDraw.Draw(pl_), short["particles"], t, short.get("seed", 1))
+            frame.alpha_composite(pl_)
         for bt, pl in zip(short["beats"], blocks):
             if bt["t0"] <= t < bt["t1"]:
                 lt = t - bt["t0"]
