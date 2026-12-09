@@ -1,4 +1,4 @@
-import math, random, subprocess, wave, os, sys
+import math, random, subprocess, wave, os, sys, re
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -6,6 +6,8 @@ W, H, FPS = 1080, 1920, 30
 ANTON = "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
 POP = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
 YELLOW = (255, 214, 10)
+TILT = True  # small random tilt per word = less template-like
+BOIL = True  # stop-motion 'line boil' on illustrations
 WHITE = (255, 255, 255)
 
 _font_cache = {}
@@ -58,6 +60,8 @@ class Word:
         sh.paste((0, 0, 0, 255), (10, 12), a)
         sh = sh.filter(ImageFilter.GaussianBlur(5))
         sh.alpha_composite(im, (0, 0))
+        ang = random.Random(hash(text) & 0xffff).uniform(-2.2, 2.2) if TILT else 0
+        if ang: sh = sh.rotate(ang, resample=Image.BICUBIC, expand=True)
         self.img = sh; self.w, self.h = sh.size
 
 def layout_block(spec, cy, maxw=1000):
@@ -68,8 +72,9 @@ def layout_block(spec, cy, maxw=1000):
         toks = text.split(" ")
         words = []
         for t in toks:
-            hl = t.startswith("*") and t.endswith("*") and len(t) > 1
-            words.append(Word(t.strip("*") if hl else t, size, hl, fp))
+            m = re.match(r"^\*(.+?)\*([.,!?:;…'\")]*)$", t)
+            hl = bool(m)
+            words.append(Word(m.group(1) + m.group(2) if hl else t, size, hl, fp))
         gap = int(size * 0.2) - 30
         line = []; lw = 0
         for wd in words:
@@ -263,7 +268,8 @@ def prepare_voice(short, gap=0.18, lead=0.15):
     clips = [tts(b["say"], short.get("voice", "am_michael"), short.get("speed", 0.82)) for b in short["beats"]]
     t = 0.0; track = []
     for b, c in zip(short["beats"], clips):
-        d = lead + len(c) / SR + gap
+        extra = b.get("pause", 0.25 if len(b["say"].split()) <= 5 else 0.0)
+        d = lead + len(c) / SR + gap + extra
         b["t0"], b["t1"] = t, t + d; b["speech"] = len(c) / SR
         track.append((t + lead, c)); t += d
     short["beats"][-1]["t1"] += 0.6
@@ -298,7 +304,14 @@ def render(short, outpath, only_frames=None):
         for bt, pl in zip(short["beats"], blocks):
             if bt["t0"] <= t < bt["t1"]:
                 lt = t - bt["t0"]
-                if "art" in bt: bt["art"](frame, d, lt, t)
+                if "art" in bt:
+                    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                    bt["art"](layer, ImageDraw.Draw(layer), lt, t)
+                    if BOIL:
+                        r = random.Random(fi // 4)
+                        layer = layer.rotate(r.uniform(-0.7, 0.7), resample=Image.BICUBIC, center=(W / 2, 1200),
+                                             translate=(r.uniform(-4, 4), r.uniform(-4, 4)))
+                    frame.alpha_composite(layer)
                 nw = max(1, len(pl))
                 step = min(0.16, max(0.05, bt.get("speech", 1.2) * 0.75 / nw))
                 draw_block(frame, pl, lt, step=step, out_t=bt["t1"] - t)
@@ -307,6 +320,14 @@ def render(short, outpath, only_frames=None):
         d.rounded_rectangle([60, 1700, W - 60, 1714], radius=7, fill=(255, 255, 255, 70))
         d.rounded_rectangle([60, 1700, 60 + int((W - 120) * t / dur), 1714], radius=7, fill=YELLOW)
         rgb = frame.convert("RGB")
+        # punch-in zoom on each new beat (like a human editor's cut)
+        for bt in short["beats"]:
+            lt = t - bt["t0"]
+            if 0 <= lt < 0.3 and bt["t0"] > 0:
+                z = 1 + 0.035 * (1 - ease_out(lt / 0.3))
+                zw, zh = int(W * z), int(H * z)
+                rgb = rgb.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+                break
         if proc: proc.stdin.write(rgb.tobytes())
         else: snaps.append(rgb)
     if proc:
