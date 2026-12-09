@@ -244,7 +244,7 @@ def make_audio(dur, beats, bpm, path, seed=0, key=0, voice=None):
 # ---------- voice ----------
 TTS_DIR = os.environ.get("TTS_DIR", "/home/claude/tts")
 _kok = None
-def tts(text, voice="am_michael", speed=0.95):
+def tts(text, voice="am_michael", speed=0.82):
     global _kok
     if _kok is None:
         from kokoro_onnx import Kokoro
@@ -260,7 +260,7 @@ def tts(text, voice="am_michael", speed=0.95):
 
 def prepare_voice(short, gap=0.18, lead=0.15):
     """Retimes beats from their 'say' lines; returns the voice track."""
-    clips = [tts(b["say"], short.get("voice", "am_michael"), short.get("speed", 0.95)) for b in short["beats"]]
+    clips = [tts(b["say"], short.get("voice", "am_michael"), short.get("speed", 0.82)) for b in short["beats"]]
     t = 0.0; track = []
     for b, c in zip(short["beats"], clips):
         d = lead + len(c) / SR + gap

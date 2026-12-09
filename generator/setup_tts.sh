@@ -1,5 +1,5 @@
 #!/bin/sh
-# Offline voiceover: Kokoro (Apache-2.0) via kokoro-onnx. Voice used: am_michael, speed 0.95 (~150–165 wpm overall incl. pauses).
+# Offline voiceover: Kokoro (Apache-2.0) via kokoro-onnx. Voice used: am_michael, speed 0.82 (~135–150 wpm overall incl. pauses).
 set -e
 mkdir -p /home/claude/tts && cd /home/claude/tts
 pip install --break-system-packages -q kokoro-onnx soundfile
