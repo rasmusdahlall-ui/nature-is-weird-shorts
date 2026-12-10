@@ -295,6 +295,15 @@ def draw_particles(d, kind, t, seed=1):
             col = (255, 240, 180, int(40 + 120 * a)); rr = r * (0.6 + 0.6 * a)
             d.polygon([(x0, y - rr), (x0 + rr * 0.25, y), (x0, y + rr), (x0 - rr * 0.25, y)], fill=col)
             d.polygon([(x0 - rr, y), (x0, y + rr * 0.25), (x0 + rr, y), (x0, y - rr * 0.25)], fill=col)
+        elif kind == "drips":  # slow falling goo drops (hagfish)
+            y = (ph + t * sp * 0.6) % (H + 80) - 40
+            d.ellipse([x0 - r * 0.45, y - r * 0.45, x0 + r * 0.45, y + r * 0.45], fill=(200, 255, 190, 55))
+            d.line([(x0, y - r * 1.4), (x0, y - r * 0.3)], fill=(200, 255, 190, 40), width=max(2, int(r * 0.3)))
+        elif kind == "stars":  # fixed twinkling dots (space)
+            y = ph % H
+            a = 0.5 + 0.5 * math.sin(t * 2.2 + k * 2.9)
+            rr = 2 + r * 0.18 * (0.5 + a)
+            d.ellipse([x0 - rr, y - rr, x0 + rr, y + rr], fill=(255, 255, 255, int(60 + 150 * a)))
         elif kind == "motes":
             y = (ph + t * sp * 0.4) % H
             x = x0 + 30 * math.sin(t * 0.7 + k)
@@ -316,7 +325,7 @@ def render(short, outpath, only_frames=None):
         tmp = outpath + ".tmp.mp4"
         proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                                  "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
-                                 "-crf", "18", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                                 "-crf", "23", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     snaps = []
     for fi in frames:
         t = fi / FPS
@@ -363,7 +372,7 @@ def render(short, outpath, only_frames=None):
         make_audio(dur, [b["t0"] for b in short["beats"]], short.get("bpm", 112), wav, seed=short.get("seed", 1), key=short.get("key", 0), voice=voice)
         tmp2 = outpath + ".tmp2.mp4"
         r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-map", "0:v", "-map", "1:a",
-                            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", tmp2])
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest", tmp2])
         if r.returncode == 0:
             os.replace(tmp2, outpath); os.remove(tmp); os.remove(wav)
     return snaps

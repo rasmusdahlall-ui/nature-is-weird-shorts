@@ -7,6 +7,9 @@
 | 2026-12-10 | 4 | Sea otter – link paws in rafts, kelp-wrapped pups, densest fur | Why do these HOLD HANDS? |
 | 2026-12-10 | 5 | Sea cucumber – breathes through its butt, pearlfish lodger, throws organs | It breathes through its BUTT |
 | 2026-12-10 | 6 | Mantis shrimp – 50 mph club, cavitation light, double hit, Tyson | This punch MAKES LIGHT |
+| 2026-12-11 | 7 | Hagfish – slime swells ~10,000×, clogs gills, knot-tying, sneezes | You BITE this fish |
+| 2026-12-11 | 8 | Venus flytrap – counts touches (2 to snap, 5 to digest), Carolinas only | This plant can COUNT |
+| 2026-12-11 | 9 | Tardigrade – survived open space (2007), tun state, 30+ yrs frozen, heat weakness | This animal went to SPACE |
 
 # Batch details (hook style / structure / pace)
 | Date | # | File | Hook style | Structure | Length s | Words | wpm | Voice |
@@ -14,3 +17,14 @@
 | 2026-12-10 | 4 | videos/2026-12-10/04_otter.mp4 | question (cute) | question → reveal → mechanism → bonus | 36.0 | 82 | 137 | am_michael 0.85 |
 | 2026-12-10 | 5 | videos/2026-12-10/05_seacucumber.mp4 | gross bold claim | claim → how it works → escalation (lodger) → bonus | 39.0 | 88 | 135 | am_michael 0.85 |
 | 2026-12-10 | 6 | videos/2026-12-10/06_mantis.mp4 | extreme claim | escalating numbers (speed → g → boil → light → double hit) → bonus | 38.7 | 88 | 136 | am_michael 0.85 |
+| 2026-12-11 | 7 | videos/2026-12-11/07_hagfish.mp4 | second-person scenario ("You're a shark") | scenario → reveal → mechanism → self-defense question → knot → bonus | 37.0 | 89 | 144 | am_michael 0.85 |
+| 2026-12-11 | 8 | videos/2026-12-11/08_flytrap.mp4 | short bold claim (plant can count) | claim → test 1/2/5 touches (counting) → bonus range | 35.9 | 83 | 139 | am_michael 0.88 |
+| 2026-12-11 | 9 | videos/2026-12-11/09_tardigrade.mp4 | extreme claim (space, no suit) | claim → proof (2007 mission) → how (tun) → more proof → weakness twist | 38.9 | 89 | 137 | am_michael 0.88 |
+
+# Publishing 2026-12-11 (Buffer, org "My organization")
+| # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
+|---|---|---|---|---|
+| 7 | 2026-12-11 10:00 | YouTube | pending | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_hagfish.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PopSci, Smithsonian, NatGeo) |
+| 8 | 2026-12-11 14:00 | YouTube | pending | licence-check OK (listed assets only, art_flytrap.py; own wording; advertiser-friendly; title matches; facts: Science News/Böhm 2016, BioNumbers/Trewavas 2017, Smithsonian) |
+| 9 | 2026-12-11 16:00 | YouTube + Instagram | pending | licence-check OK (listed assets only, art_tardigrade.py; own wording; advertiser-friendly; title matches; facts: ESA, ScienceDaily 2016, Smithsonian 2020/Neves et al.) |
+Instagram already had 2 reels on 2026-12-11 (otter 12:00, mantis 19:00), so only #9 goes to Instagram tomorrow (max 3/day).
