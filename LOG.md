@@ -24,7 +24,7 @@
 # Publishing 2026-12-11 (Buffer, org "My organization")
 | # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
 |---|---|---|---|---|
-| 7 | 2026-12-11 10:00 | YouTube | pending | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_hagfish.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PopSci, Smithsonian, NatGeo) |
-| 8 | 2026-12-11 14:00 | YouTube | pending | licence-check OK (listed assets only, art_flytrap.py; own wording; advertiser-friendly; title matches; facts: Science News/Böhm 2016, BioNumbers/Trewavas 2017, Smithsonian) |
-| 9 | 2026-12-11 16:00 | YouTube + Instagram | pending | licence-check OK (listed assets only, art_tardigrade.py; own wording; advertiser-friendly; title matches; facts: ESA, ScienceDaily 2016, Smithsonian 2020/Neves et al.) |
+| 7 | 2026-12-11 10:00 | YouTube | YT 6b1b065a50fca4d99529b7b9 | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_hagfish.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PopSci, Smithsonian, NatGeo) |
+| 8 | 2026-12-11 14:00 | YouTube | YT 6b1b065a77b2a2a4c5f85915 | licence-check OK (listed assets only, art_flytrap.py; own wording; advertiser-friendly; title matches; facts: Science News/Böhm 2016, BioNumbers/Trewavas 2017, Smithsonian) |
+| 9 | 2026-12-11 16:00 | YouTube + Instagram | YT 6b1b065b625585b8a1cbf536, IG 6b1b065b625585b8a1cbf537 | licence-check OK (listed assets only, art_tardigrade.py; own wording; advertiser-friendly; title matches; facts: ESA, ScienceDaily 2016, Smithsonian 2020/Neves et al.) |
 Instagram already had 2 reels on 2026-12-11 (otter 12:00, mantis 19:00), so only #9 goes to Instagram tomorrow (max 3/day).
