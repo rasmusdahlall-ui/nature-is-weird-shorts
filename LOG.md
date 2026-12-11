@@ -10,6 +10,7 @@
 | 2026-12-11 | 7 | Hagfish – slime swells ~10,000×, clogs gills, knot-tying, sneezes | You BITE this fish |
 | 2026-12-11 | 8 | Venus flytrap – counts touches (2 to snap, 5 to digest), Carolinas only | This plant can COUNT |
 | 2026-12-11 | 9 | Tardigrade – survived open space (2007), tun state, 30+ yrs frozen, heat weakness | This animal went to SPACE |
+| 2026-12-12 | 10 | Koala – human-like fingerprints, no prints on wombats/kangaroos, 18–22 h sleep, joeys eat pap | Human or KOALA? |
 
 # Batch details (hook style / structure / pace)
 | Date | # | File | Hook style | Structure | Length s | Words | wpm | Voice |
@@ -20,6 +21,7 @@
 | 2026-12-11 | 7 | videos/2026-12-11/07_hagfish.mp4 | second-person scenario ("You're a shark") | scenario → reveal → mechanism → self-defense question → knot → bonus | 37.0 | 89 | 144 | am_michael 0.85 |
 | 2026-12-11 | 8 | videos/2026-12-11/08_flytrap.mp4 | short bold claim (plant can count) | claim → test 1/2/5 touches (counting) → bonus range | 35.9 | 83 | 139 | am_michael 0.88 |
 | 2026-12-11 | 9 | videos/2026-12-11/09_tardigrade.mp4 | extreme claim (space, no suit) | claim → proof (2007 mission) → how (tun) → more proof → weakness twist | 38.9 | 89 | 137 | am_michael 0.88 |
+| 2026-12-12 | 10 | videos/2026-12-12/10_koala.mp4 | quiz ("Human fingerprint, or koala?") | quiz → reveal → microscope proof → cousins have none → why (grip) → diet/sleep → pap bonus | 37.9 | 87 | 138 | am_michael 0.92 |
 
 # Publishing 2026-12-11 (Buffer, org "My organization")
 | # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
@@ -28,3 +30,9 @@
 | 8 | 2026-12-11 14:00 | YouTube | YT 6b1b065a77b2a2a4c5f85915 | licence-check OK (listed assets only, art_flytrap.py; own wording; advertiser-friendly; title matches; facts: Science News/Böhm 2016, BioNumbers/Trewavas 2017, Smithsonian) |
 | 9 | 2026-12-11 16:00 | YouTube + Instagram | YT 6b1b065b625585b8a1cbf536, IG 6b1b065b625585b8a1cbf537 | licence-check OK (listed assets only, art_tardigrade.py; own wording; advertiser-friendly; title matches; facts: ESA, ScienceDaily 2016, Smithsonian 2020/Neves et al.) |
 Instagram already had 2 reels on 2026-12-11 (otter 12:00, mantis 19:00), so only #9 goes to Instagram tomorrow (max 3/day).
+
+# Publishing 2026-12-12 (Buffer, org "My organization")
+Step 0: no posts with status "error". Flytrap (#8) and tardigrade (#9) YouTube posts had already been moved by the daily-limit repair to 2026-12-12 10:00 and 14:00, so only the 16:00 YouTube slot was free → N = 1.
+| # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
+|---|---|---|---|---|
+| 10 | 2026-12-12 16:00 | YouTube + Instagram | (filled in after scheduling) | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX + new code-drawn 'leaves' particles, art_koala.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PBS NOVA/Henneberg, National Geographic "Koalas 101", National Geographic "koala mom poop") |

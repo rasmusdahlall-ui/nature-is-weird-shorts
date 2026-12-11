@@ -37,3 +37,29 @@ Takeaways (preliminary):
 3. The wombat Short was published twice on YouTube (second time via shareNow at 16:13 UTC, 0 views). Duplicate uploads can look like reused content – worth deleting the duplicate in YouTube Studio.
 4. Instagram has no metrics yet; YouTube vs Instagram comparison from the next run. Pace (135–145 wpm), longer explanatory scripts and human tone: nothing in the data argues against them yet.
 Used for today's batch: one gross-funny animal (hagfish), one plant with a "counting" hook (flytrap, tests whether plants can work with a stronger hook than bananas), one cute tiny animal (tardigrade).
+
+## 2026-12-11 (evening run)
+Source: Buffer `list_posts` with metrics (org "My organization"). YouTube metrics refreshed 18:16 UTC, Instagram 16:13 UTC. YouTube via Buffer gives views/likes/comments only (no avg view duration); Instagram gives avg watch time. No vidIQ credits spent.
+Only the octopus Short is ≥ 48 h old; posts < 24 h after send are marked "too early".
+
+| Platform | # | Topic | Hook style | Structure | Length | Words | wpm | Sent (UTC) | Views | Avg watch | % viewed | Likes | Comments | Shares |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 1 | Octopus | bold claim | claim → mechanism → bonus | 35.7 s | – | – | 12-09 17:06 | 2 (≥48 h: judged) | n/a | n/a | 0 | 0 | n/a |
+| YouTube | 2 | Wombat | bold claim (gross) | claim → mechanism → bonus | 34.8 s | – | – | 12-10 09:04 | 1,036 | n/a | n/a | 4 | 0 | n/a |
+| YouTube | 4 | Sea otter | question (cute) | question → reveal → mechanism → bonus | 36.0 s | 82 | 137 | 12-10 11:03 | 1,082 | n/a | n/a | 5 | 0 | n/a |
+| YouTube | 3 | Banana | myth-busting | myth vs fact | 32.3 s | – | – | 12-10 15:06 | 982 | n/a | n/a | 9 | 0 | n/a |
+| YouTube | 5 | Sea cucumber | gross bold claim | claim → how → escalation → bonus | 39.0 s | 88 | 135 | 12-10 17:00 | 3 | n/a | n/a | 0 | 0 | n/a |
+| YouTube | 6 | Mantis shrimp | extreme claim | escalating numbers → bonus | 38.7 s | 88 | 136 | 12-10 19:00 | 3 | n/a | n/a | 0 | 0 | n/a |
+| YouTube | 7 | Hagfish | 2nd-person scenario | scenario → reveal → mechanism → knot → bonus | 37.0 s | 89 | 144 | 12-11 09:01 | 1,060 (too early) | n/a | n/a | 9 | 0 | n/a |
+| Instagram | 2 | Wombat | bold claim (gross) | – | 34.8 s | – | – | 12-10 16:14 | 114 (reach 95) | 8.3 s | 24 % | 1 (+1 save) | 0 | 0 |
+| Instagram | 5 | Sea cucumber | gross bold claim | – | 39.0 s | 88 | 135 | 12-10 19:15 | 131 (reach 108) | 10.5 s | 27 % | 0 | 0 | 0 |
+| Instagram | 4 | Sea otter | question (cute) | – | 36.0 s | 82 | 137 | 12-11 11:02 | 130 (too early) | 6.4 s | 18 % | 1 | 0 | 0 |
+| Instagram | 9 | Tardigrade | extreme claim | – | 38.9 s | 89 | 137 | 12-11 15:05 | 17 (too early) | 7.2 s | 18 % | 0 | 0 | 0 |
+| Instagram | 6 | Mantis shrimp | extreme claim | – | 38.7 s | 88 | 136 | 12-11 18:07 | no metrics yet | – | – | – | – | – |
+
+Takeaways:
+1. **YouTube is all-or-nothing and it lines up with send time, not topic**: every Short sent 09:00–15:06 UTC got ~1,000 views; every one sent 17:00 UTC or later (octopus, sea cucumber, mantis) got 2–3. Keep to the 10/14/16 Copenhagen slots (09/13/15 UTC) and never post in the evening. Could also be YouTube throttling a 3rd+ upload per day; tomorrow's 3 uploads (10/14/16) will test that.
+2. Hagfish (2nd-person scenario hook) has 9 likes on 1,060 views within 9 h – the best like rate so far (0.85 %) together with banana (0.92 %). Scenario/quiz hooks that talk to the viewer look worth repeating.
+3. **Instagram reach is ~100–130 per reel and people leave early**: avg watch 6–10 s of 35–39 s (18–27 %). The gross sea-cucumber hook held best (10.5 s). IG needs a stronger first 3 seconds (on-screen question/quiz) more than longer scripts.
+4. Zero comments on both platforms so far. Rasmus' choices (135–150 wpm, longer explanatory scripts, human tone, subject pictures) are not contradicted by the data; IG retention is the one place where a shorter cut could be tested later.
+Used today: koala (cute + mild gross-out, big subject picture) with a new **quiz hook** ("Human or koala?") aimed at the first-3-seconds problem.

@@ -304,6 +304,11 @@ def draw_particles(d, kind, t, seed=1):
             a = 0.5 + 0.5 * math.sin(t * 2.2 + k * 2.9)
             rr = 2 + r * 0.18 * (0.5 + a)
             d.ellipse([x0 - rr, y - rr, x0 + rr, y + rr], fill=(255, 255, 255, int(60 + 150 * a)))
+        elif kind == "leaves":  # slow tumbling little leaves (koala)
+            y = (ph + t * sp * 0.5) % (H + 80) - 40
+            x = x0 + 40 * math.sin(t * 0.9 + k)
+            a = t * 1.2 + k; ca, sa = math.cos(a), math.sin(a); L = r * 1.3
+            d.polygon([(x - L * ca, y - L * sa), (x - L * 0.3 * sa, y + L * 0.3 * ca), (x + L * ca, y + L * sa), (x + L * 0.3 * sa, y - L * 0.3 * ca)], fill=(170, 220, 190, 55))
         elif kind == "motes":
             y = (ph + t * sp * 0.4) % H
             x = x0 + 30 * math.sin(t * 0.7 + k)
