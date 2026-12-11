@@ -35,4 +35,6 @@ Instagram already had 2 reels on 2026-12-11 (otter 12:00, mantis 19:00), so only
 Step 0: no posts with status "error". Flytrap (#8) and tardigrade (#9) YouTube posts had already been moved by the daily-limit repair to 2026-12-12 10:00 and 14:00, so only the 16:00 YouTube slot was free → N = 1.
 | # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
 |---|---|---|---|---|
-| 10 | 2026-12-12 16:00 | YouTube + Instagram | (filled in after scheduling) | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX + new code-drawn 'leaves' particles, art_koala.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PBS NOVA/Henneberg, National Geographic "Koalas 101", National Geographic "koala mom poop") |
+| 10 | IG 2026-12-12 16:00; YT 2026-12-13 10:00 | YouTube + Instagram | YT 6b1c558da005c256b60d6faf, IG 6b1c55842db604a5089c6952 | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX + new code-drawn 'leaves' particles, art_koala.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PBS NOVA/Henneberg, National Geographic "Koalas 101", National Geographic "koala mom poop") |
+
+Buffer refused YouTube 2026-12-12 16:00: "maximum number of posts YouTube allows in a day (2)" → YouTube moved to 2026-12-13 10:00 (no same-day retry). Buffer's YouTube cap is effectively 2 uploads/day, not 3: count only 2 YouTube slots per day when planning N.
