@@ -343,7 +343,8 @@ def render(short, outpath, only_frames=None):
             frame.alpha_composite(pl_)
         for bt, pl in zip(short["beats"], blocks):
             if bt["t0"] <= t < bt["t1"]:
-                lt = t - bt["t0"]
+                # 'lead_in' (s): beat starts already fully drawn, so frame 0 shows subject + hook (no build-up)
+                lt = t - bt["t0"] + bt.get("lead_in", 0)
                 if "art" in bt:
                     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                     bt["art"](layer, ImageDraw.Draw(layer), lt, t)

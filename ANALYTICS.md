@@ -1,5 +1,7 @@
 # Watch-time analytics – Nature Is Weird
 
+**CURRENT BEST PATTERN (updated 2026-12-12):** YouTube = well-known animal/plant + surprising fact, sent 10:00–14:00 Copenhagen (every daytime Short ≈ 1,000 views; every evening one 2–3). Best like rate with myth-bust / direct-"you" hooks (banana 0.92 %, hagfish 0.85 %). Instagram ≈ 100–150 views per reel whatever the topic; gross or extreme hooks hold longest (10–12 s avg watch vs 7 s for cute).
+
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
 
@@ -63,3 +65,33 @@ Takeaways:
 3. **Instagram reach is ~100–130 per reel and people leave early**: avg watch 6–10 s of 35–39 s (18–27 %). The gross sea-cucumber hook held best (10.5 s). IG needs a stronger first 3 seconds (on-screen question/quiz) more than longer scripts.
 4. Zero comments on both platforms so far. Rasmus' choices (135–150 wpm, longer explanatory scripts, human tone, subject pictures) are not contradicted by the data; IG retention is the one place where a shorter cut could be tested later.
 Used today: koala (cute + mild gross-out, big subject picture) with a new **quiz hook** ("Human or koala?") aimed at the first-3-seconds problem.
+
+## 2026-12-12 (evening run)
+Source: Buffer `list_posts` with metrics (org "My organization"). Instagram metrics refreshed 12-12 16:14 UTC; YouTube metrics for the older Shorts last refreshed 12-11 18:16 UTC, and for flytrap/tardigrade they were read 1–2 min after sending (0 views = no data, not a flop). Buffer gives no YouTube watch time; no vidIQ credits spent.
+Judged = sent ≥ 48 h before this run (19:48 UTC); everything else is an early signal.
+
+| Platform | # | Topic | Hook style | Length | Short-cut | Words | wpm | Sent (UTC) | Views | Avg watch | % viewed | Likes | Comments | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 1 | Octopus | bold claim | 35.7 s | no | – | – | 12-09 17:06 | 2 | n/a | n/a | 0 | 0 | n/a | judged |
+| YouTube | 2 | Wombat | bold claim (gross) | 34.8 s | no | – | – | 12-10 09:04 | 1,036 | n/a | n/a | 4 | 0 | n/a | judged |
+| YouTube | 4 | Sea otter | question (cute) | 36.0 s | no | 82 | 137 | 12-10 11:03 | 1,082 | n/a | n/a | 5 | 0 | n/a | judged |
+| YouTube | 3 | Banana | myth-bust | 32.3 s | no | – | – | 12-10 15:06 | 982 | n/a | n/a | 9 | 0 | n/a | judged |
+| YouTube | 5 | Sea cucumber | gross claim | 39.0 s | no | 88 | 135 | 12-10 17:00 | 3 | n/a | n/a | 0 | 0 | n/a | judged |
+| YouTube | 6 | Mantis shrimp | extreme claim | 38.7 s | no | 88 | 136 | 12-10 19:00 | 3 | n/a | n/a | 0 | 0 | n/a | judged |
+| YouTube | 7 | Hagfish | 2nd-person "you" | 37.0 s | no | 89 | 144 | 12-11 09:01 | 1,060 (stale) | n/a | n/a | 9 | 0 | n/a | early |
+| YouTube | 8 | Venus flytrap | bold claim | 35.9 s | no | 83 | 139 | 12-12 09:01 | no data yet | n/a | n/a | – | – | n/a | early |
+| YouTube | 9 | Tardigrade | extreme claim | 38.9 s | no | 89 | 137 | 12-12 13:03 | no data yet | n/a | n/a | – | – | n/a | early |
+| Instagram | 2 | Wombat | bold claim (gross) | 34.8 s | no | – | – | 12-10 16:14 | 117 (reach 99) | 8.2 s | 23 % | 1 (+1 save) | 0 | 0 | judged |
+| Instagram | 5 | Sea cucumber | gross claim | 39.0 s | no | 88 | 135 | 12-10 19:15 | 131 (reach 108) | 10.5 s | 27 % | 0 | 0 | 0 | judged |
+| Instagram | 4 | Sea otter | question (cute) | 36.0 s | no | 82 | 137 | 12-11 11:02 | 151 (reach 137) | 6.9 s | 19 % | 3 | 0 | 0 | early |
+| Instagram | 9 | Tardigrade | extreme claim | 38.9 s | no | 89 | 137 | 12-11 15:05 | 63 (reach 52) | 12.4 s | 32 % | 0 | 0 | 0 | early |
+| Instagram | 6 | Mantis shrimp | extreme claim | 38.7 s | no | 88 | 136 | 12-11 18:07 | 108 (reach 102) | 7.0 s | 18 % | 2 | 0 | 0 | early |
+| Instagram | 3 | Banana | myth-bust | 32.3 s | no | – | – | 12-12 11:05 | 116 (reach 100) | 9.2 s | 28 % | 1 | 0 | 0 | early |
+| Instagram | 10 | Koala | quiz | 37.9 s | no | 87 | 138 | 12-12 15:03 | 4 (1 h old) | 0.9 s | – | 0 | 0 | 0 | too early |
+
+Takeaways:
+1. Send time is still the strongest YouTube signal (judged posts): 3 of 3 daytime Shorts ≈ 1,000 views, 3 of 3 evening ones ≤ 3. The 10:00/14:00 slot rule stays; not enough posts per slot (< 6) to compare 10:00 vs 14:00 yet.
+2. YouTube like rate is best for the myth-bust (banana 0.92 %) and the direct "you" hook (hagfish 0.85 %) vs 0.4–0.5 % for cute/claim hooks → today's Short combines both ("You've been lied to about ostriches").
+3. Instagram reach is flat (≈ 100–150) and viewers leave after 7–12 s of 32–39 s (18–32 %). The highest % viewed were tardigrade (32 %, extreme claim), banana (28 %, shortest video) and sea cucumber (27 %, gross) → shorter + sharper hooks look right for IG; the first short-cut test (#11, 25.6 s) starts tomorrow.
+4. Still zero comments on 17 posts → every video now ends with a spoken + on-screen either/or question (from #11 on).
+Used today: ostrich (well-known animal, myth-bust + "you" hook, frame 0 = subject + hook, short-cut 25.6 s).

@@ -11,6 +11,7 @@
 | 2026-12-11 | 8 | Venus flytrap – counts touches (2 to snap, 5 to digest), Carolinas only | This plant can COUNT |
 | 2026-12-11 | 9 | Tardigrade – survived open space (2007), tun state, 30+ yrs frozen, heat weakness | This animal went to SPACE |
 | 2026-12-12 | 10 | Koala – human-like fingerprints, no prints on wombats/kangaroos, 18–22 h sleep, joeys eat pap | Human or KOALA? |
+| 2026-12-13 | 11 | Ostrich – don't bury heads; sprint 70 km/h, flop flat when cornered, head in nest hole to turn eggs, eye bigger than brain | You've been LIED to about OSTRICHES |
 
 # Batch details (hook style / structure / pace)
 | Date | # | File | Hook style | Structure | Length s | Words | wpm | Voice |
@@ -22,6 +23,7 @@
 | 2026-12-11 | 8 | videos/2026-12-11/08_flytrap.mp4 | short bold claim (plant can count) | claim → test 1/2/5 touches (counting) → bonus range | 35.9 | 83 | 139 | am_michael 0.88 |
 | 2026-12-11 | 9 | videos/2026-12-11/09_tardigrade.mp4 | extreme claim (space, no suit) | claim → proof (2007 mission) → how (tun) → more proof → weakness twist | 38.9 | 89 | 137 | am_michael 0.88 |
 | 2026-12-12 | 10 | videos/2026-12-12/10_koala.mp4 | quiz ("Human fingerprint, or koala?") | quiz → reveal → microscope proof → cousins have none → why (grip) → diet/sleep → pap bonus | 37.9 | 87 | 138 | am_michael 0.92 |
+| 2026-12-13 | 11 | videos/2026-12-13/11_ostrich.mp4 | (a)+(b) direct "you" + myth-bust ("You've been lied to about ostriches") | hook+subject at frame 0 → open loop ("truth is cuter") → run 70 km/h → flop flat → eye > brain → payoff (head in nest = turning eggs) → either/or question; **short-cut** | 25.6 | 64 | 150 | am_michael 0.90 |
 
 # Publishing 2026-12-11 (Buffer, org "My organization")
 | # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
@@ -38,3 +40,10 @@ Step 0: no posts with status "error". Flytrap (#8) and tardigrade (#9) YouTube p
 | 10 | IG 2026-12-12 16:00; YT 2026-12-13 10:00 | YouTube + Instagram | YT 6b1c558da005c256b60d6faf, IG 6b1c55842db604a5089c6952 | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX + new code-drawn 'leaves' particles, art_koala.py; own wording; advertiser-friendly mild gross-out, no gore; title matches; facts: PBS NOVA/Henneberg, National Geographic "Koalas 101", National Geographic "koala mom poop") |
 
 Buffer refused YouTube 2026-12-12 16:00: "maximum number of posts YouTube allows in a day (2)" → YouTube moved to 2026-12-13 10:00 (no same-day retry). Buffer's YouTube cap is effectively 2 uploads/day, not 3: count only 2 YouTube slots per day when planning N.
+
+# Publishing 2026-12-13 (Buffer, org "My organization")
+Step 0: no posts with status "error". YouTube 2026-12-13 10:00 already holds #10 koala → only the 14:00 slot is free → N = 1.
+YouTube slot set to 14:10 (inside the 14:00 slot) so the rolling 24 h never holds 3 uploads: tardigrade went out 2026-12-12 14:03.
+| # | Hook style | Short-cut | Words | wpm | Comment question | Planned (Europe/Copenhagen) | Buffer post ids | Licence check |
+|---|---|---|---|---|---|---|---|---|
+| 11 | (a)+(b) "you" + myth-bust | yes (25.6 s) | 64 | 150 | Speed or eyes. Which do you want? | YT 2026-12-13 14:10; IG 2026-12-13 14:00 | PENDING | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_ostrich.py drawn in code; own wording; advertiser-friendly, no gore; title matches; facts: San Diego Zoo, National Geographic Kids, Live Science, Smithsonian's National Zoo, IFLScience citing ocular/brain studies) |
