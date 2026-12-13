@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-12):** YouTube = well-known animal/plant + surprising fact, sent 10:00–14:00 Copenhagen (every daytime Short ≈ 1,000 views; every evening one 2–3). Best like rate with myth-bust / direct-"you" hooks (banana 0.92 %, hagfish 0.85 %). Instagram ≈ 100–150 views per reel whatever the topic; gross or extreme hooks hold longest (10–12 s avg watch vs 7 s for cute).
+**CURRENT BEST PATTERN (updated 2026-12-13):** YouTube = well-known animal/plant + surprising fact, sent 10:00–14:00 Copenhagen (every daytime Short ≈ 900–1,250 views; every evening one 1–3). Best YouTube like rate with myth-bust / direct-"you" hooks (banana 0.9 %, hagfish 0.8 %, tardigrade 1.0 %). Instagram ≈ 100–150 views per reel; early best = ostrich short-cut (25.6 s, "you" + myth-bust hook): 226 views, 41 % viewed, vs 18–31 % for 32–39 s reels.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -95,3 +95,34 @@ Takeaways:
 3. Instagram reach is flat (≈ 100–150) and viewers leave after 7–12 s of 32–39 s (18–32 %). The highest % viewed were tardigrade (32 %, extreme claim), banana (28 %, shortest video) and sea cucumber (27 %, gross) → shorter + sharper hooks look right for IG; the first short-cut test (#11, 25.6 s) starts tomorrow.
 4. Still zero comments on 17 posts → every video now ends with a spoken + on-screen either/or question (from #11 on).
 Used today: ostrich (well-known animal, myth-bust + "you" hook, frame 0 = subject + hook, short-cut 25.6 s).
+
+## 2026-12-13 (evening run)
+Source: Buffer `list_posts` with metrics (org "My organization"). Instagram metrics refreshed 12-13 16:14 UTC. YouTube metrics in Buffer were last refreshed 12-12 20:31 UTC (koala and ostrich read 1–2 min after sending = no data yet, not flops). No YouTube watch time via Buffer; no vidIQ credits spent.
+Judged = sent ≥ 48 h before this run (19:48 UTC 12-13); the rest are early signals.
+
+| Platform | # | Topic | Hook style | Length | Short-cut | Words | wpm | Sent (CET) | Views | Avg watch | % viewed | Likes | Comments | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 2 | Wombat | bold claim (gross) | 34.8 s | no | – | – | 12-10 10:04 | 1,235 | n/a | n/a | 6 | 0 | n/a | judged |
+| YouTube | 4 | Sea otter | question (cute) | 36.0 s | no | 82 | 137 | 12-10 12:03 | 1,207 | n/a | n/a | 6 | 0 | n/a | judged |
+| YouTube | 3 | Banana | myth-bust | 32.3 s | no | – | – | 12-10 16:06 | 1,218 | n/a | n/a | 11 | 0 | n/a | judged |
+| YouTube | 5/6/1 | Sea cucumber / mantis / octopus | claims | 36–39 s | no | 88 | 135 | evenings 18–20 | 1 / 3 / 2 | n/a | n/a | 0 | 0 | n/a | judged |
+| YouTube | 7 | Hagfish | 2nd-person "you" | 37.0 s | no | 89 | 144 | 12-11 10:01 | 1,092 | n/a | n/a | 9 | 0 | n/a | judged |
+| YouTube | 8 | Venus flytrap | bold claim | 35.9 s | no | 83 | 139 | 12-12 10:01 | 867 (stale) | n/a | n/a | 7 | 0 | n/a | early |
+| YouTube | 9 | Tardigrade | extreme claim | 38.9 s | no | 89 | 137 | 12-12 14:03 | 991 (stale) | n/a | n/a | 10 | 0 | n/a | early |
+| YouTube | 10 | Koala | quiz | 37.9 s | no | 87 | 138 | 12-13 10:01 | no data yet | n/a | n/a | – | – | n/a | too early |
+| YouTube | 11 | Ostrich | "you" + myth-bust | 25.6 s | yes | 64 | 150 | 12-13 14:10 | no data yet | n/a | n/a | – | – | n/a | too early |
+| Instagram | 2 | Wombat | bold claim (gross) | 34.8 s | no | – | – | 12-10 17:14 | 119 (reach 99) | 8.3 s | 24 % | 1 (+1 save) | 0 | 0 | judged |
+| Instagram | 5 | Sea cucumber | gross claim | 39.0 s | no | 88 | 135 | 12-10 20:15 | 131 (reach 108) | 10.5 s | 27 % | 0 | 0 | 0 | judged |
+| Instagram | 4 | Sea otter | question (cute) | 36.0 s | no | 82 | 137 | 12-11 12:02 | 151 (reach 137) | 6.9 s | 19 % | 3 | 0 | 0 | judged |
+| Instagram | 9 | Tardigrade | extreme claim | 38.9 s | no | 89 | 137 | 12-11 16:05 | 63 (reach 52) | 12.4 s | 32 % | 0 | 0 | 0 | judged |
+| Instagram | 6 | Mantis shrimp | extreme claim | 38.7 s | no | 88 | 136 | 12-11 19:07 | 108 (reach 102) | 7.0 s | 18 % | 2 | 0 | 0 | early (46 h) |
+| Instagram | 3 | Banana | myth-bust | 32.3 s | no | – | – | 12-12 12:05 | 116 (reach 100) | 9.2 s | 28 % | 1 | 0 | 0 | early |
+| Instagram | 10 | Koala | quiz | 37.9 s | no | 87 | 138 | 12-12 16:03 | 122 (reach 103) | 11.6 s | 31 % | 2 | 0 | 0 | early |
+| Instagram | 11 | Ostrich | "you" + myth-bust | 25.6 s | yes | 64 | 150 | 12-13 14:03 | 226 (reach 169) | 10.5 s | 41 % | 2 | 0 | 0 | early (7 h) |
+
+Takeaways:
+1. YouTube send-time rule confirmed again on judged posts: 4 of 4 daytime Shorts 1,090–1,235 views, 3 of 3 evening ones ≤ 3. Slot sample still too small (< 6 per slot) to compare 10:00 vs 14:00; no slot change.
+2. Instagram: the first short-cut (ostrich, 25.6 s, "you" + myth-bust) already has the most views (226, ~2× the usual) and the best % viewed (41 %) after only 7 h. Early signal only; length test needs ≥ 6 videos per length before a verdict.
+3. Like rate stays best for myth-bust / direct-"you" / extreme hooks (0.8–1.0 %) vs cute/question (0.5 %). Still 0 comments on 22 posts; either/or questions started with #11 – too early to judge.
+4. Rasmus' pace (~140 wpm), explanatory scripts, human tone and subject pictures: nothing in the data argues against them; IG retention is the one place a shorter cut may win.
+Used for 2026-12-14: goldfish (winning pattern: well-known animal + myth-bust, direct "you" hook) and flamingo (quiz hook, well-known animal, gross-ish open loop). Even day → no short-cut today.

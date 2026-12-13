@@ -12,6 +12,8 @@
 | 2026-12-11 | 9 | Tardigrade – survived open space (2007), tun state, 30+ yrs frozen, heat weakness | This animal went to SPACE |
 | 2026-12-12 | 10 | Koala – human-like fingerprints, no prints on wombats/kangaroos, 18–22 h sleep, joeys eat pap | Human or KOALA? |
 | 2026-12-13 | 11 | Ostrich – don't bury heads; sprint 70 km/h, flop flat when cornered, head in nest hole to turn eggs, eye bigger than brain | You've been LIED to about OSTRICHES |
+| 2026-12-14 | 12 | Goldfish – 3-second memory myth, red/blue paddle, mazes months later, 1-hour food lever, 20-year lifespan | Your GOLDFISH remembers more than you think |
+| 2026-12-14 | 13 | Flamingo – chicks hatch grey, pink comes from carotenoids in algae/brine shrimp, red crop milk drains parents to white | Guess the color of baby FLAMINGOS |
 
 # Batch details (hook style / structure / pace)
 | Date | # | File | Hook style | Structure | Length s | Words | wpm | Voice |
@@ -24,6 +26,8 @@
 | 2026-12-11 | 9 | videos/2026-12-11/09_tardigrade.mp4 | extreme claim (space, no suit) | claim → proof (2007 mission) → how (tun) → more proof → weakness twist | 38.9 | 89 | 137 | am_michael 0.88 |
 | 2026-12-12 | 10 | videos/2026-12-12/10_koala.mp4 | quiz ("Human fingerprint, or koala?") | quiz → reveal → microscope proof → cousins have none → why (grip) → diet/sleep → pap bonus | 37.9 | 87 | 138 | am_michael 0.92 |
 | 2026-12-13 | 11 | videos/2026-12-13/11_ostrich.mp4 | (a)+(b) direct "you" + myth-bust ("You've been lied to about ostriches") | hook+subject at frame 0 → open loop ("truth is cuter") → run 70 km/h → flop flat → eye > brain → payoff (head in nest = turning eggs) → either/or question; **short-cut** | 25.6 | 64 | 150 | am_michael 0.90 |
+| 2026-12-14 | 12 | videos/2026-12-14/12_goldfish.mp4 | (a) direct "you" + myth-bust ("Your goldfish remembers more than you think") | subject+hook at frame 0 → open loop ("it can learn dinner time") → red/blue paddle → keeps picking red → mazes months later → payoff: 1-hour lever pushed on time → 20-year bonus → either/or question; loop back to hook | 35.7 | 84 | 141 | am_michael 0.84 |
+| 2026-12-14 | 13 | videos/2026-12-14/13_flamingo.mp4 | (c) quiz ("Guess the color of baby flamingos") | subject+hook at frame 0 → open loop ("the why gets weird") → food → pigments → 2–3 years → payoff: red crop milk → parents turn white → either/or question; loop back to hook | 39.5 | 92 | 140 | am_michael 0.84 |
 
 # Publishing 2026-12-11 (Buffer, org "My organization")
 | # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |
