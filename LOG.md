@@ -52,3 +52,12 @@ YouTube slot set to 14:10 (inside the 14:00 slot) so the rolling 24 h never hold
 |---|---|---|---|---|---|---|---|---|
 | 11 | (a)+(b) "you" + myth-bust | yes (25.6 s) | 64 | 150 | Speed or eyes. Which do you want? | YT 2026-12-13 14:10; IG 2026-12-13 14:00 | YT 6b1da7a0bc9ba00e3285f558, IG 6b1da7a06424bceeb2365cc8 (asset 6b1da797f4ef398d55b75256) | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_ostrich.py drawn in code; own wording; advertiser-friendly, no gore; title matches; facts: San Diego Zoo, National Geographic Kids, Live Science, Smithsonian's National Zoo, IFLScience citing ocular/brain studies) |
 Post-check: scheduled = koala YT 13-12 10:00, ostrich IG 14:00, ostrich YT 14:10; no error posts; 3/10 scheduled.
+
+# Publishing 2026-12-14 (Buffer, org "My organization")
+Step 0: no posts with status "error"; 0 scheduled before this run → both YouTube slots free → N = 2.
+YouTube times set to 10:05 and 14:15 so the rolling 24 h never holds 3 uploads (koala went out 12-13 10:01, ostrich 12-13 14:10).
+| # | Title (YT) | Hook style | Short-cut | Words | wpm | Comment question | Planned (Europe/Copenhagen) | Buffer post ids | Licence check |
+|---|---|---|---|---|---|---|---|---|---|
+| 12 | Your goldfish remembers more than you think 🐟 #shorts | (a) direct "you" + myth-bust | no (35.7 s) | 84 | 141 | Goldfish memory or yours. Which is better? | YT + IG 2026-12-14 10:05 | YT 6b1ef9b457640054289a6174, IG 6b1ef9b45f81751efe287b79 (asset 6b1ef9a58181bcd74618d5c7) | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_goldfish.py drawn in code; own wording; advertiser-friendly; title matches; facts: Live Science/Culum Brown, BBC Discover Wildlife/Plymouth Univ.) |
+| 13 | Why baby flamingos aren't pink 🦩 #shorts | (c) quiz | no (39.5 s) | 92 | 140 | Pink feathers or red milk. Pick one. | YT + IG 2026-12-14 14:15 | YT 6b1ef9b557640054289a6177, IG 6b1ef9b55f81751efe2880fd (asset 6b1ef9a62fc1563b904adbbd) | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_flamingo.py drawn in code; own wording; advertiser-friendly, mild non-graphic; title matches; facts: Smithsonian Magazine/National Zoo 2026, National Zoo "Why are flamingos pink?", BBC Science Focus) |
+Post-check: scheduled = goldfish YT+IG 14-12 10:05, flamingo YT+IG 14-12 14:15; no error posts; 4/10 scheduled. Finals re-encoded at CRF 30 / maxrate 700k to stay under 4 MB (CRF 23 gave 6.8 MB for the flamingo).
