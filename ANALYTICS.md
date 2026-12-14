@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-13):** YouTube = well-known animal/plant + surprising fact, sent 10:00–14:00 Copenhagen (every daytime Short ≈ 900–1,250 views; every evening one 1–3). Best YouTube like rate with myth-bust / direct-"you" hooks (banana 0.9 %, hagfish 0.8 %, tardigrade 1.0 %). Instagram ≈ 100–150 views per reel; early best = ostrich short-cut (25.6 s, "you" + myth-bust hook): 226 views, 41 % viewed, vs 18–31 % for 32–39 s reels.
+**CURRENT BEST PATTERN (updated 2026-12-14, weekly analysis):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end, YouTube 10:00–14:00 Copenhagen. YouTube: every daytime Short 890–1,240 views (evening ≤ 3); best = ostrich (myth-bust + "you", 25.6 s short-cut): 1,127 YT views in < 10 h + first comment, and 632 IG views at 57 % viewed (other reels 42–151 views, 18–32 %). Like rate 1.0 per 100 views in the 2nd half of the week vs 0.67 in the 1st.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -126,3 +126,45 @@ Takeaways:
 3. Like rate stays best for myth-bust / direct-"you" / extreme hooks (0.8–1.0 %) vs cute/question (0.5 %). Still 0 comments on 22 posts; either/or questions started with #11 – too early to judge.
 4. Rasmus' pace (~140 wpm), explanatory scripts, human tone and subject pictures: nothing in the data argues against them; IG retention is the one place a shorter cut may win.
 Used for 2026-12-14: goldfish (winning pattern: well-known animal + myth-bust, direct "you" hook) and flamingo (quiz hook, well-known animal, gross-ish open loop). Even day → no short-cut today.
+
+## 2026-12-14 (Monday run)
+Source: Buffer `list_posts` with metrics (org "My organization"). YouTube metrics last refreshed **12-13 22:52 UTC** (stale: goldfish/flamingo were read 1–2 min after sending = no data, not flops; koala/ostrich were 10–14 h old at that read). Instagram refreshed 12-14 16:14 UTC. vidIQ `user_channels` (0 credits): 5 subscribers, 8,741 channel views, 13 videos. No credits spent.
+
+| Platform | # | Topic | Hook style | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch | % viewed | Likes | Comments | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 8 | Venus flytrap | bold claim | 35.9 s | no | 139 | 12-12 10:01 | 890 | n/a | n/a | 7 | 0 | judged |
+| YouTube | 9 | Tardigrade | extreme claim | 38.9 s | no | 137 | 12-12 14:03 | 998 | n/a | n/a | 10 | 0 | judged |
+| YouTube | 10 | Koala | quiz | 37.9 s | no | 138 | 12-13 10:01 | 904 (14 h, stale) | n/a | n/a | 13 | 0 | early |
+| YouTube | 11 | Ostrich | "you" + myth-bust | 25.6 s | yes | 150 | 12-13 14:10 | 1,127 (10 h, stale) | n/a | n/a | 9 | **1** | early |
+| YouTube | 12 / 13 | Goldfish / flamingo | "you"+myth / quiz | 35.7 / 39.5 s | no | 141 / 140 | 12-14 10:05 / 14:15 | no data yet | – | – | – | – | too early |
+| Instagram | 10 | Koala | quiz | 37.9 s | no | 138 | 12-12 16:03 | 122 (reach 104) | 11.5 s | 30 % | 2 | 0 | judged |
+| Instagram | 11 | Ostrich | "you" + myth-bust | 25.6 s | yes | 150 | 12-13 14:03 | **632** (reach 483) | 14.5 s | **57 %** | 7 | 0 | early (27 h) |
+| Instagram | 12 | Goldfish | "you" + myth-bust | 35.7 s | no | 141 | 12-14 10:09 | 57 (7 h) | 11.3 s | 32 % | 0 | 0 | too early |
+| Instagram | 13 | Flamingo | quiz | 39.5 s | no | 140 | 12-14 14:16 | 42 (3 h) | 11.2 s | 28 % | 2 | 0 | too early |
+(Older posts unchanged vs the 12-13 table.)
+
+Takeaways:
+1. Ostrich short-cut is the best post on both platforms (IG 632 views = 4–5× a normal reel, 57 % viewed; YT 1,127 within 10 h + the channel's first comment). Single post, but it combines the three things the plan now pushes: myth-bust/"you" hook, short length, either/or question.
+2. IG avg watch is creeping up for the frame-0 videos (#10–#13: 11.2–14.5 s vs 6.9–12.2 s before), so the "no build-up" first second looks right.
+3. YouTube reach per Short is flat at ~900–1,250 for every daytime Short – YouTube is seed-testing each one with a similar audience; nothing has broken out yet.
+
+## Weekly analysis 2026-12-14
+First weekly analysis. The channel's first post was 2026-12-09, so **there is no previous week**: the table compares the first half (sent 12-09→12-11) with the second half (12-12→12-14). Posts < 24 h old at the last metrics read are left out of views/post.
+
+| Platform | Period | Posts (with data) | Total views | Views/post | Median | Avg watch | % viewed | Likes /100 views | Comments /100 views | Shares |
+|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 12-09→12-11 | 8 (incl. 4 evening/duplicate uploads) | 4,772 | 597 | 553 | n/a | n/a | 0.67 | 0 | n/a |
+| YouTube | 12-12→12-14 | 4 (+2 no data yet) | 3,919 | **980 (+64 %)** | 951 | n/a | n/a | **1.00** | 0.03 | n/a |
+| Instagram | 12-10→12-11 | 5 | 572 | 114 | 119 | 9.0 s | 24 % | 1.05 | 0 | 0 |
+| Instagram | 12-12→12-14 | 5 (2 < 8 h old) | 969 | **194 (+70 %)** | 116 | 11.6 s | 35 % | 1.24 | 0 | 0 |
+Followers: YouTube 5 subscribers (vidIQ, 0 credits). Instagram followers: no free source (vidIQ Instagram account analytics costs 5 credits) → not read.
+
+Why views went up (only causes the numbers support):
+1. **No more evening uploads (YouTube, main cause).** 4 of 8 first-half uploads went out after 17:00 or as a duplicate and got 0–3 views; second half had none. Daytime-only, views/post actually dipped (1,192 → 980, −18 %), but the 2nd-half Shorts were read 10–38 h after sending vs 3–4 days for the 1st half (stale metrics), so the dip is not real evidence of decline.
+2. **One outlier on Instagram.** Ostrich short-cut (632 views) explains almost the whole IG jump; without it IG views/post are flat (114 → 84 on the remaining 4, two of them < 8 h old). The median is flat (119 → 116). Too small a sample to call length the cause; the short-cut test continues.
+3. **Hook style lifted engagement, not reach.** Like rate rose 0.67 → 1.00 per 100 views with more myth-bust/"you"/quiz hooks, and the either/or question got the first comment. Reach per daytime Short stayed ~900–1,250 regardless of hook.
+Ruled out / uncertain: slot 10:00 vs 14:00 (< 6 posts per slot), topic cute vs gross (all daytime topics within the same band), platform-wide shift (no sudden channel-wide jump or drop → no algorithm search needed).
+
+Review of last week's actions: none (no ACTION_PLAN.md before today). New plan → **ACTION_PLAN.md** (5 actions: (a)/(b) hooks on both videos, only well-known animals, short-cut on odd-day 10:00 slot, sharper either/or question, follow line every third video).
+Repo size: ~127 MB local clone (.git size-pack 116.6 MiB) – fine (< 800 MB).
+YPP: 5 / 1,000 subscribers; channel views 8,741 total. Current rule 1,000 subs + 10M Shorts views in 90 days (or 4,000 watch hours); from 1 Feb 2027 new applicants need 20M Shorts views / 90 days or 8,000 watch hours (NewscastStudio, Aug 2026).
