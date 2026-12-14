@@ -24,7 +24,8 @@ No previous ACTION_PLAN.md (first one).
 - Any YouTube upload after 16:00 or a 2nd upload of the same video (the wombat duplicate got 0 views).
 - Cute/question hooks without a myth or "you" angle (lowest like rate, 0.5 %).
 
-## Suggestions for Rasmus (need a fixed-rule change – not applied)
-- If short-cuts keep winning on Instagram after ≥ 6 tests, allow a 24–30 s cut on **every** day for Instagram (or both platforms).
-- Instagram follower count has no free source here (vidIQ's Instagram account tool costs 5 credits). Either allow that one call per Monday or check the follower count in the app yourself.
-- YPP rules change on 1 Feb 2027 for new applicants: 1,000 subscribers + 20M Shorts views in 90 days (was 10M) or 8,000 watch hours (was 4,000).
+## Rule changes made / approved
+- 2026-12-14: Rasmus approved "full trust" – the scheduled task now changes the adjustable rules itself when the data supports it (≥ 6 posts ≥ 48 h old per variant): slot times 09–16, short-cut share per platform, hook order, length 24–40 s, pace 130–155 wpm, caption/hashtag rules. Hard limits (licence/monetization, free only, Buffer caps, no evening YouTube, no Dahl/Metricool) stay fixed.
+- Concretely for action 3: if short-cuts beat long videos on IG views/post by ≥ 30 % after ≥ 6 tests, switch Instagram to short-cuts every day without asking.
+- Instagram followers: a Monday vidIQ check (5 free credits) is approved, but Instagram is not connected in vidIQ yet, so the number is still unavailable.
+- YPP note: from 1 Feb 2027 new applicants need 1,000 subscribers + 20M Shorts views in 90 days (was 10M) or 8,000 watch hours (was 4,000).
