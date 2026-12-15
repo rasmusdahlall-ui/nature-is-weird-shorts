@@ -25,6 +25,7 @@ No previous ACTION_PLAN.md (first one).
 - Cute/question hooks without a myth or "you" angle (lowest like rate, 0.5 %).
 
 ## Rule changes made / approved
+- 2026-12-15 (platform limit, not a choice): Buffer now caps YouTube at **1 upload per day** for this channel ("maximum number of posts YouTube allows in a day (1)"); camel YT failed 12-15 because of it. Until Buffer allows 2 again, N = 1 per day and YouTube uses the 10:00 slot; Instagram keeps 10/14/16. Short-cut test on YouTube slows to ~1 per 2 days; Instagram can carry extra reels later if wanted.
 - 2026-12-14: Rasmus approved "full trust" – the scheduled task now changes the adjustable rules itself when the data supports it (≥ 6 posts ≥ 48 h old per variant): slot times 09–16, short-cut share per platform, hook order, length 24–40 s, pace 130–155 wpm, caption/hashtag rules. Hard limits (licence/monetization, free only, Buffer caps, no evening YouTube, no Dahl/Metricool) stay fixed.
 - Concretely for action 3: if short-cuts beat long videos on IG views/post by ≥ 30 % after ≥ 6 tests, switch Instagram to short-cuts every day without asking.
 - Instagram followers: a Monday vidIQ check (5 free credits) is approved, but Instagram is not connected in vidIQ yet, so the number is still unavailable.
