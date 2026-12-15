@@ -29,3 +29,15 @@ No previous ACTION_PLAN.md (first one).
 - Concretely for action 3: if short-cuts beat long videos on IG views/post by ≥ 30 % after ≥ 6 tests, switch Instagram to short-cuts every day without asking.
 - Instagram followers: a Monday vidIQ check (5 free credits) is approved, but Instagram is not connected in vidIQ yet, so the number is still unavailable.
 - YPP note: from 1 Feb 2027 new applicants need 1,000 subscribers + 20M Shorts views in 90 days (was 10M) or 8,000 watch hours (was 4,000).
+
+## Agent team bootstrap (2026-12-15)
+Rasmus' 8 strategy prompts now run as agents (`agents/`). Bootstrap outputs: STRATEGY.md (agent 1), IDEAS.md (agent 2, 141 ranked ideas), GROWTH_PLAYBOOK.md (agent 4), MONETIZATION.md (agent 6), ROADMAP_90D.md (agent 8). From 2026-12-16 topics come from the top of IDEAS.md (seasonal ideas pulled up to their date: Christmas Shorts 12-22 → 12-24).
+Agent 4's proposal for this week's one rule change (a short-cut every day at 10:00 to reach n = 6 faster) is **not** applied yet. It's evaluated at the Monday 12-21 weekly review together with the other proposals.
+
+## Forslag (kræver dit valg) – collected from the agents, never acted on
+- Long-form compilations (5–8 min) of our own Shorts for the 8,000 watch-hour route, once there are ≥ 40 Shorts (agents 1, 6).
+- "Part 2" follow-ups to winners, as an exception to the never-repeat-a-topic rule (agents 1, 4).
+- Delete the duplicate wombat upload in YouTube Studio (agents 1, 4).
+- Paste YouTube Studio's weekly "viewed vs swiped away" numbers into agents/inbox/ (Buffer doesn't give them) (agent 4).
+- Connect Instagram in vidIQ so the Monday follower check works; check Instagram Gifts eligibility (18+, professional account, Denmark) (agent 6).
+- Add a business e-mail to the bios (sponsor-ready later) (agent 6).
