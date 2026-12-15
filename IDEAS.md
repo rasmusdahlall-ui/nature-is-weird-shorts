@@ -12,7 +12,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 ## Unused (ranked)
 | rank | score | animal/plant | angle | pillar | hook | draft hook | either/or question | likely sources | seasonal |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 94 (30/21/20/10/8/5) | Cat | Adult cats rarely meow at each other; meows are for humans | Weird Behavior | a | Your cat only meows at YOU | Meow or purr? | Smithsonian, Live Science (Nicastro), ASPCA | – |
 | 2 | 92 (28/20/20/9/10/5) | Bull | Red doesn't anger bulls; they're red-green colorblind and charge motion | Myth Busters | a+b | You've been LIED to about bulls | Red cape or moving cape? | Smithsonian, Live Science, MythBusters test | – |
 | 3 | 92 (30/18/20/9/10/5) | Dog | Dogs see blue and yellow, not black and white | Myth Busters | a+b | Your dog sees colors. Just not red | Blue ball or red ball? | AKC, Neitz 1989 Visual Neuroscience, Smithsonian | – |
 | 4 | 92 (28/20/20/10/9/5) | Spider | 'You swallow 8 spiders a year in sleep' is a myth | Myth Busters | a+b | You DON'T swallow spiders in your sleep | Spider fear or spider myth? | Scientific American, Snopes, Burke Museum | – |
@@ -172,6 +171,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Flamingo | used 2026-12-14 #13 |
 | Camel | used 2026-12-15 #14 |
 | Owl | used 2026-12-15 #15 |
+| Cat (meows are for humans) | used 2026-12-15 #16 (publish 12-16) |
 
 ## Dropped
 | animal/plant | status |

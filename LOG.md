@@ -77,3 +77,9 @@ Post-check: scheduled = camel YT+IG 15-12 10:10, owl YT+IG 15-12 14:20; no error
 
 # Run 2026-12-14 20:48 CET
 Step 0: no error posts. Scheduled 4/10 (camel + owl, YT + IG 12-15). Both YouTube slots for 12-15 taken → N = 0, no videos made.
+
+# Run 2026-12-15 20:48 CET (publishing 2026-12-16)
+Step 0: camel #14 YouTube post (6b201bd4b8cec1aefa9fae4c) failed 12-15 10:10 with Buffer's daily-limit error → moved to 2026-12-16 10:30 (its IG reel went out 12-15). Free YT slots 12-16 after that: 14:00 → N = 1. YT 14:50 (owl went out 12-15 14:20; ≥ 30 min margin beyond 24 h after the camel failure).
+| # | Title (YT) | Hook style | Structure | Length | Short-cut | Words | wpm | Comment question | Planned (Europe/Copenhagen) | Buffer post ids | Licence check | QC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 16 | Why your cat only meows at YOU 🐱 #shorts | (a) direct "you" | hook → open loop "sneaky" → kittens vs adults → cat-to-cat → why (it works) → study → purr-cry twist → baby-cry → either/or + follow line | 37.1 s | no | 86 | 139 | Meow or purr. Which one gets you? | YT 2026-12-16 14:50; IG 2026-12-16 14:00 | PENDING | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX, art_cat.py drawn in code; own wording; advertiser-friendly, mild non-graphic; title matches; facts: ASPCA, Live Science, Ellis et al. 2015 Anthrozoös, McComb et al. 2009 Current Biology / ScienceDaily, National Geographic) | QC OK (agent 5) |

@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-14, weekly analysis):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end, YouTube 10:00–14:00 Copenhagen. YouTube: every daytime Short 890–1,240 views (evening ≤ 3); best = ostrich (myth-bust + "you", 25.6 s short-cut): 1,127 YT views in < 10 h + first comment, and 632 IG views at 57 % viewed (other reels 42–151 views, 18–32 %). Like rate 1.0 per 100 views in the 2nd half of the week vs 0.67 in the 1st.
+**CURRENT BEST PATTERN (updated 2026-12-15, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end, YouTube 10:00–14:00 Copenhagen. YouTube: all 8 judged daytime Shorts 904–1,236 views (median 1,130; evening ≤ 3); no breakout yet, hook style hasn't moved reach (n < 6). Instagram: short length looks like the lead – ostrich short-cut (25.6 s) 632 views at 57 % viewed vs same-hook goldfish (35.7 s) 112 at 24 %; camel short-cut tracking ostrich (44 % at 7 h). 2 YouTube comments since the either/or ending started (0 before).
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -171,3 +171,30 @@ YPP: 5 / 1,000 subscribers; channel views 8,741 total. Current rule 1,000 subs +
 
 ## 2026-12-14 (second run, 20:48 CET)
 Buffer metrics unchanged since the Monday run (YouTube last refreshed 12-13 22:52 UTC, Instagram 12-14 16:14 UTC) → no new data to judge; weekly analysis and ACTION_PLAN.md from earlier today still stand. vidIQ (0 credits): 5 subscribers, 8,741 views, 13 videos. No error posts; both YouTube slots for 12-15 already hold camel (#14) and owl (#15) → N = 0, no new videos this run.
+
+
+## 2026-12-15 (daily, agent 7)
+Sources: agents/inbox/2026-12-15_metrics.json (Buffer; YT metrics read 12-15 01:21 UTC = stale, IG 12-15 16:15 UTC); vidIQ user_channels (0 credits): 6 subscribers, 10,493 views, 14 videos. Judged only if sent ≥ 48 h before this run.
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch | % viewed | Likes | Comments | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 7/8/9 | Hagfish / flytrap / tardigrade | "you" / claim / extreme | 37.0 / 35.9 / 38.9 s | no | 144/139/137 | 12-11 10:01, 12-12 10:01/14:03 | 1,116 / 904 / 1,009 | n/a | n/a | 9 / 8 / 10 | 0 | judged |
+| YouTube | 10 | Koala | quiz | 37.9 s | no | 138 | 12-13 10:01 | 918 | n/a | n/a | 13 | 0 | judged |
+| YouTube | 11 | Ostrich | "you"+myth | 25.6 s | yes | 150 | 12-13 14:10 | 1,144 | n/a | n/a | 10 | 1 | judged |
+| YouTube | 12 | Goldfish | "you"+myth | 35.7 s | no | 141 | 12-14 10:05 | 790 | n/a | n/a | 4 | 0 | early (stale) |
+| YouTube | 13 | Flamingo | quiz | 39.5 s | no | 140 | 12-14 14:15 | 974 | n/a | n/a | 6 | 1 | early (stale) |
+| YouTube | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | FAILED 12-15 10:10 (daily limit) | – | – | – | – | – | moved to 12-16 10:30 |
+| YouTube | 15 | Owl | "you" | 37.4 s | no | 146 | 12-15 14:20 | 0 | – | – | – | – | no data yet |
+| Instagram | 10 | Koala | quiz | 37.9 s | no | 138 | 12-12 16:03 | 122 | 11.5 s | 30 % | 2 | 0 | judged |
+| Instagram | 11 | Ostrich | "you"+myth | 25.6 s | yes | 150 | 12-13 14:03 | 632 | 14.5 s | 57 % | 7 | 0 | judged |
+| Instagram | 12 | Goldfish | "you"+myth | 35.7 s | no | 141 | 12-14 10:09 | 112 | 8.7 s | 24 % | 0 | 0 | early |
+| Instagram | 13 | Flamingo | quiz | 39.5 s | no | 140 | 12-14 14:16 | 116 | 8.6 s | 22 % | 2 | 0 | early |
+| Instagram | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | 12-15 10:10 | 183 | 11.4 s | 44 % | 0 | 0 | too early |
+| Instagram | 15 | Owl | "you" | 37.4 s | no | 146 | 12-15 14:23 | 141 | 9.9 s | 26 % | 1 | 0 | too early |
+
+Takeaways:
+1. YouTube is flat: all 8 judged daytime Shorts 904–1,236 views (median 1,130). Ostrich short-cut sits on the median, so length hasn't changed YT views (n = 1).
+2. Hook test (action 1) too early: "you"/myth posts 1,160 views/post, 0.86 likes/100 vs other daytime hooks 1,055 and 0.82 (n < 6 each). Best like rate = koala quiz (1.42).
+3. Instagram: length is the likelier lead, not hook (same hook, goldfish 35.7 s 112 views/24 % vs ostrich 25.6 s 632/57 %); camel short-cut tracks ostrich at the same age. Only 1 judged short-cut.
+4. Comments: 2 on YouTube since the either/or ending (0.69 per 1,000 views; 0 before). Subscribers flat at 0.57 per 1,000 views (target > 1.0).
+Camel YT failure: Buffer "daily posting limit" error at 12-15 10:10 although the previous YT upload went out 24 h 05 m earlier; not explained by rolling-24 h or calendar-day counts on Buffer's send times (earlier 24 h 00 m gaps passed). Cause unknown (maybe YouTube-side processing time or transient). From now on: leave ≥ 30 min beyond 24 h after the previous day's matching upload. 12-16: camel 10:30, cat 14:50.
