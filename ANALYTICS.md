@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-15, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end, YouTube 10:00–14:00 Copenhagen. YouTube: all 8 judged daytime Shorts 904–1,236 views (median 1,130; evening ≤ 3); no breakout yet, hook style hasn't moved reach (n < 6). Instagram: short length looks like the lead – ostrich short-cut (25.6 s) 632 views at 57 % viewed vs same-hook goldfish (35.7 s) 112 at 24 %; camel short-cut tracking ostrich (44 % at 7 h). 2 YouTube comments since the either/or ending started (0 before).
+**CURRENT BEST PATTERN (updated 2026-12-16, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload per ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. YouTube: 10 judged daytime Shorts 904–1,252 views (median 1,076), no breakout; "you"/myth 1,156 vs 1,051 views/post, equal like rate 0.78/100 (n = 4 vs 6). Instagram: short-cuts hold viewers best (ostrich 57 %, camel 43 % viewed vs 18–31 % for 9 judged long reels, median 116 views); reach lift beyond ostrich unproven (camel ~193). Comments 0.46 per 1,000 YT views since the either/or ending.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -199,3 +199,31 @@ Takeaways:
 4. Comments: 2 on YouTube since the either/or ending (0.69 per 1,000 views; 0 before). Subscribers flat at 0.57 per 1,000 views (target > 1.0).
 Camel YT failure: Buffer "daily posting limit" error at 12-15 10:10 although the previous YT upload went out 24 h 05 m earlier; not explained by rolling-24 h or calendar-day counts on Buffer's send times (earlier 24 h 00 m gaps passed). Cause unknown (maybe YouTube-side processing time or transient). From now on: leave ≥ 30 min beyond 24 h after the previous day's matching upload. 12-16: camel 10:30, cat 14:50.
 **Update after scheduling:** Buffer refused a 2nd YouTube post for 12-16 with "maximum number of posts YouTube allows in a day (1)". So the camel failure was the YouTube cap dropping to 1 upload/day, not a timing issue. Until Buffer allows 2 again: 1 YouTube upload a day (10:00–10:30 slot preferred), Instagram stays up to 3/day.
+
+## 2026-12-16 (daily, agent 7)
+Sources: agents/inbox/2026-12-16_metrics.json (Buffer sent posts; YT metrics read 12-16 04:02 UTC = stale ~16 h; IG 16:16 UTC). vidIQ user_channels (0 credits): 6 subscribers, 12,184 channel views (+1,691 since 12-15), 14 videos. Judged = sent ≥ 48 h before this run. N = 0 tonight.
+
+| Platform | # | Topic | Hook | Length | Short-cut | Sent (CET) | Views | Avg watch / % viewed | Likes | Comments | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 16 | Cat | "you" | 37.1 s | no | sched. 12-17 10:30 | – | – | – | – | not live |
+| YouTube | 14 | Camel | "you"+myth | 26.1 s | yes | FAILED 12-16 10:30 (cap) → 12-18 14:00 | – | – | – | – | not live (2nd failure) |
+| YouTube | 15 | Owl | "you" | 37.4 s | no | 12-15 14:20 | 1,073 | n/a | 14 | 0 | too early (read at 15 h) |
+| YouTube | 13 | Flamingo | quiz | 39.5 s | no | 12-14 14:15 | 982 | n/a | 6 | 1 | judged |
+| YouTube | 12 | Goldfish | "you"+myth | 35.7 s | no | 12-14 10:05 | 1,033 | n/a | 5 | 0 | judged |
+| YouTube | 11 | Ostrich | "you"+myth | 25.6 s | yes | 12-13 14:10 | 1,252 | n/a | 11 | 1 | judged |
+| YouTube | 10 | Koala | quiz | 37.9 s | no | 12-13 10:01 | 968 | n/a | 13 | 0 | judged |
+| YouTube | 2–9 | Wombat, otter, banana, hagfish, flytrap, tardigrade | mixed | 32–39 s | no | 12-10 → 12-12 daytime | 904–1,238 | n/a | 6–11 | 0 | judged (flat) |
+| Instagram | 16 | Cat | "you" | 37.1 s | no | 12-16 14:05 | 145 | 11.8 s / 32 % | 6 | 0 | too early |
+| Instagram | 15 | Owl | "you" | 37.4 s | no | 12-15 14:23 | 155 | 10.1 s / 27 % | 1 | 0 | too early |
+| Instagram | 14 | Camel | "you"+myth | 26.1 s | yes | 12-15 10:10 | 193 | 11.3 s / 43 % | 0 | 0 | too early (31 h) |
+| Instagram | 13 | Flamingo | quiz | 39.5 s | no | 12-14 14:16 | 116 | 8.6 s / 22 % | 2 | 0 | judged |
+| Instagram | 12 | Goldfish | "you"+myth | 35.7 s | no | 12-14 10:09 | 112 | 8.7 s / 24 % | 0 | 0 | judged |
+| Instagram | 11 | Ostrich | "you"+myth | 25.6 s | yes | 12-13 14:03 | 632 | 14.5 s / 57 % | 7 | 0 | judged |
+
+Takeaways:
+1. YouTube reach is flat: 10 judged daytime Shorts 904–1,252 views (median 1,076), no breakout. Ostrich (short-cut) now top at 1,252 (n = 1).
+2. Hook test (action 1), n < 6: "you"/myth (n = 4) 1,156 views/post vs other daytime hooks (n = 6) 1,051 (+10 %); like rate equal at 0.78/100. The earlier like-rate edge is gone.
+3. Instagram short-cuts win on retention (ostrich 57 %, camel 43 % vs 18–31 % for 9 judged long reels, median 116 views); camel lands ~1.7× long-reel median, so ostrich's 632 looks like an outlier. Action 3 still needs n = 6.
+4. Early IG watch time runs high (goldfish/flamingo fell from ~11 s at 3–7 h to ~8.6 s at > 48 h). Comments: 2 on YT (0.46 per 1,000 views, target ≥ 1); 0 on IG. Subs 0.49 per 1,000 views (target > 1.0).
+
+**YouTube daily-cap finding:** Buffer/YouTube now allows **1 upload per rolling ~24 h**. Camel failed 12-16 10:30 with nothing sent that day (owl went out 20 h 10 m earlier); 12-15 camel failure was 19 h 55 m after flamingo; owl passed at 24 h 05 m. Planning rule from now: YouTube dueAt ≥ 24 h 15 min after the previous YT sentAt, inside 10:00–16:00; when that would pass 16:00, skip to the next day's 10:00. Effect: ~6 YT uploads/week instead of 14 (≈ −1,000 YT views per missed day). Instagram not affected (3/day).
