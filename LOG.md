@@ -89,3 +89,6 @@ Post-check: scheduled = camel YT 12-16 10:30, cat IG 12-16 14:00, cat YT 12-17 1
 # Run 2026-12-16 20:48 CET
 Step 0: camel #14 YouTube post (6b201bd4b8cec1aefa9fae4c) failed AGAIN 12-16 10:30 (daily-limit error, nothing else sent that day; owl went out 12-15 14:20 → cap is 1 per rolling 24 h) → moved to 2026-12-18 14:00 (27.5 h after cat YT 12-17 10:30).
 YouTube 12-17 already holds cat #16 (10:30) → N = 0, no videos made. Scheduled after this run: cat YT 12-17 10:30, camel YT 12-18 14:00; no error posts; 2/10 scheduled. Next free YT slot: ≥ 12-19 14:15.
+
+# Run 2026-12-17 20:48 CET
+Step 0: no error posts (camel #14 YT, previously failed, is scheduled 2026-12-18 14:00 and still carries the old error text, status scheduled). Cat #16 YT went out 12-17 10:30. YouTube cap 1 per rolling ~24 h → 12-18 YT slot taken by camel → N = 0, no videos made. Scheduled after this run: camel YT 12-18 14:00; 1/10 scheduled. Next free YT slot: 12-19 ≥ 14:15 (24 h 15 min after camel).

@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-16, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload per ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. YouTube: 10 judged daytime Shorts 904–1,252 views (median 1,076), no breakout; "you"/myth 1,156 vs 1,051 views/post, equal like rate 0.78/100 (n = 4 vs 6). Instagram: short-cuts hold viewers best (ostrich 57 %, camel 43 % viewed vs 18–31 % for 9 judged long reels, median 116 views); reach lift beyond ostrich unproven (camel ~193). Comments 0.46 per 1,000 YT views since the either/or ending.
+**CURRENT BEST PATTERN (updated 2026-12-17, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload per ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. YouTube: 11 judged daytime Shorts 904–1,255 views (median 1,118), no breakout, little growth after day 2; "you"/myth 1,172 vs 1,055 views/post, 0.87 vs 0.81 likes/100 (n = 5 vs 6; verdict at 12-19). Instagram: short-cuts hold viewers best (ostrich 57 %, camel 43 % viewed vs 18–31 % for 10 judged long reels, median 118 views); camel 1.6× long-reel median, n = 2 of 6. Comments 0.44 per 1,000 YT views since the either/or ending.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -227,3 +227,27 @@ Takeaways:
 4. Early IG watch time runs high (goldfish/flamingo fell from ~11 s at 3–7 h to ~8.6 s at > 48 h). Comments: 2 on YT (0.46 per 1,000 views, target ≥ 1); 0 on IG. Subs 0.49 per 1,000 views (target > 1.0).
 
 **YouTube daily-cap finding:** Buffer/YouTube now allows **1 upload per rolling ~24 h**. Camel failed 12-16 10:30 with nothing sent that day (owl went out 20 h 10 m earlier); 12-15 camel failure was 19 h 55 m after flamingo; owl passed at 24 h 05 m. Planning rule from now: YouTube dueAt ≥ 24 h 15 min after the previous YT sentAt, inside 10:00–16:00; when that would pass 16:00, skip to the next day's 10:00. Effect: ~6 YT uploads/week instead of 14 (≈ −1,000 YT views per missed day). Instagram not affected (3/day).
+
+## 2026-12-17 (daily, agent 7)
+Sources: agents/inbox/2026-12-17_metrics.json (Buffer sent posts; YT metrics read 12-17 06:56 UTC = stale ~14 h, cat YT read 2 min after send; IG 16:16 UTC). vidIQ user_channels (0 credits): 7 subscribers (+1), 12,199 channel views, 15 videos. Judged = sent before 12-15 20:48 CET. N = 0 tonight (12-18 YT slot holds camel #14 at 14:00). Numbers checked against the raw inbox data by the orchestrator.
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 16 | Cat | "you" | 37.1 s | no | 139 | 12-17 10:30 | 0 | n/a | 0 | 0 | too early |
+| YouTube | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | sched. 12-18 14:00 | – | – | – | – | not live |
+| YouTube | 15 | Owl | "you" | 37.4 s | no | 146 | 12-15 14:20 | 1,085 | n/a | 14 | 0 | judged |
+| YouTube | 13 | Flamingo | quiz | 39.5 s | no | 140 | 12-14 14:15 | 1,000 | n/a | 8 | 1 | judged |
+| YouTube | 12 | Goldfish | "you"+myth | 35.7 s | no | 141 | 12-14 10:05 | 1,180 | n/a | 6 | 0 | judged (+14 % since 12-16) |
+| YouTube | 11 | Ostrich | "you"+myth | 25.6 s | yes | 150 | 12-13 14:10 | 1,255 | n/a | 11 | 1 | judged |
+| YouTube | 2–10 | 7 daytime Shorts | mixed | 32–39 s | no | 135–144 | 12-10 → 12-13 | 904–1,238 | n/a | 6–13 | 0 | judged, flat |
+| Instagram | 16 | Cat | "you" | 37.1 s | no | 139 | 12-16 14:05 | 172 | 12.2 s / 33 % | 8 | 0 | too early (32 h) |
+| Instagram | 15 | Owl | "you" | 37.4 s | no | 146 | 12-15 14:23 | 156 | 10.0 s / 27 % | 1 | 0 | judged |
+| Instagram | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | 12-15 10:10 | 193 | 11.3 s / 43 % | 0 | 0 | judged |
+| Instagram | 11 | Ostrich | "you"+myth | 25.6 s | yes | 150 | 12-13 14:03 | 632 | 14.5 s / 57 % | 7 | 0 | judged |
+| Instagram | 2–13 | 9 long reels | mixed | 32–39.5 s | no | 135–144 | 12-10 → 12-14 | 63–151 (median 116) | 6.9–12.2 s / 18–31 % | 0–3 | 0 | judged |
+
+Takeaways:
+1. YouTube flat: 11 judged daytime Shorts 904–1,255 views (median 1,118); most stop growing after day 2 (owl 1,073 → 1,085), goldfish the exception (+147 on day 3). Owl has the best YT like rate yet (1.29/100).
+2. Hook test (action 1) still n < 6: "you"/myth (n = 5) 1,172 views/post, 0.87 likes/100 vs other hooks (n = 6) 1,055 and 0.81 (+11 % views). Cat YT is judgeable at the 12-19 run → n = 6, verdict then.
+3. Instagram short-cuts: camel judged at 193 views / 43 % viewed = 1.6× the long-reel median (n = 2 of 6). Action 3 is stalled because the 1/day YouTube cap gave N = 0 three runs in a row.
+4. Conversion below target: 0.57 subs per 1,000 channel views (target > 1.0); YT comments 0.44 per 1,000 since the either/or ending; 0 IG comments on 13 reels. Cat IG 8 likes (4.7/100) = best early IG like rate (too early).
