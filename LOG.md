@@ -16,6 +16,8 @@
 | 2026-12-14 | 13 | Flamingo – chicks hatch grey, pink comes from carotenoids in algae/brine shrimp, red crop milk drains parents to white | Guess the color of baby FLAMINGOS |
 | 2026-12-15 | 14 | Camel – hump is fat (up to 80 lb) not water, hump droops when used, drinks up to 20 gallons at once, oval red cells swell ~2× without bursting | You've been LIED to about camel HUMPS |
 | 2026-12-15 | 15 | Owl – 270° head turn, eyes can't move, 14 vs 7 neck bones, bone holes ~10× artery width, blood pools under the jaw | Your neck could NEVER do this |
+| 2026-12-16 | 16 | Cat – adult cats rarely meow at each other, meow kept for humans, owners decode own cat, hidden cry in the purr | Your cat only meows at YOU |
+| 2026-12-19 | 17 | Reindeer – grown males drop antlers early Dec, females keep them all winter (Santa team probably female); tapetum gold in summer → blue in winter (pupils dilated, pressure, collagen packs tighter); brighter but fuzzier | Santa's reindeer are probably all GIRLS |
 
 # Batch details (hook style / structure / pace)
 | Date | # | File | Hook style | Structure | Length s | Words | wpm | Voice |
@@ -32,6 +34,7 @@
 | 2026-12-14 | 13 | videos/2026-12-14/13_flamingo.mp4 | (c) quiz ("Guess the color of baby flamingos") | subject+hook at frame 0 → open loop ("the why gets weird") → food → pigments → 2–3 years → payoff: red crop milk → parents turn white → either/or question; loop back to hook | 39.5 | 92 | 140 | am_michael 0.84 |
 | 2026-12-15 | 14 | videos/2026-12-15/14_camel.mp4 | (a)+(b) direct "you" + myth-bust ("You've been lied to about camel humps") | subject+hook at frame 0 → open loop ("the truth is weirder") → fat 80 lb → droops → 20 gallons → payoff: oval cells swell 2× and don't pop → either/or question; **short-cut** | 26.1 | 64 | 147 | am_michael 0.85 |
 | 2026-12-15 | 15 | videos/2026-12-15/15_owl.mp4 | (a) direct "you" ("Your neck could never do this") | subject+hook+270° arc at frame 0 → open loop ("how they don't get hurt is wild") → eyes can't move → whole head turns → 14 vs 7 bones → pinch problem → payoff: trick 1 bone holes 10× wider, trick 2 blood pools under jaw → either/or question | 37.4 | 91 | 146 | am_michael 0.82 |
+| 2026-12-19 | 17 | videos/2026-12-19/17_reindeer.mp4 | (b) myth-bust + direct "you" in beat 2 | subject+hook at frame 0 → open loop ("wait till you see their eyes") → both sexes grow antlers → boys drop in Dec → girls keep (girl power) → summer gold → dark months → pupils open, mirror turns blue → fuzzier but better in dark + nose joke → either/or | 39.1 | 91 | 140 | am_michael 0.84 |
 
 # Publishing 2026-12-11 (Buffer, org "My organization")
 | # | Planned (Europe/Copenhagen) | Platforms | Buffer post ids | Licence check |

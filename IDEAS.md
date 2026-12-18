@@ -39,7 +39,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | 26 | 89 (25/22/18/10/9/5) | Starfish | Not a fish; no brain, no blood, stomach outside | Ocean Oddities | b | Starfish aren't FISH. Or normal. | Brain or no brain? | NOAA Ocean Service, Smithsonian Ocean | – |
 | 27 | 89 (26/22/16/10/10/5) | Seahorse | Dads get pregnant and give birth | Ocean Oddities | c | Guess which parent has the BABIES | Mom or dad? | National Geographic, Smithsonian Ocean | Feb 14 Valentine's |
 | 28 | 89 (24/24/18/10/9/4) | Parrotfish | Its poop makes white sand beaches | Gross-but-True | a | You've laid on this fish's POOP | Sand or poop? | Smithsonian Ocean, NOAA, Hawaii DLNR | – |
-| 29 | 89 (24/24/17/9/10/5) | Reindeer | Eyes turn from gold to blue in winter | Super Powers | c | Guess what happens to reindeer EYES | Gold eyes or blue eyes? | National Geographic, UCL, Proc. R. Soc. B 2013 (Stokkan) | Dec 18–24 Christmas |
 | 30 | 89 (28/21/16/10/9/5) | Elephant | Elephants 'hear' rumbles through their feet | Super Powers | a | Elephants listen with their FEET | Ears or feet? | Stanford (O'Connell-Rodwell), National Geographic | – |
 | 31 | 88 (26/22/16/10/9/5) | Sloth | Climbs down once a week to poop, its riskiest moment | Gross-but-True | a | This animal risks death to POOP | Weekly poop or daily nap? | Smithsonian, Proc. R. Soc. B 2014 (Pauli), NatGeo | – |
 | 32 | 88 (27/21/16/10/9/5) | Penguin (knees) | Penguins have knees, hidden inside their body | Body Weirdness | a+b | Penguins have KNEES. You just can't see them | Knees or no knees? | Smithsonian, National Geographic, Penguins Intl. | Jan 20 Penguin Awareness Day |
@@ -93,7 +92,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | 80 | 84 (24/22/14/10/9/5) | Rat | Rats 'laugh' when tickled | Weird Behavior | a | Rats LAUGH when you tickle them | Laugh or squeak? | Science 2016 (Brecht), National Geographic | – |
 | 81 | 84 (24/20/16/10/9/5) | Beaver | Orange teeth are toughened with iron | Body Weirdness | c | Why are beaver teeth ORANGE? | Iron teeth or wooden dam? | Science 2015 (Gordon, Northwestern), Smithsonian | – |
 | 82 | 84 (23/17/20/10/9/5) | Porcupine | Can't shoot quills; they detach on touch | Myth Busters | b | Porcupines CAN'T shoot their quills | Shoot or stick? | Smithsonian, National Geographic | – |
-| 83 | 84 (23/22/18/9/7/5) | Reindeer (antlers) | Males drop antlers by December, so Santa's team is female | Myth Busters | b | Santa's reindeer are probably all GIRLS | Boys or girls? | Alaska Dept. Fish & Game, NatGeo (verify) | Dec 20–24 Christmas |
 | 84 | 84 (24/22/14/10/9/5) | Goat | Rectangular pupils rotate to stay level when grazing | Body Weirdness | c | Why goat eyes are RECTANGLES | Round or rectangle? | Science Advances 2015 (Banks), Smithsonian | Feb 6 Lunar New Year (Goat) |
 | 85 | 83 (22/23/14/10/9/5) | Armadillo | Nine-banded moms always have identical quadruplets | Body Weirdness | d | This animal ALWAYS has identical quads | Twins or quads? | Smithsonian, National Geographic, UF/IFAS | – |
 | 86 | 83 (24/22/14/9/9/5) | Woodpecker | Tongue wraps around the skull like a seatbelt | Body Weirdness | a | This tongue wraps around its BRAIN | Tongue or helmet? | Smithsonian, Audubon (verify mechanism) | – |
@@ -172,6 +170,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Camel | used 2026-12-15 #14 |
 | Owl | used 2026-12-15 #15 |
 | Cat (meows are for humans) | used 2026-12-15 #16 (publish 12-16) |
+| Reindeer (antlers + eyes; IDEAS #83 + #29 merged) | used 2026-12-19 #17 |
 
 ## Dropped
 | animal/plant | status |

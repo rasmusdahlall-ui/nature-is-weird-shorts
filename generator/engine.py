@@ -309,6 +309,11 @@ def draw_particles(d, kind, t, seed=1):
             x = x0 + 40 * math.sin(t * 0.9 + k)
             a = t * 1.2 + k; ca, sa = math.cos(a), math.sin(a); L = r * 1.3
             d.polygon([(x - L * ca, y - L * sa), (x - L * 0.3 * sa, y + L * 0.3 * ca), (x + L * ca, y + L * sa), (x + L * 0.3 * sa, y - L * 0.3 * ca)], fill=(170, 220, 190, 55))
+        elif kind == "snow":  # soft falling snowflakes (reindeer)
+            y = (ph + t * sp * 0.7) % (H + 80) - 40
+            x = x0 + 25 * math.sin(t * 0.8 + k)
+            rr = r * 0.45
+            d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(255, 255, 255, 120))
         elif kind == "motes":
             y = (ph + t * sp * 0.4) % H
             x = x0 + 30 * math.sin(t * 0.7 + k)

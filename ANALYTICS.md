@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-17, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload per ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. YouTube: 11 judged daytime Shorts 904–1,255 views (median 1,118), no breakout, little growth after day 2; "you"/myth 1,172 vs 1,055 views/post, 0.87 vs 0.81 likes/100 (n = 5 vs 6; verdict at 12-19). Instagram: short-cuts hold viewers best (ostrich 57 %, camel 43 % viewed vs 18–31 % for 10 judged long reels, median 118 views); camel 1.6× long-reel median, n = 2 of 6. Comments 0.44 per 1,000 YT views since the either/or ending.
+**CURRENT BEST PATTERN (updated 2026-12-18, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload, ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. YouTube: 11 judged daytime Shorts 905–1,256 views (median 1,119), flat after day 2; "you"/myth vs other hooks 1,173 vs 1,056 views/post, 0.87 vs 0.80 likes/100 (n = 5 vs 6; verdict at 12-19 when the cat counts; cat YT at 24 h: 1,095 views, 2.0 likes/100). Instagram: short-cuts hold viewers best (57 % / 43 % viewed vs 18–33 % for 11 long reels, median 119 views); n = 2 of 6. Subscribers 0.53 per 1,000 views.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -251,3 +251,29 @@ Takeaways:
 2. Hook test (action 1) still n < 6: "you"/myth (n = 5) 1,172 views/post, 0.87 likes/100 vs other hooks (n = 6) 1,055 and 0.81 (+11 % views). Cat YT is judgeable at the 12-19 run → n = 6, verdict then.
 3. Instagram short-cuts: camel judged at 193 views / 43 % viewed = 1.6× the long-reel median (n = 2 of 6). Action 3 is stalled because the 1/day YouTube cap gave N = 0 three runs in a row.
 4. Conversion below target: 0.57 subs per 1,000 channel views (target > 1.0); YT comments 0.44 per 1,000 since the either/or ending; 0 IG comments on 13 reels. Cat IG 8 likes (4.7/100) = best early IG like rate (too early).
+
+## 2026-12-18 (daily, agent 7)
+Sources: agents/inbox/2026-12-18_metrics.json (Buffer sent posts; YT metrics read 12-18 09:58 UTC, IG 16:16 UTC). vidIQ user_channels (0 credits): 7 subscribers (unchanged), 13,313 channel views (+1,114 since 12-17), 16 videos. Judged = sent before 12-16 20:50 CET. Buffer gives no YT avg view duration / shares (n/a).
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | 12-18 14:06 | 0 (read at 1 min) | n/a | 0 | 0 | too early (live after 2 failures) |
+| YouTube | 16 | Cat | "you" | 37.1 s | no | 139 | 12-17 10:30 | 1,095 | n/a | 22 | 0 | too early (24.5 h) |
+| YouTube | 15 | Owl | "you" | 37.4 s | no | 146 | 12-15 14:20 | 1,090 | n/a | 14 | 0 | judged |
+| YouTube | 13 | Flamingo | quiz | 39.5 s | no | 140 | 12-14 14:15 | 1,004 | n/a | 8 | 1 | judged |
+| YouTube | 12 | Goldfish | "you"+myth | 35.7 s | no | 141 | 12-14 10:05 | 1,180 | n/a | 6 | 0 | judged |
+| YouTube | 11 | Ostrich | "you"+myth | 25.6 s | yes | 150 | 12-13 14:10 | 1,256 | n/a | 11 | 1 | judged |
+| YouTube | 10 | Koala | quiz | 37.9 s | no | 138 | 12-13 10:01 | 972 | n/a | 13 | 0 | judged |
+| YouTube | 2–9 | wombat, otter, banana, hagfish, flytrap, tardigrade (daytime) | mixed | 32–39 s | no | 135–144 | 12-10 → 12-12 | 905–1,239 | n/a | 6–11 | 0 | judged, flat |
+| Instagram | 16 | Cat | "you" | 37.1 s | no | 139 | 12-16 14:05 | 172 | 12.2 s / 33 % | 8 | 0 | judged (new) |
+| Instagram | 15 | Owl | "you" | 37.4 s | no | 146 | 12-15 14:23 | 156 | 10.0 s / 27 % | 1 | 0 | judged |
+| Instagram | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | 12-15 10:10 | 193 | 11.3 s / 43 % | 0 | 0 | judged |
+| Instagram | 11 | Ostrich | "you"+myth | 25.6 s | yes | 150 | 12-13 14:03 | 632 | 14.5 s / 57 % | 7 | 0 | judged |
+| Instagram | 2–13 | 9 other long reels | mixed | 32–39.5 s | no | 135–144 | 12-10 → 12-14 | 63–151 | 6.9–12.2 s / 18–31 % | 0–3 | 0 | judged |
+
+Takeaways:
+1. YouTube still flat: 11 judged daytime Shorts 905–1,256 views (median 1,119); judged posts gained 0–5 views since 12-17, so reach settles by day 2–3. Cat: 1,095 views at 24.5 h with 2.0 likes/100 (best like rate, ~2.3× channel's 0.87) – too early.
+2. Hook test (action 1): "you"/myth (n = 5) 1,173 views/post, 0.87 likes/100 vs other hooks (n = 6) 1,056 and 0.80 (+11 % views). Verdict at the 12-19 run when the cat counts.
+3. Instagram: length matters more than hook. Cat is the best long reel (172 views, 33 %) but below both short-cuts (camel 193 / 43 %, ostrich 632 / 57 %). Short-cut test stuck at n = 2 of 6 because of the 1/day YouTube cap. IG reels stop growing after ~32 h.
+4. Conversion below target: 0.53 subs per 1,000 channel views (target > 1.0); YT comments 0.36 per 1,000 views since the either/or ending; IG 0 comments on 14 reels.
+Verdicts: none (n < 6 judged per variant).
