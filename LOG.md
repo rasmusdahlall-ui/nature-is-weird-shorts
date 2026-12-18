@@ -95,3 +95,10 @@ YouTube 12-17 already holds cat #16 (10:30) → N = 0, no videos made. Scheduled
 
 # Run 2026-12-17 20:48 CET
 Step 0: no error posts (camel #14 YT, previously failed, is scheduled 2026-12-18 14:00 and still carries the old error text, status scheduled). Cat #16 YT went out 12-17 10:30. YouTube cap 1 per rolling ~24 h → 12-18 YT slot taken by camel → N = 0, no videos made. Scheduled after this run: camel YT 12-18 14:00; 1/10 scheduled. Next free YT slot: 12-19 ≥ 14:15 (24 h 15 min after camel).
+
+# Run 2026-12-18 20:48 CET (publishing 2026-12-19)
+Step 0: no error posts, 0 scheduled. Camel #14 YT finally went out 12-18 14:06 → YouTube cap (1 per rolling ~24 h) leaves 12-19 ≥ 14:21 → N = 1, YT 14:25, IG 14:00. Long (39 s): odd publish date, but the 10:00 short-cut slot isn't available, so long at 14:25 keeps slot and length separate (short-cut n stays 2).
+| # | Title (YT) | Hook style | Structure | Length | Short-cut | Words | wpm | Comment question | Planned (Europe/Copenhagen) | Buffer post ids | Licence check | QC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 17 | Santa's reindeer are probably all girls 🦌 #shorts | (b) myth-bust (+ "you" in beat 2) | hook → open loop "their eyes" → both grow antlers → boys drop in Dec → girls keep (girl power) → summer gold → dark months → pupils open, mirror turns blue → fuzzier but better in dark + nose joke → either/or | 39.1 s | no | 91 | 140 | Gold eyes or blue eyes? Pick one. | YT 2026-12-19 14:25, IG 2026-12-19 14:00 | YT 6b2591423371caceac4e4aeb, IG 6b259143a59049041a5a58ac (asset 6b25913a7f0016c606ca37a9) | licence-check OK (listed assets only: Kokoro am_michael, Anton/Poppins, engine.py music/SFX + snow particles, art_reindeer.py drawn in code, generic hat, no characters; own wording; advertiser-friendly; title matches; facts: Live Science, Alaska Dept. Fish & Game, National Geographic, Stokkan et al. 2013 Proc. R. Soc. B, UCL) | QC OK (agent 5) |
+Post-check: scheduled = reindeer IG 12-19 14:00, YT 12-19 14:25; no error posts; 2/10 scheduled. Final CRF 30 / maxrate 700k → 3.4 MB; mean −22.1 dB. Next free YT slot: 12-20 ≥ 14:40.
