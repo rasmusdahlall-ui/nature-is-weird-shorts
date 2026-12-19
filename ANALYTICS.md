@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-18, daily):** well-known animal + myth-bust / direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload, ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. YouTube: 11 judged daytime Shorts 905–1,256 views (median 1,119), flat after day 2; "you"/myth vs other hooks 1,173 vs 1,056 views/post, 0.87 vs 0.80 likes/100 (n = 5 vs 6; verdict at 12-19 when the cat counts; cat YT at 24 h: 1,095 views, 2.0 likes/100). Instagram: short-cuts hold viewers best (57 % / 43 % viewed vs 18–33 % for 11 long reels, median 119 views); n = 2 of 6. Subscribers 0.53 per 1,000 views.
+**CURRENT BEST PATTERN (updated 2026-12-19, daily):** well-known animal/plant + myth-bust or direct-"you" hook, frame 0 = subject + hook, either/or question at the end; YouTube max 1 upload, ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. Hook verdict (n = 6 vs 6): "you"/myth 1,166 vs 1,057 YT views/post and 1.04 vs 0.80 likes/100 → default. YouTube flat at 906–1,259 views (median 1,108), settles by day 2. Instagram: short-cuts hold best among judged reels (57 %/43 % viewed vs 18–33 %; n = 2 of 6). Early signal: seasonal reindeer myth-bust reel 734 views, 49 % viewed at 3 h (recheck 12-21). Subscribers 0.49 per 1,000 views.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -277,3 +277,22 @@ Takeaways:
 3. Instagram: length matters more than hook. Cat is the best long reel (172 views, 33 %) but below both short-cuts (camel 193 / 43 %, ostrich 632 / 57 %). Short-cut test stuck at n = 2 of 6 because of the 1/day YouTube cap. IG reels stop growing after ~32 h.
 4. Conversion below target: 0.53 subs per 1,000 channel views (target > 1.0); YT comments 0.36 per 1,000 views since the either/or ending; IG 0 comments on 14 reels.
 Verdicts: none (n < 6 judged per variant).
+
+## 2026-12-19 (daily, agent 7)
+Sources: agents/inbox/2026-12-19_metrics.json. Buffer sent posts: YouTube metrics read 12-19 13:09 UTC (reindeer YT read 1 min after send → stale), Instagram 16:17 UTC. vidIQ user_channels (0 credits): 7 subscribers (unchanged), 14,244 channel views (+931 since 12-18), 17 videos. Judged = sent before 12-17 20:50 CET. Buffer gives no YouTube avg watch/shares.
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 17 | Reindeer | myth (+"you" b2) | 39.1 s | no | 140 | 12-19 14:25 | 0 (read at 1 min) | n/a | 0 | 0 | too early, stale |
+| YouTube | 14 | Camel | "you"+myth | 26.1 s | yes | 147 | 12-18 14:06 | 923 (24 h) | n/a | 11 | 0 | too early |
+| YouTube | 16 | Cat | "you" | 37.1 s | no | 139 | 12-17 10:30 | 1,125 | n/a | 22 | 0 | judged |
+| YouTube | 2–15 | 12 daytime Shorts | mixed | 25.6–39.5 s | ostrich only | 135–150 | 12-10 → 12-15 | 906–1,259 | n/a | 6–14 | 0–1 | judged, flat |
+| Instagram | 17 | Reindeer | myth (+"you" b2) | 39.1 s | no | 140 | 12-19 14:04 | 734 (reach 459) | 19.2 s / 49 % | 23 | 0 | too early (3 h) |
+| Instagram | 2–16 | 15 reels | mixed | 25.6–39.5 s | 2 | 135–150 | 12-10 → 12-16 | 63–632 | 6.9–14.5 s / 18–57 % | 0–8 | 0 | judged, unchanged |
+
+Takeaways:
+1. Hook test (action 1) verdict: "you"/myth (n = 6) 1,166 YT views/post (median 1,153), 1.04 likes/100 vs other hooks (n = 6) 1,057 (median 1,008), 0.80 likes/100 → keep rule met: action 1 **worked, keep**. Narrow spread (906–1,259), small sample.
+2. YouTube still flat (12 judged daytime Shorts 906–1,259, median 1,108; reach settles by day 2). Camel short-cut 923 at 24 h vs cat 1,095 at same age: too early for length on YT.
+3. Reindeer IG = strongest IG start yet (734 views, 49 % viewed on a 39 s reel, 3.1 likes/100, 2 saves at 3 h). Seasonal Christmas myth-bust → timely topic may matter as much as length. Recheck at 48 h (12-21). Short-cut test still n = 2 of 6.
+4. Conversion below target: 0.49 subs per 1,000 views (target > 1.0); YT comments 0.30 per 1,000 views since either/or endings; IG 0 comments on 16 reels.
+Orchestrator: #18 poinsettia (Christmas myth-bust, a+b hook) chosen over bull to test the seasonal signal while the Dec 18–24 window is open.

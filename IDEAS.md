@@ -56,7 +56,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | 44 | 87 (24/19/20/10/9/5) | Spider (daddy longlegs) | 'Most venomous, fangs too short' is a myth | Myth Busters | b | The 'deadliest spider' myth is FAKE | Venom or myth? | Burke Museum, UC Riverside (Rick Vetter), Snopes | – |
 | 45 | 87 (25/18/20/10/9/5) | Earthworm | Cut in half ≠ two worms; usually only one half lives | Myth Busters | b | Cutting a worm does NOT make two | Head or tail? | Library of Congress Everyday Mysteries, Smithsonian | – |
 | 46 | 87 (27/18/18/9/10/5) | Mosquito | Only females bite; deadliest animal to humans | Myth Busters | a | Only HALF of mosquitoes bite you | Male or female? | CDC, WHO, Gates Notes | – |
-| 47 | 87 (25/18/20/10/9/5) | Poinsettia | 'Deadly Christmas plant' is a myth; mild stomach upset | Myth Busters | a+b | Your Christmas plant ISN'T deadly | Poison or panic? | Poison Control (poison.org), ASPCA, Ohio State | Dec 18–24 Christmas |
 | 48 | 87 (28/20/16/10/9/4) | Horse | Horses can't vomit; a one-way valve stops it | Body Weirdness | d | Horses CAN'T throw up. Ever. | Can't vomit or can't burp? | Live Science, Mental Floss/vet schools (verify) | – |
 | 49 | 87 (28/19/18/10/7/5) | Cow (friends) | Cows have best friends; stress drops with them | Weird Behavior | a | Cows have BEST FRIENDS | Best friend or herd? | Univ. Northampton 2013 (McLennan), BBC (verify) | Feb 14 Valentine's |
 | 50 | 87 (26/21/16/10/9/5) | Chili pepper | Birds don't feel the burn; peppers 'chose' birds | Plant Weirdness | a | Birds can eat the HOTTEST peppers | Bird or human? | Nature 2001 (Tewksbury), Scientific American | – |
@@ -171,6 +170,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Owl | used 2026-12-15 #15 |
 | Cat (meows are for humans) | used 2026-12-15 #16 (publish 12-16) |
 | Reindeer (antlers + eyes; IDEAS #83 + #29 merged) | used 2026-12-19 #17 |
+| Poinsettia | used 2026-12-19 #18 |
 
 ## Dropped
 | animal/plant | status |
