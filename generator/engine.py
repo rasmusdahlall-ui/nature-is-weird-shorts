@@ -314,6 +314,10 @@ def draw_particles(d, kind, t, seed=1):
             x = x0 + 25 * math.sin(t * 0.8 + k)
             rr = r * 0.45
             d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(255, 255, 255, 120))
+        elif kind == "dust":  # warm sand specks drifting sideways (bull arena)
+            x = (x0 + t * sp * 0.5) % (W + 60) - 30
+            y = (ph * 0.6 + 700 + 20 * math.sin(t * 0.9 + k)) % H
+            d.ellipse([x - r * 0.35, y - r * 0.35, x + r * 0.35, y + r * 0.35], fill=(240, 200, 140, 70))
         elif kind == "motes":
             y = (ph + t * sp * 0.4) % H
             x = x0 + 30 * math.sin(t * 0.7 + k)

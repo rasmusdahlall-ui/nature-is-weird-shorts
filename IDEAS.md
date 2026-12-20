@@ -12,7 +12,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 ## Unused (ranked)
 | rank | score | animal/plant | angle | pillar | hook | draft hook | either/or question | likely sources | seasonal |
 |---|---|---|---|---|---|---|---|---|---|
-| 2 | 92 (28/20/20/9/10/5) | Bull | Red doesn't anger bulls; they're red-green colorblind and charge motion | Myth Busters | a+b | You've been LIED to about bulls | Red cape or moving cape? | Smithsonian, Live Science, MythBusters test | – |
 | 3 | 92 (30/18/20/9/10/5) | Dog | Dogs see blue and yellow, not black and white | Myth Busters | a+b | Your dog sees colors. Just not red | Blue ball or red ball? | AKC, Neitz 1989 Visual Neuroscience, Smithsonian | – |
 | 4 | 92 (28/20/20/10/9/5) | Spider | 'You swallow 8 spiders a year in sleep' is a myth | Myth Busters | a+b | You DON'T swallow spiders in your sleep | Spider fear or spider myth? | Scientific American, Snopes, Burke Museum | – |
 | 5 | 91 (27/22/18/10/9/5) | Polar bear | Fur is see-through and skin is black | Body Weirdness | b | Polar bears aren't actually WHITE | Black skin or clear fur? | National Geographic, Polar Bears International | Feb 27 Polar Bear Day |
@@ -171,6 +170,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Cat (meows are for humans) | used 2026-12-15 #16 (publish 12-16) |
 | Reindeer (antlers + eyes; IDEAS #83 + #29 merged) | used 2026-12-19 #17 |
 | Poinsettia | used 2026-12-19 #18 |
+| Bull (red myth: colorblind, charges motion) | used 2026-12-20 #19 (publish 12-21) |
 
 ## Dropped
 | animal/plant | status |
