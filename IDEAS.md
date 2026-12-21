@@ -103,7 +103,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | 94 | 83 (23/19/18/10/8/5) | Red panda | The red panda was the first 'panda' | Myth Busters | b | The REAL panda isn't black and white | Red or black-and-white? | Smithsonian Nat. Zoo, Britannica | – |
 | 95 | 83 (23/22/14/10/9/5) | Cicada | Some sleep underground 17 years, a prime number | Super Powers | d | This bug hides underground 17 YEARS | 13 years or 17? | Smithsonian, National Geographic, US Forest Service | – |
 | 96 | 83 (23/23/14/9/9/5) | Platypus | Glows blue-green under blacklight | Super Powers | c | This animal GLOWS under blacklight | Glow or venom? | Mammalia 2020 (Anich), National Geographic | – |
-| 97 | 83 (23/21/16/10/8/5) | Mistletoe | A parasite planted by bird poop | Gross-but-True | a | Your mistletoe grew from bird POOP | Kiss or poop? | Smithsonian, Royal Horticultural Society | Dec 18–24 Christmas |
 | 98 | 82 (24/20/14/10/9/5) | Bamboo | Some bamboo grows almost 1 m in a day | Plant Weirdness | d | This plant grows a METER a day | Grass or tree? | Guinness, Kew Gardens, Britannica | – |
 | 99 | 82 (24/21/14/10/8/5) | Snail | A garden snail has thousands of tiny teeth | Body Weirdness | d | This slow animal has THOUSANDS of teeth | Teeth or shell? | Smithsonian, Natural History Museum (verify count) | – |
 | 100 | 82 (24/21/14/10/8/5) | Hedgehog | Chews toxins and spits them on its spines | Weird Behavior | c | Hedgehogs LICK poison onto their spines | Spit or spines? | Smithsonian, British Hedgehog Preservation Society (verify why) | Feb 2 Hedgehog Day |
@@ -171,6 +170,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Reindeer (antlers + eyes; IDEAS #83 + #29 merged) | used 2026-12-19 #17 |
 | Poinsettia | used 2026-12-19 #18 |
 | Bull (red myth: colorblind, charges motion) | used 2026-12-20 #19 (publish 12-21) |
+| Mistletoe (bird-poop planting, beak wipe, seed cannons, name theory) | used 2026-12-21 #20 (publish 12-22) |
 
 ## Dropped
 | animal/plant | status |

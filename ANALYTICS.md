@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-20, daily):** well-known animal/plant + myth-bust or direct-"you" hook, frame 0 = subject + hook, either/or question at the end. YouTube: max 1 upload, ≥ 24 h 15 min after the previous sentAt, daytime 10:00–16:00 Copenhagen only. Hook verdict (n = 7 vs 6): "you"/myth 1,137 vs 1,057 YT views/post and 1.07 vs 0.80 likes/100 → default. YouTube flat at 906–1,260 views (median 1,121, n = 13), settles by day 2; length no effect on YT so far (short-cuts 1,112 vs long 1,099; n = 2 vs 11). Instagram: short-cuts hold best among judged reels (57 %/43 % viewed vs 18–33 %; n = 2 of 6). Early outlier: reindeer myth-bust with famous-character hook ("Santa's reindeer…") 1,565 IG views, 49 % viewed, first IG comment at 27 h; poinsettia started weaker (154 at 3 h) → recheck both 12-21. Subscribers 0.46 per 1,000 views.
+**CURRENT BEST PATTERN (updated 2026-12-21, weekly):** well-known animal/plant + myth-bust or direct-"you" hook (verdict, n = 8 vs 6: 1,123 vs 1,057 YT views/post, 1.08 vs 0.82 likes+comments/100), frame 0 = subject + hook, either/or question at the end now worded "Type A or B" (comments only 0.26 per 1,000 views). YouTube: max 1 upload per rolling ~24 h (dueAt ≥ 24 h 15 min after the previous sentAt, 10:00–16:00 CET; when that passes 16:00, skip a day and reset to 10:00). Per-Short YT reach is flat at 906–1,260 (median 1,106, n = 14 judged daytime) and settles by day 2, so weekly YT views ≈ uploads × ~1,050; send time inside 10–16 makes no difference. Length: no YT effect (short-cuts 1,112 vs long 1,092; n = 2 vs 12). Instagram: short-cuts lead on retention (50 % vs 28 % viewed; n = 2 vs 12; bull 67 % at 3 h, too early); IG breakout = famous-character myth-bust ("Santa's reindeer…": 1,570 views, 49 % viewed, 5 saves) while plain-Christmas poinsettia stayed normal (157) → lead to test: famous name/character in the hook. IG ≤ 5 hashtags (Instagram limit). Subscribers: 0.43 per 1,000 views overall, 0.26 this week (target > 1.0).
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -319,3 +319,53 @@ Takeaways:
 4. Seasonal alone doesn't explain it: poinsettia IG 154 views / 31 % at 3 h vs reindeer 734 / 49 % at the same age. Early signal points to "famous character + animal" more than "Christmas" (n = 1 each, too early).
 5. Conversion below target: 0.46 subs per 1,000 views (target > 1.0). Short-cut test n = 2 of 6.
 Orchestrator: #19 bull (Myth Busted, a+b hook, short-cut 26.9 s) chosen from IDEAS top (agent 3) for 12-21 YT 14:55 / IG 14:00; mistletoe kept for the 12-22→24 Christmas window.
+
+
+## 2026-12-21 (daily, agent 7)
+Sources: agents/inbox/2026-12-21_metrics.json (36 Buffer sent posts). YouTube metrics stale (last read 12-20 16:31 UTC; bull read 1 min after sending). Instagram read 12-21 16:18 UTC. vidIQ user_channels (0 credits): 7 subscribers (no change since 12-17), 16,294 channel views (+966 since 12-20), 19 videos. Instagram followers unavailable.
+
+| Platform | # | Topic | Sent (CET) | Hook | Length | Short-cut | Views | Avg watch / % viewed | Likes | Comm. | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 19 | Bull | 12-21 14:55 | (a)+(b) | 26.9 s | yes | 0 (read at 1 min) | n/a | 0 | 0 | n/a | too early |
+| YouTube | 18 | Poinsettia | 12-20 14:40 | (a)+(b) | 37.9 s | no | 550 (read at 2.9 h) | n/a | 11 | 0 | n/a | too early, stale |
+| YouTube | 17 | Reindeer | 12-19 14:25 | (b)+"you" | 39.1 s | no | 1,018 (read at 27 h) | n/a | 11 | 0 | n/a | ≥ 48 h, stale read |
+| YouTube | 14 | Camel | 12-18 14:06 | (a)+(b) | 26.1 s | yes | 964 | n/a | 12 | 0 | n/a | judged |
+| YouTube | 16 | Cat | 12-17 10:30 | (a) | 37.1 s | no | 1,130 | n/a | 22 | 0 | n/a | judged |
+| YouTube | 15 | Owl | 12-15 14:20 | (a) | 37.4 s | no | 1,091 | n/a | 14 | 0 | n/a | judged |
+| Instagram | 19 | Bull | 12-21 14:05 | (a)+(b) | 26.9 s | yes | 229 (3.2 h) | 18.0 s / 67 % | 1 | 0 | 0 | too early |
+| Instagram | 18 | Poinsettia | 12-20 14:03 | (a)+(b) | 37.9 s | no | 157 (27 h) | 11.6 s / 31 % | 0 | 0 | 0 | too early |
+| Instagram | 17 | Reindeer | 12-19 14:04 | (b)+"you" | 39.1 s | no | **1,570** (51 h) | 19.2 s / 49 % | 63 | 1 | 1 | judged (5 saves) |
+| Instagram | 16 | Cat | 12-16 14:05 | (a) | 37.1 s | no | 172 | 12.1 s / 33 % | 8 | 0 | 0 | judged |
+| Instagram | 15 | Owl | 12-15 14:23 | (a) | 37.4 s | no | 156 | 10.0 s / 27 % | 1 | 0 | 0 | judged |
+| Instagram | 14 | Camel | 12-15 10:10 | (a)+(b) | 26.1 s | yes | 193 | 11.3 s / 43 % | 0 | 0 | 0 | judged |
+
+Takeaways: (1) no new YouTube information (stale). (2) Reindeer IG judged: 1,570 views ≈ 13× the long-reel median (119), stopped growing after ~27 h; on YouTube the same video was normal (1,018) → IG-only breakout. (3) Poinsettia IG normal (157, 31 %) → Christmas alone doesn't explain reindeer; likely the famous-character hook (n = 1). (4) Bull IG 67 % viewed at 3 h, highest early retention so far (too early).
+
+## Weekly analysis 2026-12-21
+This week = posts sent 12-15 → 12-21; last week = 12-09 → 12-14 (channel start). Fair = posts with ≥ 24 h of data at Buffer's last read. Numbers by agent 7, spot-checked by the orchestrator against the inbox file (reindeer IG 1,570, cat YT 1,130, camel YT 964, subs 7 ✓).
+
+| Platform | Week | Posts | Total views | Views/post | Median | Avg watch / % viewed | (Likes+comm.+shares)/100 views | Subscribers (subs/1,000 views) |
+|---|---|---|---|---|---|---|---|---|
+| YouTube | 12-08→12-14 | 14 (10 daytime, 3 evening, 1 duplicate) | 11,134 | 795 (daytime 1,112) | 1,008 (daytime 1,151) | n/a | 0.81 | 5 (0.57) |
+| YouTube | 12-15→12-21 | 6 (fair 4) | 4,753 (2 stale) | 792 (fair 1,051, −5 % vs daytime) | fair 1,055 | n/a | 1.40 | 7 (+2 on +7,553 channel views = 0.26) |
+| Instagram | 12-08→12-14 | 10 | 1,670 | 167 (115 w/o ostrich) | 118 | 9.7 s / 28.0 % | 1.08 | n/a |
+| Instagram | 12-15→12-21 | 6 (≥ 24 h: 5) | 2,477 | 450 (170 w/o reindeer) | 172 | 12.8 s / 36.5 % | 3.29 (1.33 w/o reindeer) | n/a |
+
+Week over week: YouTube total views −57 % (Buffer) / channel views +7,553 this week (vidIQ); Instagram total views +48 % (views/post +169 %, +48 % without the reindeer outlier).
+
+Main causes:
+1. **The YouTube cap cut volume, not reach per Short.** Uploads 14 → 6 (1 per rolling ~24 h since 12-15; camel failed twice). Fair views per Short barely moved (1,051 vs 1,112, −5 %), every Short landed at 964–1,130. The Buffer drop is fewer uploads + stale reads, not weaker content.
+2. **Instagram: one outlier plus a real baseline rise.** Reindeer = 70 % of the week's IG views. Without it IG views/post 115 → 170 (+48 %), median 118 → 172, % viewed 24.8 → 33.3 % (n = 4 vs 9, small). Likely frame-0 subject + hook and "you"/myth hooks on every reel.
+3. **Engagement up, conversion down.** YT likes/100 views 0.81 → 1.40; subs/1,000 views 0.57 → 0.26; 0 YT comments this week.
+Not supported: slot (all YT 10:30–14:55; < 6 per slot, and 10:0x vs 14–16 CET averages 1,091 vs 1,081), length on YT, platform-wide shift. No algorithm search needed (no sudden channel-wide jump/drop).
+
+Review of ACTION_PLAN 2026-12-14:
+1. (a)/(b) hooks — **virkede**: 1,123 vs 1,057 YT views/post, 1.08 vs 0.82 engagement/100 (n = 8 vs 6). Keep.
+2. Well-known animals only — **virkede** (n = 8 incl. 12-13/14 posts: mean 1,078 ≥ 950). Keep.
+3. Short-cut on odd-day 10:00 — **for tidligt**; the cap allowed only 2 short-cuts, neither at 10:00. Judged n = 2.
+4. Either/or with yellow options — **virkede ikke**: 3 comments on 11,535 views (0.26 per 1,000 vs target 1.0) → switch to "Type A or B".
+5. Follow line every 3rd video — **virkede ikke**: subs/1,000 0.26 (target > 1.0); n = 2 posts, can't be blamed alone → dropped.
+
+Short-cut vs long: YT short-cut 2 judged (1,112/post) vs long 12 (1,092); IG short-cut 2 judged (413/post, 50 % viewed) vs long 12 (245; 124 w/o reindeer; 27.6 %). Neither length at n ≥ 6 short-cuts yet; 6th short-cut ~12-27, judgeable ~12-29.
+Repo size: 143 MB (fine). YPP: 7 subs, 16,294 lifetime views (far below 500 subs / 3M Shorts views lower tier).
+Actions for the coming week: see ACTION_PLAN.md (2026-12-21).
