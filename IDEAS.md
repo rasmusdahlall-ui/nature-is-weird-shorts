@@ -115,7 +115,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | 107 | 81 (23/22/14/10/8/4) | Manatee | Uses its farts to float and sink | Gross-but-True | d | This animal floats using FARTS | Float or sink? | Save the Manatee Club, Live Science (verify) | – |
 | 108 | 81 (26/17/14/10/9/5) | Rose | Roses are in the same family as apples | Plant Weirdness | c | Your Valentine rose is an APPLE cousin | Rose or apple? | Britannica (Rosaceae), RHS | Feb 14 Valentine's |
 | 109 | 81 (26/17/14/10/9/5) | Snake | Forked tongue 'smells' in stereo | Super Powers | a | Snakes SMELL with their tongue | Tongue or nose? | Smithsonian, Science 1993 (Schwenk) | – |
-| 110 | 81 (25/20/16/10/5/5) | Christmas tree | A cut tree can carry thousands of hidden bugs | Gross-but-True | a | Your Christmas tree has GUESTS | Real or fake tree? | Penn State Extension, NC State (verify numbers) | Dec 18–24 Christmas |
 | 111 | 80 (22/22/14/9/9/4) | Opossum | Plays dead by reflex; the tick-eating claim is a myth | Myth Busters | b | Opossums DON'T eat 5,000 ticks | Play dead or eat ticks? | Smithsonian, Ecosphere 2021 (Jordan) | – |
 | 112 | 80 (23/19/14/10/9/5) | Dandelion | Each 'flower' is hundreds of tiny flowers | Plant Weirdness | c | This 'one flower' is HUNDREDS | One or hundreds? | Britannica, USDA Forest Service | – |
 | 113 | 80 (27/15/14/10/9/5) | Lion | Lions sleep up to 20 hours a day | Weird Behavior | d | This king SLEEPS 20 hours | Nap or hunt? | Smithsonian Nat. Zoo, National Geographic | – |
@@ -171,6 +170,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Poinsettia | used 2026-12-19 #18 |
 | Bull (red myth: colorblind, charges motion) | used 2026-12-20 #19 (publish 12-21) |
 | Mistletoe (bird-poop planting, beak wipe, seed cannons, name theory) | used 2026-12-21 #20 (publish 12-22) |
+| Christmas tree / praying mantis egg cases (IDEAS #110 reworked; bug-count number dropped as unverifiable) | used 2026-12-22 #21 (publish 12-23) |
 
 ## Dropped
 | animal/plant | status |
