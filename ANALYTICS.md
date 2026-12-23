@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-22, daily):** well-known animal/plant + myth-bust or direct-"you" hook (verdict, n = 9 vs 6: ~1,103 vs 1,057 YT views/post; gap narrowing to ~4 %, within noise), frame 0 = subject + hook, either/or question at the end worded "Type A or B" (comments only 0.26 per 1,000 views). YouTube: max 1 upload per rolling ~24 h (dueAt ≥ 24 h 15 min after the previous sentAt, 10:00–16:00 CET; when that passes 16:00, skip a day and reset to 10:00). Per-Short YT reach is flat at 906–1,267 (median 1,091, n = 15 judged daytime) and settles by day 2, so weekly YT views ≈ uploads × ~1,050; send time inside 10–16 makes no difference; Christmas topics don't lift YT (reindeer 1,016, poinsettia 929). Length: no YT effect (short-cuts 1,125 vs long 1,079; n = 2 vs 13). Instagram: short-cuts lead on retention (50 % vs 28 % viewed; n = 2 vs 13; bull 62 % at 27 h, judge next run); IG breakout = famous-character myth-bust ("Santa's reindeer…": 1,574 views, 49 % viewed, 5 saves); poinsettia judged 157 (normal) → a Christmas topic alone isn't the driver; famous name in the hook is the lead to test. IG ≤ 5 hashtags. Subscribers: 0.63 per 1,000 views overall (11 subs; +4 on 12-21/22, cause unknown); target > 1.0.
+**CURRENT BEST PATTERN (updated 2026-12-23, daily):** well-known animal/plant + myth-bust or direct-"you" hook (~4 % more YT views/post than other hooks, within noise; more likes), frame 0 = subject + hook, "Type A or B" ending (comments still ~0). YouTube: max 1 upload per rolling ~24 h (dueAt ≥ 24 h 15 min after the previous sentAt, 10:00–16:00 CET; skip a day and reset to 10:00 when that passes 16:00). Per-Short YT reach is flat at 906–1,267 (median 1,055, n = 16 judged daytime), but some keep growing into day 3 (poinsettia 929 → 1,156), so judge only reads taken ≥ 48 h after sending; send time inside 10–16 makes no difference; Christmas topics don't lift YT. Length: no YT effect (short-cuts 1,081 vs long 1,097; n = 3 vs 13). Instagram: short-cuts lead on retention (54 % vs 28 % viewed; n = 3 vs 13); the only IG breakout is the famous-character myth-bust ("Santa's reindeer…" 1,586 views); Christmas topics without a character stay normal (~140–160). IG ≤ 5 hashtags. Subscribers 9 (−2 vs 12-22; 0.49 per 1,000 views, target > 1.0).
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -389,3 +389,24 @@ Takeaways:
 2. **The Instagram breakout was a one-off so far.** Poinsettia ends at 157 / 31 % viewed; mistletoe (132, 32 % at 3 h) follows the poinsettia curve. A Christmas topic without a famous character doesn't break out on IG (n = 2).
 3. **Short-cuts keep winning on IG retention.** Bull 62 % viewed at 27 h, 290 views (3rd-best reel). Likely 3 IG short-cuts at 43–62 % vs ~30 % for long reels after next run. YT length test still n = 2 vs 13: no effect.
 4. **Subscribers +4 (7 → 11) on +1,214 channel views in ~1 day** (≈ 3.3 per 1,000). Can't tie it to a video with free sources; bull (12-21) was the last upload with the follow line, but n = 1 → too early; re-check over 3 days before bringing the follow line back.
+
+## 2026-12-23 (daily, agent 7)
+Sources: agents/inbox/2026-12-23_metrics.json (Buffer sent posts, fetched 20:49 CET). YouTube metrics last read 12-22 23:42 UTC (stale: Christmas tree read 1 min after sending, mistletoe at ~9.5 h, bull at ~34 h). Instagram read 12-23 16:20 UTC. vidIQ user_channels (0 credits): **9 subscribers (−2 since 12-22)**, 18,468 channel views (+960), 21 videos. Not available from free sources: YT avg watch/retention, impressions, CTR, subs per video, IG followers. Judged = posts sent before 12-21 20:48 CET. Numbers spot-checked by the orchestrator against the inbox (poinsettia YT 1,156, bull IG 290, reindeer IG 1,586, subs 9 ✓).
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 21 | Christmas tree | (a) "you" + famous name | 27.5 s | yes | 139 | 12-23 15:25 | 0 (read at 1 min) | n/a | 0 | 0 | n/a | too early, stale |
+| YouTube | 20 | Mistletoe | (a) "you" + gross reveal | 36.0 s | no | 147 | 12-22 15:10 | 733 (read at 9.5 h) | n/a | 7 | 0 | n/a | too early, stale |
+| YouTube | 19 | Bull | (a)+(b) | 26.9 s | yes | 145 | 12-21 14:55 | 990 (read at 34 h) | n/a | 5 | 0 | n/a | judged (provisional) |
+| YouTube | 18 | Poinsettia | (a)+(b) | 37.9 s | no | 138 | 12-20 14:40 | **1,156** (929 at 30 h → read at 58 h) | n/a | 12 | 0 | n/a | judged (updated) |
+| Instagram | 21 | Christmas tree | (a) "you" + famous name | 27.5 s | yes | 139 | 12-23 14:05 | 135 (3.3 h) | 8.5 s / 31 % | 1 | 0 | 0 | too early |
+| Instagram | 20 | Mistletoe | (a) "you" + gross reveal | 36.0 s | no | 147 | 12-22 14:05 | 142 (27 h) | 11.3 s / 31 % | 0 | 0 | 1 | too early |
+| Instagram | 19 | Bull | (a)+(b) | 26.9 s | yes | 145 | 12-21 14:05 | 290 (51 h) | 16.6 s / 62 % | 2 | 0 | 0 | **judged (new)** |
+| Instagram | 17 | Reindeer | (b)+"you" | 39.1 s | no | 140 | 12-19 14:04 | 1,586 (+12) | 19.2 s / 49 % | 64 | 1 | 1 | judged (6 saves) |
+
+Takeaways:
+1. **YouTube still flat, but some Shorts grow after day 2.** 16 judged daytime Shorts at 906–1,267 (median 1,055). Poinsettia 929 at 30 h → 1,156 at 58 h (+24 %), so only reads ≥ 48 h after sending count. Length: short-cuts 1,081 vs long 1,097 (n = 3 vs 13), no effect.
+2. **IG short-cuts lead on retention, sample still small.** Bull judged 62 % viewed / 290 views; short-cuts 54 % vs long 28 % viewed (n = 3 vs 13, below n ≥ 6).
+3. **Christmas without a famous character stays normal on IG** (mistletoe 142, poinsettia 157); only reindeer/Santa broke out (n = 1). Today's #22 tests Santa in the hook again on a non-Christmas animal (dog).
+4. **Subscribers 11 → 9:** most of the 12-21/22 jump reversed; 0.49 per 1,000 views overall (target > 1.0). No case for bringing the follow line back.
+Orchestrator: #22 dog colour vision with a Santa hook (IDEAS #3, agent 3 main; spider myth reserve) for 12-24 YT 15:40 / IG 14:00, long (35.0 s).

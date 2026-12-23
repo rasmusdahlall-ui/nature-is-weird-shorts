@@ -12,7 +12,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 ## Unused (ranked)
 | rank | score | animal/plant | angle | pillar | hook | draft hook | either/or question | likely sources | seasonal |
 |---|---|---|---|---|---|---|---|---|---|
-| 3 | 92 (30/18/20/9/10/5) | Dog | Dogs see blue and yellow, not black and white | Myth Busters | a+b | Your dog sees colors. Just not red | Blue ball or red ball? | AKC, Neitz 1989 Visual Neuroscience, Smithsonian | – |
 | 4 | 92 (28/20/20/10/9/5) | Spider | 'You swallow 8 spiders a year in sleep' is a myth | Myth Busters | a+b | You DON'T swallow spiders in your sleep | Spider fear or spider myth? | Scientific American, Snopes, Burke Museum | – |
 | 5 | 91 (27/22/18/10/9/5) | Polar bear | Fur is see-through and skin is black | Body Weirdness | b | Polar bears aren't actually WHITE | Black skin or clear fur? | National Geographic, Polar Bears International | Feb 27 Polar Bear Day |
 | 6 | 91 (27/19/20/10/10/5) | Turtle | Shell is its ribs and spine; it can't climb out | Myth Busters | a+b | Cartoons LIED to you about turtles | Shell house or shell bones? | San Diego Zoo, Smithsonian, Live Science | – |
@@ -171,6 +170,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Bull (red myth: colorblind, charges motion) | used 2026-12-20 #19 (publish 12-21) |
 | Mistletoe (bird-poop planting, beak wipe, seed cannons, name theory) | used 2026-12-21 #20 (publish 12-22) |
 | Christmas tree / praying mantis egg cases (IDEAS #110 reworked; bug-count number dropped as unverifiable) | used 2026-12-22 #21 (publish 12-23) |
+| Dog (colour vision, Santa angle) | used 2026-12-24 #22 |
 
 ## Dropped
 | animal/plant | status |
