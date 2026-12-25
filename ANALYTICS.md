@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-24, daily):** well-known animal/plant + myth-bust or direct-"you" hook; famous names (Santa/reindeer) help on Instagram; a gross-reveal plant hook without a character (mistletoe) was weak on both platforms (n = 1, provisional). Frame 0 = subject + hook, "Type A or B" ending (comments still ~0), IG ≤ 5 hashtags. YouTube: max 1 upload per rolling ~24 h (dueAt ≥ 24 h 15 min after the previous sentAt, 10:00–16:00 CET; skip a day and reset to 10:00 when that passes 16:00). YT reach flat at 906–1,270 per Short (median 1,126, n = 16 judged daytime); Shorts often grow +20–24 % into day 3, so judge only reads ≥ 48 h after sending; send time inside 10–16 and Christmas topics make no YT difference; length no YT effect (short-cuts n < 6). Instagram: short-cuts lead on retention (bull 62 %, camel 43 % vs long ~30 %; n < 6); only breakout = famous-character myth-bust "Santa's reindeer…" (1,588). Daily channel views falling (+1,214 → +709/day over 3 days; cause unclear). Subscribers 10 (0.52 per 1,000 views, target > 1.0).
+**CURRENT BEST PATTERN (updated 2026-12-25, daily):** Well-known *animal* + myth-bust or direct-"you" hook + famous name (Santa) is the only lane that has broken out: dog Santa hook YT 1,341 at 17 h (above every judged Short) and IG 2.3× median; reindeer IG 1,592. Christmas plant/object topics without an animal (mistletoe 755, tree 703) were our weakest YT Shorts (n = 2, provisional). Frame 0 = subject + hook, "Type A or B" ending (0 comments in ~3,600 views; review 12-27), IG ≤ 5 hashtags. YouTube: max 1 upload per rolling ~24 h (dueAt ≥ 24 h 15 min after the previous sentAt, 10:00–16:00 CET; skip and reset to 10:00 when past 16:00). YT judged daytime range 755–1,270 (n = 17); Shorts grow +20–24 % into day 3, so judge only reads ≥ 48 h. Send time and length make no YT difference. IG short-cut retention lead shrinking (~48 % vs ~29 %, n = 4 vs 14). Subscribers 11 (0.53 per 1,000 views, target > 1.0).
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -432,3 +432,28 @@ Takeaways:
 3. Daily channel views falling (+1,214 → +960 → +709, 12-22 → 12-24): fewer uploads (cap), weaker Christmas Shorts or holidays; free data can't separate them. Re-check 12-27/28.
 4. Dog IG starts strong (224 views / 42 % at 3.3 h vs 132–135 for mistletoe/tree): 2nd famous-name (Santa) hook with a good IG start. Judge 12-26.
 Short-cut vs long unchanged (n < 6). Subscribers 0.52 per 1,000 views (target > 1.0).
+
+## 2026-12-25 (daily, agent 7)
+Sources: agents/inbox/2026-12-25_metrics.json (Buffer sent posts, fetched 20:50 CET). YouTube read stale: Buffer last read it 12-25 09:00 CET (dog at 17 h, Christmas tree at 41.6 h, mistletoe at 66 h; spider read 1.6 min after sending). Instagram read 12-25 17:23 CET. vidIQ user_channels (0 credits): **11 subscribers (+1)**, 20,581 channel views (**+1,404**), 23 videos. Not available from free sources: YT avg watch/retention, impressions, CTR, subs per video, IG followers. Judged = sent before 12-23 20:50 CET. Numbers spot-checked by the orchestrator against the inbox (dog YT 1,341, mistletoe YT 755, tree YT 703, dog IG 348, subs 11 ✓).
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 23 | Spider myth | (a)+(b) "you" + myth-bust | 28.9 s | yes | 137 | 12-25 15:55 | 0 (read at 1.6 min) | n/a | 0 | 0 | n/a | too early, stale |
+| YouTube | 22 | Dog | (a)+(b) "your dog" + Santa | 35.0 s | no | 144 | 12-24 15:40 | **1,341** (read at 17 h) | n/a | 10 | 0 | n/a | too early, stale |
+| YouTube | 21 | Christmas tree | (a) "you" + famous name | 27.5 s | yes | 139 | 12-23 15:25 | 703 (read at 41.6 h) | n/a | 4 | 0 | n/a | judged (provisional, stale) |
+| YouTube | 20 | Mistletoe | (a) "you" + gross reveal | 36.0 s | no | 147 | 12-22 15:10 | **755** (read at 66 h) | n/a | 5 | 0 | n/a | judged |
+| YouTube | 19 | Bull | (a)+(b) | 26.9 s | yes | 145 | 12-21 14:55 | 1,187 | n/a | 5 | 0 | n/a | judged (stable) |
+| YouTube | 18 | Poinsettia | (a)+(b) | 37.9 s | no | 138 | 12-20 14:40 | 1,158 | n/a | 12 | 0 | n/a | judged (stable) |
+| Instagram | 23 | Spider myth | (a)+(b) | 28.9 s | yes | 137 | 12-25 14:06 | 165 (3.3 h, reach 131) | 11.9 s / 41 % | 3 | 0 | 0 | too early |
+| Instagram | 22 | Dog | (a)+(b) + Santa | 35.0 s | no | 144 | 12-24 14:05 | **348** (27 h, reach 271) | 14.4 s / 41 % | 4 | 0 | 0 | too early |
+| Instagram | 21 | Christmas tree | (a) + famous name | 27.5 s | yes | 139 | 12-23 14:05 | 141 (51 h) | 8.2 s / 30 % | 1 | 0 | 0 | **judged (new)** |
+| Instagram | 20 | Mistletoe | (a) + gross reveal | 36.0 s | no | 147 | 12-22 14:04 | 146 (75 h) | 11.5 s / 32 % | 0 | 0 | 2 | judged |
+| Instagram | 19 | Bull | (a)+(b) | 26.9 s | yes | 145 | 12-21 14:05 | 290 | 16.6 s / 62 % | 2 | 0 | 0 | judged |
+| Instagram | 18 | Poinsettia | (a)+(b) | 37.9 s | no | 138 | 12-20 14:03 | 157 | 11.6 s / 31 % | 0 | 0 | 0 | judged |
+
+Takeaways:
+1. **Dog is our first real YT outlier:** 1,341 views at 17 h, above every judged Short (max 1,270). Also IG leader at 348 / 27 h (2.3× IG median ~149). Famous-name hooks: 2 of 3 broke out (reindeer, dog); Christmas tree flopped. Action 2 verdict after 4 posts.
+2. **Mistletoe is the weakest judged Short** (755 YT at 66 h vs 906–1,270 for the other 16); Christmas tree similar (703, provisional). Both are plant/object topics without an animal or character. Channel views recovered to +1,404/day, mostly from dog → the 12-22→24 dip looks topic-driven (n = 2).
+3. **"Type A or B" still 0 comments** in ~3,600 views (#20–#22). Review at 8 posts (12-27); planned fallback: "Which one? 👇" caption opener.
+4. **IG short-cut retention lead shrinking:** ~48 % vs ~29 % viewed (n = 4 vs 14); topic seems to matter more than length. No YT length effect.
+Orchestrator: N = 0 (ACTION_PLAN action 3: 12-25 YT sent 15:55 → next allowed 16:10 on 12-26, past 16:00 → skip; YouTube resets 12-27 10:00). No errors, nothing scheduled. Next run (12-26) makes the 12-27 10:00 video; prefer a well-known animal + famous-name/"your pet" hook.
