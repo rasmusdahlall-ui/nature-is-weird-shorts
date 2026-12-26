@@ -13,7 +13,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | rank | score | animal/plant | angle | pillar | hook | draft hook | either/or question | likely sources | seasonal |
 |---|---|---|---|---|---|---|---|---|---|
 | 4 | 92 (28/20/20/10/9/5) | Spider | 'You swallow 8 spiders a year in sleep' is a myth | Myth Busters | a+b | You DON'T swallow spiders in your sleep | Spider fear or spider myth? | Scientific American, Snopes, Burke Museum | used 2026-12-24 #23 |
-| 5 | 91 (27/22/18/10/9/5) | Polar bear | Fur is see-through and skin is black | Body Weirdness | b | Polar bears aren't actually WHITE | Black skin or clear fur? | National Geographic, Polar Bears International | Feb 27 Polar Bear Day |
+| 5 | 91 (27/22/18/10/9/5) | Polar bear | Fur is see-through and skin is black | Body Weirdness | b | Polar bears aren't actually WHITE | Black skin or clear fur? | National Geographic, Polar Bears International | used 2026-12-26 #24 (YT/IG 12-27 10:00) |
 | 6 | 91 (27/19/20/10/10/5) | Turtle | Shell is its ribs and spine; it can't climb out | Myth Busters | a+b | Cartoons LIED to you about turtles | Shell house or shell bones? | San Diego Zoo, Smithsonian, Live Science | – |
 | 7 | 91 (28/21/18/10/9/5) | Pineapple | Pineapple enzyme digests your mouth while you eat it | Plant Weirdness | a | Your pineapple is eating you BACK | Pineapple or no pineapple? | Live Science, Scientific American (bromelain) | – |
 | 8 | 91 (28/19/20/10/9/5) | Rabbit | Carrots are junk food for bunnies; they also re-eat poop | Myth Busters | a+b | Your bunny shouldn't eat CARROTS | Carrots or hay? | RSPCA, PDSA, Smithsonian | Easter 2027-03-28 |
