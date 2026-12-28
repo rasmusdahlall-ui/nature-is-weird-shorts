@@ -1,46 +1,45 @@
-# Action plan – week of 2026-12-22 → 2026-12-28
-Written 2026-12-21 (weekly analysis: ANALYTICS.md "Weekly analysis 2026-12-21"; agents 4, 7, 8).
+# Action plan – week of 2026-12-29 → 2027-01-04
+Written 2026-12-28 (weekly analysis: ANALYTICS.md "Weekly analysis 2026-12-28"; agents 4, 7, 8).
 Every run reads this file and applies it **inside Rasmus' fixed rules** (pace, explanatory scripts, human tone, subject pictures, licence rules, free tools only, Buffer caps).
 
-## Review of last week's plan (2026-12-14)
+## Review of last week's plan (2026-12-21)
 | # | Action | Verdict | Numbers |
 |---|---|---|---|
-| 1 | (a) "you" / (b) myth-bust hooks | virkede – keep | 1,123 vs 1,057 YT views/post; 1.08 vs 0.82 likes+comments/100 (n = 8 vs 6) |
-| 2 | Well-known animals only | virkede – keep | mean 1,078 YT views (n = 8) ≥ 950 target |
-| 3 | Short-cut on odd-day 10:00 slot | for tidligt – keep (adjusted) | YT cap left only 2 short-cuts (n = 2 judged), none at 10:00 |
-| 4 | Either/or with both options yellow | virkede ikke – change wording | 0.26 comments per 1,000 views vs target 1.0 |
-| 5 | Follow line every 3rd video | virkede ikke – stop | subs/1,000 views 0.57 → 0.26 (n = 2 posts with the line) |
+| 1 | "Type A or B" comment ending | virkede ikke – stop | 0 comments in 6,924 views (#20–#25); YT likes/100 1.17 → 0.65 at the same time |
+| 2 | Famous name in the hook | for tidligt – keep as optional | n = 3 of 4: reindeer 9.7×, dog 2.1×, tree 0.9× IG median; turtle 7.2× without one |
+| 3 | YT drift plan + 12-26 skip | virkede – keep | 0 daily-limit errors; judged YT 967 views/post (≥ 950) |
+| 4 | IG short-cut ≥ +30 % views/post | virkede ikke as written – keep alternating | mean −18 % (288 vs 351), median +53 % (239 vs 156.5); both IG breakouts are long |
+| 5 | Christmas then top of IDEAS | Christmas plants virkede ikke; animal lane virkede | plants 730 YT / 144 IG; dog 1,403 YT, turtle 1,185 IG at 7 h |
 
 ## Actions for the coming week
 | # | Change | Why (evidence) | Measured by | Keep / stop rule |
 |---|---|---|---|---|
-| 1 | Comment ending = "Type A or B": spoken either/or (≤ 8 words) + on screen "Type *A* or *B*" + same line last in both captions. | Either/or alone gave 0.26 comments/1,000 views (target 1.0). Started with #20 mistletoe ("Type KISS or RUN"). | Comments per 1,000 views (YT + IG). | Keep if ≥ 0.6 per 1,000 after 8 posts; else try a pinned-style "Which one? 👇" opener question in the caption. |
-| 2 | Famous name/character in the hook when the topic allows it (Santa, "your dog", "your cat"); no trademarked characters (e.g. no Rudolph). | Reindeer IG ("Santa's reindeer…") 1,570 views = 13× IG median; poinsettia (Christmas, no famous name) 157. n = 1. | IG views/post for famous-name hooks vs others. | Keep if famous-name hooks ≥ 1.5× the IG median after 4 posts. |
-| 3 | YouTube drift plan: dueAt ≥ 24 h 15 min after the previous YT sentAt (12-22 15:10, 12-23 ~15:25, 12-24 ~15:40, 12-25 ~15:55); **skip YouTube on 12-26** (would be after 16:00) and reset to **12-27 10:00**. On the skip run make no video (N = 0). | 10:0x vs 14–16 CET average 1,091 vs 1,081 YT views (n = 6 vs 7) → resetting early would only lose a day (~1,050 views). | 0 daily-limit errors; YT views/post stays ≥ 950. | Keep while Buffer caps YouTube at 1/day. |
-| 4 | Short-cut test continues on odd publish dates (12-23, 12-25, 12-27); slot no longer matters (no slot effect found). | Short-cut n = 2 judged per platform; IG short-cuts 50 % vs 28 % viewed. | IG views/post + % viewed; YT views/post per length. | After ≥ 6 judged short-cuts (~12-29): if IG short-cuts beat long by ≥ 30 % views/post → short-cut every day on IG/both (pre-approved rule change); else stop treating as a lead. |
-| 5 | Topics: Christmas window ends 12-24 (Christmas tree/other famous-name Christmas angles first, verified facts only), then the top of IDEAS.md (dog colours #3 – not on the day right after bull's colour-vision video, spider myth #4, polar bear #5, turtle #6). | Seasonal + famous-name lane is our only IG breakout; YT is flat across topics. | Views/post per platform. | Keep the well-known-animal lane while YT views/post ≥ 950. |
+| 1 | Comment ending = spoken "Team X or team Y?" (≤ 8 words) + on screen "TEAM *X* / or *Y*?" (no "Type"); both captions open with "Which one? 👇 <question>" and end with the question. Started #26. | "Type A or B" 0 comments / 6,924 views; YT likes/100 halved. | Comments per 1,000 views (YT + IG), YT likes/100. | Keep if ≥ 0.3 comments per 1,000 and likes/100 ≥ 0.8 after 6 posts; else drop the caption opener and test a plain end question only. |
+| 2 | Topics: well-known **animals only** with a myth people learned as kids (cartoon/saying myths: carrots, "sweating like a pig", killer whale, alpha wolf, chameleon) on ≥ 4 of 7 days; no plant/object topics without an animal. Vary hook style: next video uses (a) direct "you" or (c) quiz, not a 5th pure (b) in a row. | Reindeer 1,597, turtle 1,185, ostrich 632 IG vs median 164.5; plants weakest on YT (755 / 704). | IG views/post (median) and YT views/post. | Keep if these reach ≥ 1.5× IG median after 4 posts ≥ 48 h and YT ≥ 950. |
+| 3 | Length: keep alternating (odd publish date = short-cut 24–30 s, even = 30–40 s). Re-judge when IG has ≥ 8 judged per variant (~01-04). | Median and mean disagree; YT shows no length effect. | IG median AND mean views/post, % viewed; YT views/post. | Switch only if short-cut wins on median AND mean (≥ +30 %); if long wins on both, drop short-cuts. |
+| 4 | YouTube drift: dueAt ≥ previous YT sentAt + 24 h 15 min, 10:00–16:00 CET (12-29 10:35, then +15 min/day). IG stays at 10:00 (early lead 239 vs 157 median, n = 4). | 0 cap errors last week; no YT slot effect. | Daily-limit errors; IG 10:00 vs 14:00 median at n ≥ 6. | Keep while Buffer caps YT at 1/day; move IG back to 14:00 only if 10:00 median < 14:00 after 6 posts. |
+| 5 | New Year (01-01): no dog-years video (dog used in #22). Use a well-known animal from IDEAS.md; add a New Year line only if a fact-safe angle exists. | Never-repeat rule. | – | – |
 
 ## Keep doing
 - YouTube only 10:00–16:00 CET, 1 per rolling ~24 h (+15 min margin); never evening uploads.
-- Frame 0 = big subject + hook; hook spoken from 0.0 s; open loop paid off in the last third; loop ending.
-- ~140–150 wpm, human tone, 7–9 beats, well-known subjects, (a)/(b) hooks.
+- Frame 0 = big subject + hook; hook from 0.0 s; open loop in ≤ 3 s, paid off in the last third; loop ending.
+- ~135–150 wpm, human tone, 7–9 beats, well-known animals, myth-bust/"you" hooks; IG ≤ 5 hashtags.
+- Drop any claim that sources dispute (e.g. #26: the 1934-film/cartoon-carrot origin was dropped).
 
 ## Stop doing
-- Follow line ("Follow for more weird nature") – no measurable effect; drop until subs data says otherwise.
-- More than 5 hashtags on Instagram (Instagram limit).
-- Cute/question hooks without a myth or "you" angle.
+- "Type A or B" wording; follow line; plant/object topics without an animal; more than 5 IG hashtags.
 
 ## Rule changes made
-- **2026-12-21 – caption/hashtag rule (this week's one adjustable-rule change):** Instagram captions use **at most 5 hashtags** (animal name + 4 topic tags) instead of 5–8. Evidence: Instagram caps hashtags at 5 per post/Reel since Dec 2025 (Social Media Today, BetaNews 2025-12-19, via agent 4); our reels carried 7. YouTube unchanged (5–6 incl. #shorts). Revert rule: n/a (platform compliance).
-- Not changed (agent 4's E5 "extra Instagram-only short-cut reels"): it would change how many videos a run makes, which Rasmus fixed (N = free YouTube slots), so it is listed under Forslag instead.
-- Earlier (still valid): 2026-12-15 Buffer caps YouTube at 1 upload per rolling ~24 h (platform limit); 2026-12-14 full trust for adjustable rules (≥ 6 posts ≥ 48 h per variant, max one change per week, revert if views/post −20 %).
+- **2026-12-28 – caption rule (this week's one adjustable-rule change):** both captions now **open** with "Which one? 👇 <either/or question>" and still end with the question; on screen the question shows as "TEAM X or Y?" without "Type". Evidence: "Type A or B" endings got 0 comments in 6,924 views (#20–#25) and YT likes/100 fell 1.17 → 0.65 (n = 6 vs 6). Revert next Monday if views/post fall ≥ 20 % after ≥ 6 posts.
+- Not changed: length mix (median/mean split, see action 3). Agent 4's "drop the spoken question entirely" was not adopted: the spoken + on-screen either/or question is a fixed rule (VIEW OPTIMISATION 6).
+- Still valid: 2026-12-21 IG ≤ 5 hashtags (platform compliance); 2026-12-15 Buffer caps YouTube at 1 upload per rolling ~24 h; 2026-12-14 full trust for adjustable rules.
 
 ## Forslag (kræver dit valg) – collected from the agents, never acted on
-- Extra Instagram-only short-cut reels (1 per day max, newly made, in a free IG slot) – would finish the length test ~2× faster and use 2 unused IG slots/day (agents 4, 8).
-- "Part 2" follow-ups to winners as an exception to never-repeat (e.g. a second reindeer angle) (agents 1, 4, 8).
-- Reply to / heart YouTube comments automatically, only if a 0-credit tool exists (agent 8).
+- Extra Instagram-only reels in the unused daily IG slots (IG is where breakouts happen) (agents 4, 8).
+- "Part 2" follow-ups to winners (turtle, reindeer) as an exception to never-repeat (agents 1, 4, 8).
+- YouTube Studio: a "Myth Busted" Shorts series/season and the related-video link on new Shorts (manual) (agent 4).
+- Auto-reply to comments only if a 0-credit tool exists (agent 8).
 - Long-form compilations (5–8 min) of our own Shorts once there are ≥ 40 Shorts (agents 1, 6).
 - Delete the duplicate wombat upload in YouTube Studio (agents 1, 4).
-- Paste YouTube Studio's weekly "viewed vs swiped away" numbers into agents/inbox/; set the "related video" link on new Shorts (agent 4).
-- Connect Instagram in vidIQ so the Monday follower check works; check Instagram Gifts eligibility (agent 6).
+- Paste YouTube Studio's weekly "viewed vs swiped away" numbers into agents/inbox/; connect Instagram in vidIQ so the Monday follower check works; check Instagram Gifts eligibility (agents 4, 6).
 - Add a business e-mail to the bios (agent 6).

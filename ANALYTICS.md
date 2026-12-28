@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-27, daily):** Well-known *animal* + myth-bust or direct-"you" hook + famous name (Santa) is the only lane that has broken out: dog YT 1,403 (best judged Short; median 1,058, n = 14), dog IG 2.0× and reindeer IG 9.3× the IG median (172, n = 13). Plain myth-busts land mid-pack (spider 1,006 / 188). Plant/object topics without an animal are weakest (mistletoe 755, tree 704). Frame 0 = subject + hook; IG ≤ 5 hashtags. "Type A or B" ending: 0 comments in 5,728 views (#20–#24) → caption-question fallback from the 12-28 plan. YouTube: max 1 upload per rolling ~24 h (dueAt ≥ 24 h 15 min after previous sentAt, 10:00–16:00 CET). Shorts grow +14–24 % into day 3; judge only ≥ 48 h. Send time and length make no YT difference (short-cut 1,006 vs long 1,092 median). IG short-cuts lead by median (193 vs 156.5, 43 % vs 31.5 % viewed, n = 5 vs 8); polar bear's 274 already guarantees ≥ +49 % median at n = 6 → passes on 12-29 by median, fails by mean (reindeer outlier). Subscribers 12 (0.56 per 1,000 views, target > 1.0).
+**CURRENT BEST PATTERN (updated 2026-12-28, weekly):** Well-known *animal* + myth-bust (b) hook leads on both platforms (YT median 1,158 vs 1,006, IG 193 vs 146; n = 7 vs 5). IG breakouts: reindeer 1,597, turtle 1,185 at 7 h (long, no famous name), dog 348 (2.1×) → famous name helps but isn't needed. Plant/object topics are weakest (mistletoe 755, tree 704 YT). "Type A or B" endings: 0 comments in 6,924 views and YT likes/100 halved (1.17 → 0.65) → from #26: spoken + on-screen "Team X or Y?" and captions open "Which one? 👇". Length: IG short-cuts win on median (239 vs 156.5) and % viewed (44 vs 32 %) but lose on mean (−18 %; both breakouts long); no YT effect → keep alternating, re-judge at n ≥ 8 with median AND mean. YouTube: 1 upload per rolling ~24 h (dueAt ≥ previous sentAt + 24 h 15 min, 10:00–16:00 CET). IG 10:00 slot = early hypothesis (n = 4). Judge only ≥ 48 h. Subscribers 11 (0.66 per 1,000 views this week, target > 1.0).
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -492,3 +492,43 @@ Source: agents/inbox/2026-12-27_metrics.json (Buffer sent 12-13 → 12-27; YT re
 Unchanged since 12-26 (±5): dog 1,403 / 348, tree 704 / 141, mistletoe 755 / 146, bull 1,188 / 290, poinsettia 1,158 / 157, reindeer 1,024 / 1,596.
 IG short-cut test (ACTION_PLAN #4): 5/6 judged; short-cut median 193 vs long 156.5 (+23 %), % viewed 43 vs 31.5. Polar bear (274 already) lifts the 6-post median to ≥ 233.5 (≥ +49 %) → passes by median on 12-29, fails by mean (reindeer outlier). The 12-28 weekly plan should fix median as the measure. YT: no length effect (short-cut 1,006 vs long 1,092 median, n = 5 vs 9).
 Takeaways: 1) Spider landed mid-pack on both platforms – plain myth-bust without famous name = normal, not breakout. 2) Polar bear too early. 3) "Type A or B": 0 comments in 5,728 views (#20–#24) → virkede ikke; switch in the 12-28 plan. 4) Famous-name hooks still n = 3 (2 of 3 ≥ 1.5× IG median); turtle #25 has none (no non-trademarked name fits).
+
+## 2026-12-28 (daily, agent 7)
+Source: agents/inbox/2026-12-28_buffer_sent.json (Buffer: YT read 12-27 18:36 CET, IG 12-28 17:25 CET; turtle YT read 1 min after sending = unusable). vidIQ (0 credits): **11 subscribers (−1)**, 22,400 channel views, 25 videos. IG followers unavailable (Instagram not connected in vidIQ; 5-credit call refused, nothing spent).
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 25 | Turtle | (b) + "your nails" | 38.6 s | no | 141 | 12-28 10:20 | 0 (1-min read) | n/a | 0 | 0 | n/a | too early |
+| YouTube | 24 | Polar bear | (b) | 27.0 s | yes | 138 | 12-27 10:01 | 763 (8.6 h read) | n/a | 6 | 0 | n/a | too early |
+| Instagram | 25 | Turtle | (b) + "your nails" | 38.6 s | no | 141 | 12-28 10:04 | **1,185** (7.4 h, reach 1,028) | 12.9 s / 33 % | 12 | 0 | 0 | too early |
+| Instagram | 24 | Polar bear | (b) | 27.0 s | yes | 138 | 12-27 10:04 | 285 (31 h) | 8.7 s / 32 % | 1 | 0 | 0 | too early |
+
+Unchanged since 12-27 (±1): dog 1,403 / 348, spider 1,006 / 188, tree 704 / 141, mistletoe 755 / 146, bull 1,188 / 290, poinsettia 1,158 / 157, reindeer 1,024 / 1,597.
+Takeaways: (1) Turtle = 2nd IG breakout (7.2× IG median 164.5, n = 12) with normal 33 % viewed → distribution, not retention; no famous name, long. (2) IG 10:0x median 239 vs 157 at 14:0x (n = 4 vs 10, 2 too early) – hypothesis only. (3) "Type A or B": 0 comments in 6,924 views (#20–#25).
+
+## Weekly analysis 2026-12-28
+This week = sent 12-22 → 12-28; last week = 12-15 → 12-21 (final reads). Judged = ≥ 48 h old. Agents 7 (numbers), 4 (experiments), 8 (roadmap); orchestrator checked the totals against the inbox file.
+
+| Platform | Week | Posts | Total views | Views/post | Median | Avg watch / % viewed | (Likes+comm.+shares)/100 | Subscribers |
+|---|---|---|---|---|---|---|---|---|
+| YouTube | 12-15→21 | 6 | 6,578 | 1,096 | 1,111 | n/a | 1.17 | 5 → 7 (+2; 0.26 per 1,000 ch. views) |
+| YouTube | 12-22→28 | 6 (4 judged) | 4,631 (2 stale) | 772; judged 967 (−12 %) | judged 881 | n/a | 0.65 | 7 → 11 (+4; 0.66 per 1,000) |
+| Instagram | 12-15→21 | 6 | 2,565 | 428 (194 w/o reindeer) | 182.5 | 13.4 s / 40.6 % | 3.00 (1.14 w/o reindeer) | n/a |
+| Instagram | 12-22→28 | 6 (4 judged) | 2,293 (−11 %; 2 early) | 382 (222 w/o turtle) | 236.5 | 11.3 s / 34.9 % | 1.00 | n/a |
+
+Main causes:
+1. **Topic type** explains the YT dip: Christmas plant/object posts (mistletoe 755, tree 704) are the 2 weakest judged Shorts ever; this week's judged animals averaged 1,205 (dog 1,403, spider 1,006). 14-day: animals 1,113 YT (n = 9) vs plants/objects 872 (n = 3); IG medians 188 vs 146. Poinsettia (plant + myth-bust, 1,158) shows the myth-bust also matters.
+2. **Stale/early reads** inflate the raw drop (−30 % raw vs −12 % judged); polar bear (8.6 h read) and turtle (0) still to come. Channel views +6,106 vs +7,553 (−19 %), same 6 uploads; holidays + the planned 12-26 skip can't be separated with free data.
+3. **Engagement fell on YT** (likes/100 1.17 → 0.65), coinciding with "Type A or B" (#20) and the holidays – correlation only (n = 5 vs 6).
+Not supported: YT slot (10:0x vs 14–16 no difference), YT length (short-cut 1,006 vs long 1,111 median), platform-wide shift (no web check needed).
+
+Review of ACTION_PLAN 12-22 → 12-28:
+| # | Action | Verdict | Numbers |
+|---|---|---|---|
+| 1 | "Type A or B" ending | virkede ikke | 0 comments / 6,924 views (target 0.6 per 1,000; before 0.18) |
+| 2 | Famous name in hook | for tidligt (n = 3 of 4) | reindeer 9.7×, dog 2.1×, tree 0.9× IG median; turtle 7.2× without one |
+| 3 | YT drift plan + 12-26 skip | virkede | 0 daily-limit errors; judged YT 967/post ≥ 950 |
+| 4 | IG short-cut ≥ +30 % views/post | virkede ikke as written | mean 288 vs 351 (−18 %); median 239 vs 156.5 (+53 %); both breakouts long → keep alternating |
+| 5 | Christmas then top of IDEAS | mixed | Christmas plants 730 YT / 144 IG (stop); well-known animals kept (dog 1,403, turtle IG 1,185) |
+
+Repo/YPP: see the 2026-12-28 report line in LOG.md. New plan: ACTION_PLAN.md (2026-12-28).

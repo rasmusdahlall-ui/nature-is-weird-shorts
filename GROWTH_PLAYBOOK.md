@@ -1,6 +1,7 @@
 # Growth playbook – Nature Is Weird
-Owner: agent 4 (Growth & Algorithm). Rewritten 2026-12-21 (weekly run; first version 2026-12-15). The Experiments log (§6) is append-only.
-Channel data: agents/inbox/2026-12-21_metrics.json (Buffer: YT metrics last refreshed 12-20 16:31 UTC = stale; IG 12-21 16:18 UTC) + ANALYTICS.md 12-14 → 12-20. vidIQ user_channels (0 credits, 12-21): **7 subscribers, 16,294 views, 19 videos**.
+Owner: agent 4 (Growth & Algorithm). Updated 2026-12-28 (weekly run; first version 2026-12-15, rewrite 12-21). The Experiments log (§6) is append-only.
+Channel data: agents/inbox/2026-12-28_buffer_sent.json (Buffer sent 12-14 → 12-28) + 2026-12-28_vidiq.json (**11 subscribers, 22,400 views, 25 videos**) + ANALYTICS.md 12-22 → 12-27.
+Judged window (≥ 48 h, 12-14 → 12-25, n = 12 per platform): **YT median 1,058** (704–1,403); **IG median 164.5** (112–1,597). Too early: polar bear YT 763 @ 8.6 h / IG 285 @ ~31 h; turtle IG **1,185 @ ~7 h** (reach 1,028, 33 % viewed) = second IG breakout.
 
 ## 1. How Shorts and Reels distribution works
 Sources: [S1] OutlierKit "YouTube Shorts algorithm in YouTube's words" (Todd Sherman, Shorts lead, Creator Insider 2023-08-23; YouTube posts 2026-08-19, 2026-10-01; read 12-15). [S2] vidIQ blog "How does the YouTube Shorts algorithm work" (updated 2026-10-09). [S3] PPC Land on the TeamYouTube originality post (2026-10-01). [S4] SocialPilot "Instagram Reels algorithm" (Sept 2026). [S6] Search Engine Journal, "YouTube Shorts algorithm may now favor fresh over evergreen" (2025-12-05). [S7] Keywords Everywhere "Instagram algorithm updates: confirmed changes and debunks" (read 2026-12-21). [S8] Social Media Today / BetaNews "Instagram limits hashtags to five per post" (2025-12-19). [S9] Buffer "How often to post on Instagram", 2.1M posts (2025-08-13).
@@ -12,7 +13,8 @@ Sources: [S1] OutlierKit "YouTube Shorts algorithm in YouTube's words" (Todd She
 - CTR/impressions matter little on the Shorts feed (no thumbnail click); title/metadata matter for Search and related surfaces. [S2]
 - No posting-count threshold, no ideal length, hashtags optional; "time of day doesn't matter" (Sherman). [S1] Our data: time inside 10–16 CET doesn't matter; after 17:00 it did (§2).
 - Re-uploads and duplicates lose reach (originality push from 2026-10-01). [S1][S3]
-- Shorts older than ~28–30 days may be shown less (fresh-over-evergreen). **Rumour/working theory** (Mario Joos, unconfirmed by YouTube). [S6] Our Shorts settle by day 2 anyway.
+- Shorts older than ~28–30 days may be shown less (fresh-over-evergreen). **Rumour/working theory** (Mario Joos, unconfirmed by YouTube). [S6] Our Shorts settle by day 2–3 (+14–24 % into day 3).
+- **Shorts series** (seasons/episodes, sequential playback) live globally on TV/mobile/web since 2026-11-19; custom Shorts thumbnails in the Studio mobile app since 2026-11-23. No Shorts ranking change listed for Dec 2026. [S10][S11] Both are set in YouTube Studio, not via Buffer → Forslag.
 
 **Instagram Reels**
 - Mosseri's top signals (Jan 2025): watch time, likes per reach, **sends per reach** (sends weigh most for non-followers). The "sends = 3–5× likes" multiplier is debunked. [S4][S7]
@@ -22,20 +24,22 @@ Sources: [S1] OutlierKit "YouTube Shorts algorithm in YouTube's words" (Todd She
 - Reposted content without material edits loses recommendations (Apr 2026). [S7]
 - More posts per week → higher reach per post and faster follower growth (feed data, Reels not split out; 10+/week ≈ +24 % reach per post vs 1–2). [S9] No sign that extra posts cannibalise.
 - Trial Reels need ≥ 1,000 followers → not available to us. [S4]
+- "Comment KEYWORD" prompts are widespread (mostly to trigger link DMs); creators report big comment counts no longer lift reach; Meta gave no reach statement. [S12] → comments are a weak lever for us; sends/saves/watch time matter more. [S4][S7]
+- Sources added 12-28: [S10] AIR Media-Tech "2026 YouTube algorithm updates month by month" (updated 2026-12-04). [S11] MediaPost "YouTube rolls out Shorts series subscriptions" (2026-10-28); TechCrunch Shorts series (2026-09-23). [S12] Fast Company "How 'comment' commandeered your Instagram feed" (2026-12-11).
 
-**What this means for us:** YouTube gives every daytime Short its seed test and nothing expands (13 judged: 906–1,260 views, median 1,121). Instagram is the opposite: low floor (median ~120) but a fat tail (reindeer 1,570). YouTube = protect the floor and fix the hook; Instagram = more shots on goal.
+**What this means for us (12-28):** YouTube still gives each daytime Short a seed test and rarely expands (judged 704–1,403, median 1,058; only dog > 1,300; plant/object topics lowest: mistletoe 755, tree 704). Instagram = low floor (median 164.5) with a fat tail: reindeer 1,597, turtle 1,185 (7 h), ostrich 632 (12-13), dog 348. The tail tracks **topic** (a myth "everyone learned from cartoons/childhood" about a famous animal), not length (reindeer + turtle are both long) and not famous names (turtle has none). YouTube = protect the floor with animal topics; Instagram = more cartoon-myth shots on goal.
 
 ## 2. Our levers mapped to the metrics
-| Lever | Metric it moves | Our evidence (inbox 12-21 / ANALYTICS) | Current rule |
+| Lever | Metric it moves | Our evidence (inbox 12-28 / ANALYTICS; 12-21 notes kept where unchanged) | Current rule |
 |---|---|---|---|
 | Slot / send time | YT seed test runs at all | 10:0x CET n = 6 mean 1,091; 14:00–16:06 n = 7 mean 1,081; banana 16:06 = 1,221; ≥ 18:00 n = 3 ≤ 5 views | YT 09–16 only, drifting +15 min/day (1/24 h cap) |
 | Frame 0 + hook | Viewed vs swiped | Hook test kept 12-19: "you"/myth n = 7 1,137 YT views, 1.07 likes/100 vs others n = 6 1,057, 0.80 | (a)/(b) on every video |
-| Length / short-cut | % viewed, IG reach | IG short-cuts (n = 2 judged) 632 / 193 views, 57 / 43 % viewed vs 12 long reels median 120.5, 18–49 %. YT: 1,260 / 964 vs long median 1,121 (no effect). Bull 26.9 s IG 18.0 s avg = 67 % at 3 h (too early) | Odd dates short-cut (E1) |
-| Topic angle | IG reach, sends | Reindeer (Santa + myth) IG 1,570 at 51 h = 13× median, 5 saves, 1 share, 1 comment; poinsettia (Christmas, no character) 157 at 27 h; YT reindeer 1,018 (in band) | Well-known animals + myth |
-| Either/or question | Comments | 3 comments / 9,581 judged views since #11 (0.31 per 1,000); target 1.0 → failed | Switch wording (E3b) |
-| Follow line | Subs / 1,000 views | 0.43 per 1,000 (7 / 16,294); since 12-14 +2 subs on +7,553 views = 0.26 | Stopped (E4 failed) |
-| Series tag | Subs, recognisability | Not tested; STRATEGY.md prescribes "MYTH BUSTED" tag | Proposal E7 |
-| Caption / hashtags | IG topic match, search | IG shares 1 in 16 reels; 7 hashtags vs 5 max | Proposal E6 |
+| Length / short-cut | % viewed, IG reach | IG short-cut median 239 vs long 156.5 (+53 %, n = 6 incl. polar bear @ 31 h vs 8); % viewed ~43 vs ~31. Mean 288 vs 351: both breakouts are long (reindeer 39.1 s, turtle 38.6 s). YT median 1,006 vs 1,092 (no effect) | Odd dates short-cut (E1); decision 12-29 → see §6 |
+| Topic angle | IG reach, sends | IG top 4 = reindeer 1,597, turtle 1,185 (7 h), ostrich 632, dog 348: 3 are childhood/cartoon myths about famous animals. Plant/object topics bottom on YT (755, 704) | Well-known animals + myth; cartoon-myth lane proposed (E9) |
+| Comment ending | Comments | Either/or: 3 / ~16.5k views (#11–#19). "Type A or B" (#20–#25): **0 / 6,924 views** | Stop spoken "Type A or B" → caption question (E8) |
+| Follow line | Subs / 1,000 views | 0.49 overall (11 / 22,400); 12-21 → 12-28 +4 subs on +6,106 views = 0.66 marginal (without follow line); daily swings ±2 | Stopped (E4 failed) |
+| Series tag | Subs, recognisability | Still not tested. YouTube Shorts series (seasons) exist since 11-19 but need Studio [S10] | Proposal E7 (re-proposed) |
+| Caption / hashtags | IG topic match, search | IG ≤ 5 hashtags since 12-21 (turtle carried 5); IG shares 2 in 12 judged reels | ≤ 5 IG hashtags (kept) |
 | Cadence | Total reach | YT 1 per rolling 24 h (fixed); IG 3/day, we use 1 | Proposal E5 |
 
 **Blind spot:** Buffer gives no YouTube viewed-vs-swiped, avg view duration or traffic source; no per-video subs. Proxies: YT likes/100, IG avg watch/% viewed, channel subs from vidIQ.
@@ -50,11 +54,12 @@ Sources: [S1] OutlierKit "YouTube Shorts algorithm in YouTube's words" (Todd She
 7. **Log:** a row in §6 when a test starts and a new dated row when decided.
 
 ## 4. Subscriber conversion
-Baseline is falling: 0.57 (12-14) → 0.43 per 1,000 (12-21). Target in STRATEGY/ROADMAP: 0.7 now, ≥ 1.0 later.
+0.57 (12-14) → 0.43 (12-21) → 0.49 per 1,000 (12-28); marginal 12-21 → 12-28 = 0.66. Subs 12 → 11 on 12-28 is within the daily ±2 swing (9 ↔ 12 this week) → not a signal. Target: 0.7 now, ≥ 1.0 later.
 - **Follow line every 3rd video:** stopped 12-21 (E4 keep rule > 1.0 missed; marginal rate fell to 0.26). Don't spend end-card seconds on it.
 - **Series tag** ("MYTH BUSTED" small corner label on frame 0 + "Myth Busted:" title prefix on Myth Busted Shorts) – gives a reason to follow; STRATEGY.md §series already prescribes it. Proposal E7.
 - **Part 2 of a winner** (IG ≥ 3× median or YT ≥ 1.5× median after 48 h): reindeer qualifies on IG (13×). Needs Rasmus because of "never repeat a topic" → Forslag.
-- **Either/or question → direct comment call** ("Type RED or WAVE 👇"): E3b, pre-planned fallback.
+- **Comment calls:** either/or (E3) and "Type A or B" (E3b) both failed (0 comments in 6,924 views). Comments are a weak signal anyway [S12]; use end seconds for the loop and put one plain question in the caption (E8).
+- **Part 2 of a winner:** turtle (IG 7× median at 7 h) now qualifies too → Forslag.
 - **Pinned comment / YouTube related-video link:** not possible via free Buffer → Forslag only.
 - **IG followers:** still no free reader (vidIQ IG not connected).
 
@@ -79,9 +84,16 @@ Baseline is falling: 0.57 (12-14) → 0.43 per 1,000 (12-21). Target in STRATEGY
 | 2026-12-21 | E5 | Extra IG-only short-cut reels add IG reach without hurting main reels and finish E1 faster | 1 IG-only short-cut at 10:00 on even dates + YT skip day vs current 1 reel/day | proposed | – | Proposed (rule: IG short-cut share). Keep if extras ≥ 100 views/post median and main-reel median ≥ 100 |
 | 2026-12-21 | E6 | Staying inside Instagram's 5-hashtag cap avoids ignored/penalised tags | IG ≤ 5 hashtags (animal + 4 topic) vs 7 | proposed | – | Proposed (caption rule, platform compliance) |
 | 2026-12-21 | E7 | A visible "MYTH BUSTED" series tag lifts subs per 1,000 views | Corner tag + title prefix on Myth Busted Shorts vs untagged | proposed | – | Proposed (no adjustable rule). Keep if channel subs/1,000 over 7 days ≥ 0.7 vs 0.43 baseline |
+| 2026-12-28 | E3b | (decided) | "Type A or B" spoken + on screen + caption | 6 posts (#20–#25), 12 platform posts | 0 comments / 6,924 views (0.00 per 1,000) vs 0.18 before | **Stop** → E8 |
+| 2026-12-28 | E1 | (pre-read for 12-29 decision) | Short-cut vs long, IG primary | IG 6 (polar bear @ 31 h) vs 8 | Median 239 vs 156.5 (+53 %); mean 288 vs 351 (reindeer; turtle long 1,185 @ 7 h will widen it). YT 1,006 vs 1,092 median | Median and mean disagree (§3.5) → **no switch to daily short-cut**; keep odd/even mix; length is not the IG tail driver |
+| 2026-12-28 | E6 | (decided) | IG ≤ 5 hashtags | adopted 12-21 | Compliance; IG median not lower (reels since 12-21: 146–1,185) | **Keep** |
+| 2026-12-28 | E8 | Dropping the end call frees ~2 s for the loop; a caption-only question costs nothing | No spoken/on-screen "Type A or B"; caption line 1 = plain question about the payoff; script ends on the loop line | proposed (week's adjustable rule: caption) | – | Keep if comments ≥ 0.3 per 1,000 and IG % viewed / YT views not lower after 6 posts; else drop questions entirely |
+| 2026-12-28 | E9 | Childhood/cartoon myths about famous animals drive the IG tail | Agent 3 picks a "myth people learned as kids" topic on ≥ 4 of 7 days vs other myths | proposed (topic choice, no rule change) | Prior: reindeer 1,597, turtle 1,185, ostrich 632 vs median 164.5 | Keep if cartoon-myth reels ≥ 1.5× IG median (median, ≥ 4 posts ≥ 48 h) and YT ≥ 950 |
+| 2026-12-28 | E7 | (re-proposed) Corner "MYTH BUSTED" tag lifts subs | Small frame-0 corner label, no title prefix (protects search) | proposed | Baseline 0.66 subs / 1,000 marginal | Keep if 7-day marginal ≥ 0.8 |
 
 ## Forslag (kræver dit valg)
-- Allow "part 2" follow-ups to winners as an exception to "never repeat a topic". Time-sensitive example: a reindeer part 2 (e.g. the red-nose blood-vessel fact) before 12-24, since reindeer IG = 13× the reel median.
-- Weekly 2-minute read of YouTube Studio > Shorts "viewed vs swiped away" (last 7 days) pasted into `agents/inbox/` – the metric YouTube says drives expansion.
-- Set the YouTube "related video" link on new Shorts in YouTube Studio (manual, 10 s per Short) to the best Short.
+- "Part 2" follow-ups to winners as an exception to "never repeat a topic": turtle (IG 1,185 @ 7 h) and reindeer qualify.
+- Use YouTube Studio's Shorts series (seasons) for a "Myth Busted" season and set the "related video" link on new Shorts (manual, ~10 s each). [S10][S11]
+- Extra Instagram-only reels in the 2 unused daily IG slots (more cartoon-myth shots on goal; changes N, which Rasmus fixed).
+- Weekly paste of YouTube Studio "viewed vs swiped away" into agents/inbox/; connect Instagram in vidIQ for follower counts.
 - Delete the duplicate wombat upload in YouTube Studio.
