@@ -20,6 +20,8 @@ Every run reads this file and applies it **inside Rasmus' fixed rules** (pace, e
 | 4 | YouTube: Buffer's YT cap fell to 0 on 12-28 (both 12-29 and 12-30 refused) → #26 went via the vidIQ fallback (free, 3 uploads/day). Each run tries Buffer first; on the same error use the fallback. Keep the drift anyway: dueAt ≥ previous YT publish + 24 h 15 min, 10:00–16:00 CET (12-29 10:35, then +15 min/day). IG stays at 10:00 (early lead 239 vs 157 median, n = 4). | 0 cap errors last week; no YT slot effect. | Daily-limit errors; IG 10:00 vs 14:00 median at n ≥ 6. | Keep while Buffer caps YT at 1/day; move IG back to 14:00 only if 10:00 median < 14:00 after 6 posts. |
 | 5 | New Year (01-01): no dog-years video (dog used in #22). Use a well-known animal from IDEAS.md; add a New Year line only if a fact-safe angle exists. | Never-repeat rule. | – | – |
 
+- **Update 2026-12-29:** Buffer now refuses automatic YouTube publishing on the Free plan altogether ("not available on the Free plan right now"). #26 and #27 went out via the vidIQ fallback (free, 3 uploads/day). Keep trying Buffer once per run; on that error go straight to vidIQ. Next YT 12-31 ≥ 11:05.
+
 ## Keep doing
 - YouTube only 10:00–16:00 CET, 1 per rolling ~24 h (+15 min margin); never evening uploads.
 - Frame 0 = big subject + hook; hook from 0.0 s; open loop in ≤ 3 s, paid off in the last third; loop ending.
