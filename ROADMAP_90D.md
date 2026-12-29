@@ -136,7 +136,7 @@ Tags: [research] [create] [publish] [engage] [optimize] [collab] [monetize-prep]
 
 ### Week 12 · 03-01 → 03-07 · monthly run · Pig Day 03-01
 - [research] Monthly run 03-01; queue St Patrick's 03-17, Frog Day 03-20, Easter 03-28. ⏳
-- [publish] #86–#91 (skip/reset ~03-07); pig Short 03-01. ⏳
+- [publish] #86–#91 (skip/reset ~03-07); Pig Day 03-01 → guinea pig (IDEAS #90); pig used as #27 on 12-30. ⏳
 - [optimize] IG caption test verdict (kept or reverted). ⏳
 - [create] Draft the next window's milestones (weeks 14–26). ⏳
 

@@ -18,7 +18,6 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | 7 | 91 (28/21/18/10/9/5) | Pineapple | Pineapple enzyme digests your mouth while you eat it | Plant Weirdness | a | Your pineapple is eating you BACK | Pineapple or no pineapple? | Live Science, Scientific American (bromelain) | – |
 | 8 | 91 (28/19/20/10/9/5) | Rabbit | Carrots are junk food for bunnies; they also re-eat poop | Myth Busters | a+b | Your bunny shouldn't eat CARROTS | Carrots or hay? | RSPCA, PDSA, Smithsonian | used 2026-12-28 #26 (YT 12-29 10:35, IG 10:00; 1934-film origin dropped: disputed) |
 | 9 | 90 (29/18/18/10/10/5) | Cat (taste) | Cats can't taste sweet: the sweet gene is broken | Body Weirdness | a | Your cat can't taste SUGAR | Sweet tooth or no sweet tooth? | PLoS Genetics 2005 (Li), Scientific American | dropped: cat already used (#16), never-repeat |
-| 10 | 90 (27/19/20/10/9/5) | Pig | Pigs can't sweat; mud is their AC and sunscreen | Myth Busters | b | 'Sweating like a pig'? Pigs CAN'T sweat | Mud bath or sweat? | National Geographic, Live Science, Smithsonian | Mar 1 National Pig Day |
 | 11 | 90 (27/19/20/10/9/5) | Bee | Honeybees only die stinging skin like yours; most bees don't | Myth Busters | b | Bees DON'T always die when they sting | Sting or run? | Smithsonian, Live Science, Univ. extension sites | – |
 | 12 | 90 (26/23/18/10/9/4) | Clownfish | All born male; Nemo's dad should've become his mom | Ocean Oddities | a+b | Finding Nemo got this WRONG | Dad or mom? | National Geographic, Smithsonian Ocean, Live Science | – |
 | 13 | 90 (29/21/16/10/9/5) | Chicken | Its closest living relative is T. rex's family line | Body Weirdness | d | This farm bird is a DINOSAUR | Chicken or T. rex? | Science 2007 (Asara/Schweitzer), Smithsonian, NHM | – |
@@ -172,6 +171,7 @@ Written 2026-12-15 by agent 2 (Niche Domination), BOOTSTRAP run. 141 unused idea
 | Christmas tree / praying mantis egg cases (IDEAS #110 reworked; bug-count number dropped as unverifiable) | used 2026-12-22 #21 (publish 12-23) |
 | Dog (colour vision, Santa angle) | used 2026-12-24 #22 |
 | Spider (8-spiders-in-sleep myth + fake 'Holst' origin anagram) | used 2026-12-24 #23 (publish 12-25) |
+| Pig | used 2026-12-29 #27 (IDEAS #10; ROADMAP Pig Day 03-01 → use guinea pig #90 instead) |
 
 ## Dropped
 | animal/plant | status |

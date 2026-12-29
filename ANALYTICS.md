@@ -532,3 +532,23 @@ Review of ACTION_PLAN 12-22 → 12-28:
 | 5 | Christmas then top of IDEAS | mixed | Christmas plants 730 YT / 144 IG (stop); well-known animals kept (dog 1,403, turtle IG 1,185) |
 
 Repo/YPP: see the 2026-12-28 report line in LOG.md. New plan: ACTION_PLAN.md (2026-12-28).
+
+## 2026-12-29 (daily, agent 7)
+Source: agents/inbox/2026-12-29_metrics.json (Buffer sent 12-15 → 12-29). YT metrics stale (read 12-29 00:01 CET); IG read 12-29 17:26 CET. vidIQ (0 credits): 12 subscribers (+1), 22,913 channel views (+513 since 12-28), 26 videos.
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 26 | Rabbit/carrots | (a)+(b) | 27.1 s | yes | 140 | 12-29 10:35 (vidIQ) | 1 (1-min read) | n/a | 0 | 0 | too early |
+| YouTube | 25 | Turtle | (b) | 38.6 s | no | 141 | 12-28 10:20 | 510 (13.7 h) | n/a | 6 | 0 | too early, stale |
+| YouTube | 24 | Polar bear | (b) | 27.0 s | yes | 138 | 12-27 10:01 | 802 (38 h) | n/a | 5 | 0 | too early, stale |
+| Instagram | 26 | Rabbit/carrots | (a)+(b) | 27.1 s | yes | 140 | 12-29 10:03 | 149 (7.4 h) | 8.0 s / 30 % | 2 | 0 | too early |
+| Instagram | 25 | Turtle | (b) | 38.6 s | no | 141 | 12-28 10:04 | 1,192 (31 h) | 12.9 s / 33 % | 12 | 0 | too early |
+| Instagram | 24 | Polar bear | (b) | 27.0 s | yes | 138 | 12-27 10:04 | 285 (55 h) | 8.7 s / 32 % | 1 | 0 | **judged** |
+
+Medians of judged posts (14-day window): YT 1,058 (n = 10), IG 188 (n = 11).
+Takeaways:
+1. IG views plateau after ~7 h (turtle 1,185 → 1,192; polar bear 274 → 285; n = 2) → rabbit 149 at 7 h is a weak early sign (30 % viewed, lowest short-cut).
+2. Polar bear IG judged at 285 (1.5× median); IG short-cut test: wins on median (239 vs 156.5), loses on mean → keep alternating (12-28 decision stands).
+3. YT looks softer (polar bear +5 % 8.6 → 38 h; turtle 510 at 13.7 h; channel +513/day, lowest recent gain) but metrics are stale and it's the holiday week → judge 12-30/12-31.
+4. Comments still 0 in 7,635 views (#20–#26); "Team X or Y?" ending started with #26 → too early (n = 1).
+CURRENT BEST PATTERN: no change.
