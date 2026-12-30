@@ -21,6 +21,7 @@ Every run reads this file and applies it **inside Rasmus' fixed rules** (pace, e
 | 5 | New Year (01-01): no dog-years video (dog used in #22). Use a well-known animal from IDEAS.md; add a New Year line only if a fact-safe angle exists. | Never-repeat rule. | – | – |
 
 - **Update 2026-12-29:** Buffer now refuses automatic YouTube publishing on the Free plan altogether ("not available on the Free plan right now"). #26 and #27 went out via the vidIQ fallback (free, 3 uploads/day). Keep trying Buffer once per run; on that error go straight to vidIQ. Next YT 12-31 ≥ 11:05.
+- **Update 2026-12-30:** the 1-per-24 h YouTube drift (action 4) only existed because Buffer capped YouTube at 1/day. YouTube now goes via vidIQ (3 free uploads/day), so from 12-31 YouTube is back to the base slot rule: 2/day at 10:00 + 14:00 (rolling 24 h ≤ 2; odd dates: short-cut at 10:00). Not an adjustable-rule change (base rule restored). Watch: YT views/post must stay ≥ 950 at 2/day; if it falls ≥ 20 % after 6 posts, go back to 1/day.
 
 ## Keep doing
 - YouTube only 10:00–16:00 CET, 1 per rolling ~24 h (+15 min margin); never evening uploads.
