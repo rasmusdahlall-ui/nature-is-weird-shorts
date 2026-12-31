@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-30, daily):** Well-known *animal* + childhood myth/saying is the winning lane. IG breakouts come from reach, not retention, and from long videos without famous names: reindeer 1,597, pig 1,309 (10 h), turtle 1,192, all 5–7× the IG median of 236.5 at 33–34 % viewed. On YouTube keep a direct "you" line in the hook: (a)+(b) median 1,158 (n = 5) vs pure (b) 831 (n = 3; polar bear 831, turtle 811) – hypothesis until n ≥ 6. Plant/object topics weakest (mistletoe 756, tree 706 YT). Ending "Team X or Y?" + captions opening "Which one? 👇": 0 comments so far, too early (n = 2 of 6). Length: keep alternating; IG long leads on median and mean in the 14-day window (260 vs 236.5, 602 vs 226; n = 6 vs 4); re-judge ~01-04 at n ≥ 8. YouTube via the vidIQ fallback; from 12-31 back to 2 per day (10:00 + 14:00). IG 10:00 (median 738.5 vs 180, n = 2 vs 8, hypothesis). Judge only ≥ 48 h. 12 subscribers.
+**CURRENT BEST PATTERN (updated 2026-12-31, daily):** Well-known *animal* + childhood myth/saying is the winning lane. Instagram breakouts come from reach, not retention, finish within ~10 h, and come from long videos without famous names: reindeer 1,597, pig 1,336, turtle 1,192, all 5–7× the IG median of 236.5 at 33–35 % viewed. IG long leads on median and mean (348 vs 188, 688 vs 211; n = 5 vs 5); formal re-judge ~01-04 at n ≥ 8, keep alternating until then. On YouTube keep a direct "you" line plus a myth-bust: (a)+(b) median 1,102.5 (n = 6) vs pure (b) 881 (n = 3) vs pure (a) 757 (n = 3), hypothesis until each n ≥ 6. Plant/object topics weakest (tree 706, mistletoe 757 YT). "Team X or Y?" + "Which one? 👇": 0 comments in 3,598 views, too early (1 of 6 judged). YouTube 2/day via vidIQ (10:00 + 14:00) from 12-31; watch views/post ≥ 950. IG 10:00 vs 14:00 median 285 vs 188 (n = 3 vs 7), hypothesis. Judge only ≥ 48 h. 12 subscribers.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -574,3 +574,28 @@ Takeaways:
 3. IG length (14 days, judged): long leads on median (260 vs 236.5) and mean (602 vs 226; n = 6 vs 4). Formal re-judge ~01-04 (action 3). IG 10:0x median 738.5 (n = 2) vs 14:0x 180 (n = 8), hypothesis.
 4. Comments still 0 in 10,170 views (#20–#27). "Team X or Y?" (#26–#27) too early (n = 2 of 6). YT likes/100 on #26 1.23 (above the 0.8 bar; n = 1, stale).
 CURRENT BEST PATTERN: updated (small) – see top.
+
+## 2026-12-31 (daily, agent 7)
+Source: agents/inbox/2026-12-31_metrics.json (28 Buffer sent posts, 12-17 → 12-31, saved 20:50 CET). Buffer read YouTube 12-31 12:12–14:04 CET and Instagram 12-31 19:16 CET. vidIQ user_channels (0 credits): 12 subscribers (±0), 25,131 channel views (+920 since 12-30), 29 videos.
+**Data gaps:** Buffer shows 0 YouTube views for bee #29 and clownfish #28 (read 2.2 h / 4 min after publish) → missing, not real; re-check next run. All 12-30/12-31 reads are < 24 h after sending (stale). No free source for YT impressions, CTR, avg view duration, retention, IG followers.
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views | Avg watch / % viewed | Likes | Comm. | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 29 | Bee sting | (a)+(b) | 28.5 s | yes | 135 | 12-31 10:00 (vidIQ) | 0 (2.2 h read, missing) | n/a | 0 | 0 | n/a | too early, stale |
+| YouTube | 28 | Clownfish | (a)+(b) | 38.6 s | no | 138 | 12-31 14:00 (vidIQ) | 0 (4-min read) | n/a | 0 | 0 | n/a | too early, stale |
+| YouTube | 27 | Pig sweat | (a) | 37.4 s | no | 143 | 12-30 10:50 (vidIQ) | 723 (25.4 h) | n/a | 2 | 0 | n/a | too early |
+| YouTube | 26 | Rabbit/carrots | (a)+(b) | 27.1 s | yes | 140 | 12-29 10:35 (vidIQ) | **1,047** (49.6 h) | n/a | 12 | 0 | n/a | **judged (new)** |
+| YouTube | 25 | Turtle | (b) | 38.6 s | no | 141 | 12-28 10:20 | 881 (73.9 h) | n/a | 8 | 0 | n/a | judged (final) |
+| Instagram | 29 | Bee sting | (a)+(b) | 28.5 s | yes | 135 | 12-31 10:03 | 220 (9.2 h) | 13.3 s / 47 % | 2 | 0 | 0 | too early |
+| Instagram | 28 | Clownfish | (a)+(b) | 38.6 s | no | 138 | 12-31 14:05 | 123 (5.2 h) | 12.5 s / 32 % | 4 | 0 | 0 | too early |
+| Instagram | 27 | Pig sweat | (a) | 37.4 s | no | 143 | 12-30 10:03 | 1,336 (33.2 h) | 13.0 s / 35 % | 17 | 0 | 0 | too early |
+| Instagram | 26 | Rabbit/carrots | (a)+(b) | 27.1 s | yes | 140 | 12-29 10:03 | 149 (57.2 h) | 8.0 s / 30 % | 2 | 0 | 0 | **judged (new)** |
+
+Unchanged since 12-30 (±1): polar bear 832 / 285, turtle IG 1,192, dog 1,407 / 348, spider 1,007 / 188, tree 706 / 141, mistletoe 757 / 146, bull 1,188 / 290, poinsettia 1,158 / 157, reindeer 1,024 / 1,597, cat YT 1,130, camel YT 987. Judged medians (14 d): YouTube 1,015.5 (n = 12), Instagram 236.5 (n = 10).
+
+Takeaways:
+1. Rabbit split by platform: YT 1,047 (≥ 950, likes/100 1.15) but IG 149 (0.63× median, 30 % viewed). YT hooks: (a)+(b) n = 6 median 1,102.5; (b) n = 3 881; (a) n = 3 757 – hypothesis.
+2. IG breakouts finish within ~10 h (pig 1,309 → 1,336 from 10 h to 33 h; n = 3). IG long leads short-cut on median and mean (348 vs 188, 688 vs 211; n = 5 vs 5) – meets action 3's "long wins on both" but n < 8 → re-judge ~01-04. YT shows no length effect (1,007 vs 1,077).
+3. Bee is the early retention standout on IG: 47 % viewed (best since bull's 62 %), 220 views at 9 h. Not a slot test (different read ages).
+4. Comments still 0 on "Team X or Y?" (#26–#29, 3,598 views); too early (1 of 6 judged). Pig YT likes/100 0.28 at 25 h – flag on 01-04 if it stays.
+Used today (orchestrator): #30 chicken = short-cut (odd date) with a (c) quiz + (a) hook to break the (a)+(b) run; #31 orca = long, (a)+(b), well-known animal + childhood name myth.
