@@ -1,6 +1,6 @@
 # Watch-time analytics – Nature Is Weird
 
-**CURRENT BEST PATTERN (updated 2026-12-31, daily):** Well-known *animal* + childhood myth/saying is the winning lane. Instagram breakouts come from reach, not retention, finish within ~10 h, and come from long videos without famous names: reindeer 1,597, pig 1,336, turtle 1,192, all 5–7× the IG median of 236.5 at 33–35 % viewed. IG long leads on median and mean (348 vs 188, 688 vs 211; n = 5 vs 5); formal re-judge ~01-04 at n ≥ 8, keep alternating until then. On YouTube keep a direct "you" line plus a myth-bust: (a)+(b) median 1,102.5 (n = 6) vs pure (b) 881 (n = 3) vs pure (a) 757 (n = 3), hypothesis until each n ≥ 6. Plant/object topics weakest (tree 706, mistletoe 757 YT). "Team X or Y?" + "Which one? 👇": 0 comments in 3,598 views, too early (1 of 6 judged). YouTube 2/day via vidIQ (10:00 + 14:00) from 12-31; watch views/post ≥ 950. IG 10:00 vs 14:00 median 285 vs 188 (n = 3 vs 7), hypothesis. Judge only ≥ 48 h. 12 subscribers.
+**CURRENT BEST PATTERN (updated 2027-01-01, daily):** Well-known *animal* + childhood myth/saying is the winning lane. IG breakouts come from reach, not retention, finish within ~10 h, and come from long videos without famous names: reindeer 1,597, pig 1,336, turtle 1,192 (4–6× the IG median of 285, 33–35 % viewed). IG long beats short-cut on median and mean (770 vs 188, 796 vs 211; n = 6 vs 5); formal re-judge ~01-04 at n ≥ 8, keep alternating until then. On YouTube the hook needs a direct "you" line **and** the myth-bust in the hook itself: (a)+(b) median 1,135 (n = 6) vs (b) 883 (n = 3) vs pure (a) 739.5 (n = 4; pig 722), hypothesis until each n ≥ 6. Plant/object topics weakest. "Team X or Y?" + "Which one? 👇": 0 comments in 4,756 views, YT likes/100 0.76 on judged posts (n = 2 of 6). YouTube 2/day via vidIQ since 12-31 looks soft early (clownfish 287 at 29 h; bee #29 only 3 views at 33 h = likely visibility/distribution fault); judge 01-04 against ≥ 950 views/post. IG 10:00 vs 14:00 median 738.5 vs 188 (n = 4 vs 7), hypothesis. Judge only ≥ 48 h. 13 subscribers.
 
 % viewed = averageViewDuration / video length (from the mp4 in the repo). Over 100 % = people loop/rewatch.
 Only videos ≥ 48 h old are judged; fresher ones are marked "too early".
@@ -599,3 +599,29 @@ Takeaways:
 3. Bee is the early retention standout on IG: 47 % viewed (best since bull's 62 %), 220 views at 9 h. Not a slot test (different read ages).
 4. Comments still 0 on "Team X or Y?" (#26–#29, 3,598 views); too early (1 of 6 judged). Pig YT likes/100 0.28 at 25 h – flag on 01-04 if it stays.
 Used today (orchestrator): #30 chicken = short-cut (odd date) with a (c) quiz + (a) hook to break the (a)+(b) run; #31 orca = long, (a)+(b), well-known animal + childhood name myth.
+
+## 2027-01-01 (daily, agent 7)
+Source: agents/inbox/2027-01-01_metrics.json (31 Buffer sent posts, 12-18 → 01-01, saved 20:50 CET); Buffer read YouTube 01-01 18:51 CET, Instagram 18:17 CET. vidIQ user_channels (0 credits): 13 subscribers (+1), 25,408 channel views (+277 since 12-31, smallest daily gain so far; +920 and +1,298 the two days before), 31 videos. vidiq_social_post_status (0 credits): bee #29 and clownfish #28 both "completed", no failure. Not available free: YT impressions/CTR/avg view duration/visibility, IG followers. % viewed = avg watch / mp4 length.
+
+| Platform | # | Topic | Hook | Length | Short-cut | wpm | Sent (CET) | Views (age) | Avg watch / % viewed | Likes | Comm. | Shares | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YouTube | 31 | Orca | (a)+(b) | 37.4 s | no | 140 | 01-01 14:05 (vidIQ) | 115 (4.8 h) | n/a | 1 | 0 | n/a | too early |
+| YouTube | 30 | Chicken/T-rex | (c)+(a) | 27.6 s | yes | 137 | 01-01 10:05 (vidIQ) | 220 (8.8 h) | n/a | 3 | 0 | n/a | too early |
+| YouTube | 28 | Clownfish | (a)+(b) | 38.6 s | no | 138 | 12-31 14:00 (vidIQ) | 287 (28.9 h) | n/a | 1 | 0 | n/a | too early, weak |
+| YouTube | 29 | Bee sting | (a)+(b) | 28.5 s | yes | 135 | 12-31 10:00 (vidIQ) | **3** (32.9 h) | n/a | 0 | 0 | n/a | ⚠ likely not distributed |
+| YouTube | 27 | Pig sweat | (a) | 37.4 s | no | 143 | 12-30 10:50 (vidIQ) | 722 (56 h) | n/a | 2 | 0 | n/a | judged (new), < 950 |
+| YouTube | 26 | Rabbit/carrots | (a)+(b) | 27.1 s | yes | 140 | 12-29 10:35 (vidIQ) | 1,112 (80 h) | n/a | 12 | 0 | n/a | judged (+65) |
+| Instagram | 31 | Orca | (a)+(b) | 37.4 s | no | 140 | 01-01 14:03 | 139 (4.2 h) | 10.6 s / 28 % | 1 | 0 | 0 | too early |
+| Instagram | 30 | Chicken/T-rex | (c)+(a) | 27.6 s | yes | 137 | 01-01 10:03 | 255 (8.2 h) | 10.8 s / 39 % | 5 | 0 | 0 | too early |
+| Instagram | 28 | Clownfish | (a)+(b) | 38.6 s | no | 138 | 12-31 14:05 | 187 (28.2 h) | 8.7 s / 23 % | 4 | 0 | 0 | too early |
+| Instagram | 29 | Bee sting | (a)+(b) | 28.5 s | yes | 135 | 12-31 10:03 | 231 (32.2 h) | 13.1 s / 46 % | 3 | 0 | 0 | too early |
+| Instagram | 27 | Pig sweat | (a) | 37.4 s | no | 143 | 12-30 10:03 | 1,336 (56 h) | 13.0 s / 35 % | 17 | 0 | 0 | judged (new) |
+
+Older posts unchanged (±2). Judged medians (14 days): YouTube 998.5 (n = 12), Instagram 285 (n = 11).
+
+Takeaways:
+1. **Bee #29 on YouTube looks broken**: 3 views at 33 h while its same-day twin (clownfish, same vidIQ route) has 287 and everything since 12-18 sits at 700–1,400. vidIQ says "completed", but visibility can't be checked for free → flagged to Rasmus (YouTube Studio: Public? anything under Checks?). Bee's YT number is excluded from all tests. Bee on IG is healthy (46 % viewed, 2nd-best retention).
+2. **Pig split by platform like rabbit**: IG 1,336 (4.7× median) vs YT 722 (likes/100 0.28). YT by hook (judged): (a)+(b) 1,135 (n = 6), (b) 883 (n = 3), pure (a) 739.5 (n = 4) → leans against pure (a) on YouTube (hypothesis).
+3. **YouTube at 2/day starts soft** (clownfish 287 at 29 h vs rabbit 894 at 19 h; channel +277 views/day) – holiday + bee outlier muddy it; judge 01-04 under ACTION_PLAN's ≥ 20 % rule.
+4. **IG length/slot**: long beats short-cut on median and mean (770 vs 188, 796 vs 211; n = 6 vs 5) → formal call ~01-04 at n ≥ 8. IG 10:0x median 738.5 (n = 4) vs 14:0x 188 (n = 7). "Team X or Y?": 0 comments in 4,756 views (2 of 6 judged), heading toward action 1's drop rule.
+Applied tonight: both #32 hippo and #33 crow got (a)+(b) hooks; stronger topic (hippo myth-bust) at 10:00.
