@@ -46,3 +46,4 @@ Every run reads this file and applies it **inside Rasmus' fixed rules** (pace, e
 - Delete the duplicate wombat upload in YouTube Studio (agents 1, 4).
 - Paste YouTube Studio's weekly "viewed vs swiped away" numbers into agents/inbox/; connect Instagram in vidIQ so the Monday follower check works; check Instagram Gifts eligibility (agents 4, 6).
 - Add a business e-mail to the bios (agent 6).
+- **New 2027-01-01 (agent 7):** check bee #29 (youtu.be/WO2y5aqonDI) in YouTube Studio – Public? anything under Checks/"Limited"? It has 3 views at 33 h vs 287 for its same-day twin; we don't re-upload. Optional: allow 5 vidIQ credits per check (vidiq_video_stats) when a YT video looks broken.
